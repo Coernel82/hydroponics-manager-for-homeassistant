@@ -1,5 +1,5 @@
 # Hydroponics Manager: development configuration (the integration itself ships only custom_components/).
-# Config adapted from jpawlowski/hacs.integration_blueprint (MIT, see LICENSE).
+# Config adapted from jpawlowski/hacs.integration_blueprint (MIT, see LICENSES/MIT-integration-blueprint.txt).
 
 [project]
 name = "hydroponics_manager"

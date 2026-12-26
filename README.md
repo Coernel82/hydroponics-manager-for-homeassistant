@@ -6,7 +6,7 @@
 [![Validate](https://github.com/Coernel82/hydroponics-manager-for-homeassistant/actions/workflows/validate.yml/badge.svg)](https://github.com/Coernel82/hydroponics-manager-for-homeassistant/actions/workflows/validate.yml)
 ![Status: alpha](https://img.shields.io/badge/status-alpha-orange)
 ![AI coded with Claude Code](https://img.shields.io/badge/AI--coded-Claude%20Code-8A2BE2)
-[![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/license-PolyForm%20Noncommercial%201.0.0-blue)](LICENSE)
 
 Plan and run a hydroponic greenhouse in Home Assistant: the facility and its plant slots, what to grow and when,
 nutrient solution, grow lights, reminders, monitoring, harvest and self-sufficiency, and the heat balance of the
@@ -125,12 +125,17 @@ Bug reports and ideas are welcome in the [issues](https://github.com/Coernel82/h
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The project structure is based on the integration blueprint by Julian Pawlowski (MIT); his
-copyright notice is kept in the license file. three.js (MIT) is bundled under `www/vendor/` with its license.
+[PolyForm Noncommercial 1.0.0](LICENSE): you may use, change and share the software for any noncommercial purpose.
+**Commercial use is not permitted.** The source is public, but because of this restriction it is not "open source" in the
+sense of the Open Source Initiative. Versions up to and including 0.1.108 were released under the MIT license and stay
+available under it.
+
+Third-party parts keep their own licenses: the project structure is based on the integration blueprint by Julian Pawlowski
+([MIT](LICENSES/MIT-integration-blueprint.txt)), and three.js is bundled under `www/vendor/` with its MIT license.
 
 ## Data attribution
 
-The data below is not covered by the MIT license of the software; its own terms apply.
+The data below is not covered by the license of the software; its own terms apply.
 
 - **Weather data by Open-Meteo.com** (CC BY 4.0). The panel shows the attribution next to every result derived from it.
 - **Star positions** from the HYG Database v4.1 (CC BY-SA 4.0), https://github.com/astronexus/HYG-Database.
