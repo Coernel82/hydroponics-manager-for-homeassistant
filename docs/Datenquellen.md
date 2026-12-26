@@ -142,7 +142,7 @@ Entscheidung 37).
 | FAO EcoCrop (Kopie OpenCLIM/ecocrop) | Lebensdauer, Mindest- und Absterbetemperaturen (Feldkultur) | ungeklärt (Lizenz der FAO-Werte nicht geprüft); nur einzelne Spalten |
 | USDA FoodData Central | Stückgewichte weiterer Kulturen | CC0, geklärt |
 
-**BMEL-Daten stehen nicht unter der Lizenz der Software.** Die Nutzungsbedingungen der BMEL-Statistik (<https://www.bmel-statistik.de/impressum>)
+**BMEL-Daten stehen nicht unter der MIT-Lizenz.** Die Nutzungsbedingungen der BMEL-Statistik (<https://www.bmel-statistik.de/impressum>)
 erlauben die nicht gewerbliche Vervielfältigung und unentgeltliche Verbreitung, auch auszugsweise, mit Quellenangabe; eine
 gewerbliche Nutzung ist nicht gestattet. Pflicht-Quellenangabe (steht unter beiden Tabellen und an der Quelle im Register): „Quelle:
 BLE (624).“ Veröffentlicht unter BMEL-Statistik.de, Tabellen 4040500 und 4040800; Herausgeber ist das Bundesministerium für

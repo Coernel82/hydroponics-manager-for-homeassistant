@@ -94,7 +94,7 @@ def test_botanical_names_checked_at_grin_and_the_catalogue_of_life():
 def test_bmel_per_capita_years_with_the_exact_attribution():
     for source_id in ("source:bmel_4040500", "source:bmel_4040800"):
         note = SOURCES[source_id].license_note
-        assert "'Quelle: BLE (624).'" in note and "Ernährung und Heimat" in note and "not covered by the licence" in note
+        assert "'Quelle: BLE (624).'" in note and "Ernährung und Heimat" in note and "not covered by the MIT licence" in note
     years = sorted(v.id for v in REGISTRY.source_values if v.crop_id == "crop:solanum_lycopersicum" and v.quantity is Quantity.PER_CAPITA_CONSUMPTION
                    and v.source_id == "source:bmel_4040500")  # fmt: skip
     assert years == [f"sv:tomato_per_capita_{y}" for y in ("2021", "2122", "2223", "2324", "2425")]

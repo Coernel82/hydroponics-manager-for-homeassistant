@@ -853,7 +853,7 @@ Alle Fragen sind entschieden. Nichts wird auf später verschoben. Wie die zuvor 
 
 - **Verglasungspresets:** Struktur und Presets sind von Anfang an da. PAR-Transmission und Gesamtenergiedurchlass sind zunächst „nicht gesetzt". Die relative direkte Besonnung (K) braucht sie nicht. Absolute Lichtmengen und solarer Wärmegewinn sind ohne sie „unbekannt" (Leitprinzip 16), kein neutraler Ersatzfaktor. Die Zahlen sind Daten und keine Struktur. Sie werden eingetragen, sobald geprüfte Herstellerwerte vorliegen, erfunden wird nichts.
 - **Geometrie-Berechnung:** Die Schnittstelle „Verschattung" existiert von Anfang an, zunächst mit einem Dummy ohne Schatten. Standard ist eine schlanke **eigene Berechnung ohne zusätzliche Abhängigkeiten**. Eine Bibliothek ist nur nach geprüfter Installierbarkeit im HA-System zulässig und lässt sich hinter derselben Schnittstelle austauschen.
-- **Lizenz:** Code unter PolyForm Noncommercial 1.0.0 (Entscheidung des Eigentümers vom 26.12.2026: keine kommerzielle Nutzung; Versionen bis 0.1.108 erschienen unter MIT), Register-Daten unter CC BY 4.0. Keine Rechtsberatung.
+- **Lizenz:** Code unter MIT, Register-Daten unter CC BY 4.0. Gesetzt als Standard, änderbar bis zur ersten Veröffentlichung. Keine Rechtsberatung.
 - **Faustwerte:** Im Register erlaubt, mit Evidenzgrad „Faustwert" und so in der Oberfläche gekennzeichnet. Belegen heißt, den Registereintrag zu aktualisieren, die Software ändert sich dafür nicht.
 
 ## 9 Bewusst verworfen
