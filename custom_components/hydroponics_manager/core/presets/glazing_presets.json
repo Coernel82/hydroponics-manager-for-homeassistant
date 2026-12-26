@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "presets": [
+    {"id": "preset:glass", "name": "Glass", "kind": "glass", "par_transmission": null, "solar_transmittance": null, "source": ""},
+    {"id": "preset:double_wall_sheet", "name": "Double-wall sheet", "kind": "double_wall_sheet", "par_transmission": null, "solar_transmittance": null, "source": ""},
+    {"id": "preset:film", "name": "Film", "kind": "film", "par_transmission": null, "solar_transmittance": null, "source": ""}
+  ]
+}

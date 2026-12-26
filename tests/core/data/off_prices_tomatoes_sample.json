@@ -1,0 +1,212 @@
+{
+ "_about": "Trimmed sample of one answer of https://prices.openfoodfacts.org/api/v1/prices?category_tag=en:tomatoes&currency=EUR&size=100&order_by=-date (fetched 2026-11-05; 13 of 100 items, only the fields the integration reads; no user names). Data: Open Food Facts Prices, Open Database License (ODbL).",
+ "items": [
+  {
+   "id": 353896,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 2.49,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-10-24",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "DE"
+   }
+  },
+  {
+   "id": 325912,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 2.29,
+   "price_is_discounted": true,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-09-05",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "DE"
+   }
+  },
+  {
+   "id": 323055,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 2.99,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-08-29",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "DE"
+   }
+  },
+  {
+   "id": 314961,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 1.99,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-08-21",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "DE"
+   }
+  },
+  {
+   "id": 302880,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 1.0,
+   "price_is_discounted": true,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-07-31",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "DE"
+   }
+  },
+  {
+   "id": 342138,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [
+    "en:organic"
+   ],
+   "price": 5.7,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-10-06",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "FR"
+   }
+  },
+  {
+   "id": 337848,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [
+    "en:organic"
+   ],
+   "price": 4.95,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-09-30",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "FR"
+   }
+  },
+  {
+   "id": 296029,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [
+    "en:organic"
+   ],
+   "price": 2.505,
+   "price_is_discounted": true,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-07-22",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "FR"
+   }
+  },
+  {
+   "id": 289460,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [
+    "en:organic"
+   ],
+   "price": 5.69,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-06-27",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "FR"
+   }
+  },
+  {
+   "id": 359506,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 3.99,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-10-29",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "FR"
+   }
+  },
+  {
+   "id": 350709,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 1.99,
+   "price_is_discounted": true,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-10-19",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": null
+   }
+  },
+  {
+   "id": 349613,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 2.39,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-10-12",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "BE"
+   }
+  },
+  {
+   "id": 343201,
+   "type": "CATEGORY",
+   "category_tag": "en:tomatoes",
+   "labels_tags": [],
+   "price": 2.39,
+   "price_is_discounted": false,
+   "price_per": "KILOGRAM",
+   "currency": "EUR",
+   "date": "2026-10-08",
+   "duplicate_of": null,
+   "location": {
+    "osm_address_country_code": "BG"
+   }
+  }
+ ],
+ "page": 1,
+ "pages": 4,
+ "size": 100,
+ "total": 334
+}

@@ -1,0 +1,105 @@
+schema: "hm_research_v1"
+group: "TEMPERATUR_C"
+generated_on: "2026-11-20"
+sources: []
+crops:
+  - scientific: "Ocimum basilicum"
+    de: "Basilikum"
+    new: false
+    why_suitable: null
+  - scientific: "Mentha × piperita"
+    de: "Pfefferminze"
+    new: false
+    why_suitable: null
+  - scientific: "Mentha spicata"
+    de: "Grüne Minze"
+    new: false
+    why_suitable: null
+  - scientific: "Origanum majorana"
+    de: "Majoran"
+    new: false
+    why_suitable: null
+  - scientific: "Origanum vulgare"
+    de: "Oregano"
+    new: false
+    why_suitable: null
+  - scientific: "Petroselinum crispum"
+    de: "Petersilie"
+    new: false
+    why_suitable: null
+  - scientific: "Salvia officinalis"
+    de: "Salbei"
+    new: false
+    why_suitable: null
+  - scientific: "Salvia rosmarinus"
+    de: "Rosmarin"
+    new: false
+    why_suitable: null
+  - scientific: "Thymus vulgaris"
+    de: "Thymian"
+    new: false
+    why_suitable: null
+  - scientific: "Melissa officinalis"
+    de: "Zitronenmelisse"
+    new: false
+    why_suitable: null
+  - scientific: "Anethum graveolens"
+    de: "Dill"
+    new: false
+    why_suitable: null
+  - scientific: "Coriandrum sativum"
+    de: "Koriander"
+    new: false
+    why_suitable: null
+  - scientific: "Anthriscus cerefolium"
+    de: "Kerbel"
+    new: false
+    why_suitable: null
+  - scientific: "Allium schoenoprasum"
+    de: "Schnittlauch"
+    new: false
+    why_suitable: null
+  - scientific: "Zingiber officinale"
+    de: "Ingwer"
+    new: false
+    why_suitable: null
+values: []
+traits: []
+gaps:
+  - crop: "Ocimum basilicum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Mentha × piperita"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Mentha spicata"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Origanum majorana"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Origanum vulgare"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Petroselinum crispum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Salvia officinalis"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Salvia rosmarinus"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Thymus vulgaris"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Melissa officinalis"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Anethum graveolens"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Coriandrum sativum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Anthriscus cerefolium"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Allium schoenoprasum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Zingiber officinale"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+report: |
+  Unvollständig: Für keine der 15 Kulturen konnte ein belegter Lufttemperatur-Wert gesichert werden, daher values ist leer.
+  Abgerufen: FAO EcoCrop (eine ID-Abfrage, Fehlermeldung des Servers, keine Daten); Suche nach EcoCrop-Seiten lieferte keine Treffer.
+  omafra.gov.on.ca (Basilikum): HTTP 403, Host danach nicht mehr angefragt.
+  saskatchewan.ca (Basilikum): einzige Temperaturangabe ist 21 °C für die Keimung im Gewächshaus. Das ist kein Wachstumsoptimum und wurde deshalb nicht übernommen.
+  Suchtreffer ohne verwertbare Zahlen: Basilikum-Gewächshaus-Temperaturen (Suche); Ergebnisse waren vor allem Forschungsartikel mit DIF-Versuchen ohne Sollwerte.
+  Empfehlung: Mit gezielten EcoCrop-Seiten-IDs (ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=...) oder Beratungs-PDFs (LWG, LfL, KTBL) weitermachen.

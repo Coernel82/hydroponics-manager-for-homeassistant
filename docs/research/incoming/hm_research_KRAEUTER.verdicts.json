@@ -1,0 +1,812 @@
+[
+ {
+  "source_id": "kr_src_osu_ec_ph",
+  "value_index": 0,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_osu_ec_ph",
+  "value_index": 1,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_osu_ec_ph",
+  "value_index": 2,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_osu_ec_ph",
+  "value_index": 3,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_osu_ec_ph",
+  "value_index": 4,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_osu_ec_ph",
+  "value_index": 5,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_vt_dli",
+  "value_index": 6,
+  "verdict": "verified",
+  "note": "Table 3 matches (recommended DLI range, suggested average; table title has s-1 typo, body d-1)"
+ },
+ {
+  "source_id": "kr_src_vt_dli",
+  "value_index": 7,
+  "verdict": "verified",
+  "note": "Table 3 matches (recommended DLI range, suggested average; table title has s-1 typo, body d-1)"
+ },
+ {
+  "source_id": "kr_src_vt_dli",
+  "value_index": 8,
+  "verdict": "verified",
+  "note": "Table 3 matches (recommended DLI range, suggested average; table title has s-1 typo, body d-1)"
+ },
+ {
+  "source_id": "kr_src_johnnys_hydro_basil",
+  "value_index": 9,
+  "verdict": "verified",
+  "note": "EC 1.0-1.4 mS/cm depending on season, pH 5.8-6.2; page does not say if EC is total or addition (basis unknown is right)"
+ },
+ {
+  "source_id": "kr_src_johnnys_hydro_basil",
+  "value_index": 10,
+  "verdict": "verified",
+  "note": "EC 1.0-1.4 mS/cm depending on season, pH 5.8-6.2; page does not say if EC is total or addition (basis unknown is right)"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 11,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 12,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 13,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 14,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 15,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 16,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 17,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 18,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 19,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 20,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 21,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 22,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 23,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 24,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 25,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 26,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 27,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 28,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 29,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_resh_home_grower",
+  "value_index": 30,
+  "verdict": "unreachable",
+  "note": "purdue.edu PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 32,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 33,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 34,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_kraeuter",
+  "value_index": 38,
+  "verdict": "verified",
+  "note": "Erntezeit table matches; field/garden harvest months"
+ },
+ {
+  "source_id": "kr_src_lwg_basilikum",
+  "value_index": 39,
+  "verdict": "verified",
+  "note": "matches"
+ },
+ {
+  "source_id": "kr_src_lwg_basilikum",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "matches"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 41,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 42,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 43,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 44,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 45,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 46,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 47,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 48,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 49,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 50,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 51,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 52,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 53,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 54,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 55,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 56,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 57,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_2019",
+  "value_index": 58,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 59,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 60,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 61,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 62,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 63,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 64,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 65,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 66,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 67,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 68,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 69,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 70,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 71,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 72,
+  "verdict": "verified",
+  "note": "experiment setting (NFT, all species): pH 6.0, EC 1.5 mS/cm held constant; not a crop recommendation"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 73,
+  "verdict": "verified",
+  "note": "experiment result: fresh mass rose up to ~15-16 DLI then fell (parsley, mint, sage); saturation point, not a recommended target"
+ },
+ {
+  "source_id": "kr_src_currey_litvin_2019",
+  "value_index": 74,
+  "verdict": "verified",
+  "note": "experiment result: fresh mass rose up to ~15-16 DLI then fell (parsley, mint, sage); saturation point, not a recommended target"
+ },
+ {
+  "source_id": "kr_src_safaei_2024",
+  "value_index": 75,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_safaei_2024",
+  "value_index": 76,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_safaei_2024",
+  "value_index": 77,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_usu_lemon_balm",
+  "value_index": 78,
+  "verdict": "verified",
+  "note": "matches (18-24 in, 2-3 ft; converted correctly)"
+ },
+ {
+  "source_id": "kr_src_usu_lemon_balm",
+  "value_index": 79,
+  "verdict": "verified",
+  "note": "matches (18-24 in, 2-3 ft; converted correctly)"
+ },
+ {
+  "source_id": "kr_src_kiepenkerl_majoran",
+  "value_index": 80,
+  "verdict": "verified",
+  "note": "matches (germination at 16-20 C)"
+ },
+ {
+  "source_id": "kr_src_kiepenkerl_majoran",
+  "value_index": 81,
+  "verdict": "verified",
+  "note": "matches (germination at 16-20 C)"
+ },
+ {
+  "source_id": "kr_src_kiepenkerl_majoran",
+  "value_index": 82,
+  "verdict": "verified",
+  "note": "matches (germination at 16-20 C)"
+ },
+ {
+  "source_id": "kr_src_umn_chives",
+  "value_index": 83,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_umn_chives",
+  "value_index": 84,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_umn_dill",
+  "value_index": 85,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_umn_dill",
+  "value_index": 86,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_umn_dill",
+  "value_index": 87,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_umn_parsley",
+  "value_index": 88,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_umn_parsley",
+  "value_index": 89,
+  "verdict": "not_checked",
+  "note": "excluded host (never contacted)"
+ },
+ {
+  "source_id": "kr_src_lfl_melisse_2001",
+  "value_index": 90,
+  "verdict": "unreachable",
+  "note": "lfl.bayern.de PDF returned 404"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 91,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 92,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 93,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 94,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 95,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 96,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 97,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 98,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 99,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_kohler_2020",
+  "value_index": 100,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu: access limited notice, no content"
+ },
+ {
+  "source_id": "kr_src_givens_2025",
+  "value_index": 101,
+  "verdict": "verified",
+  "note": "experiment result (DWC nutrient solution temperature, not root zone in soil): basil best at 25-30 C (duplicate of the other basil row, two cultivars)"
+ },
+ {
+  "source_id": "kr_src_givens_2025",
+  "value_index": 102,
+  "verdict": "verified",
+  "note": "experiment result (DWC nutrient solution temperature, not root zone in soil): basil best at 25-30 C (duplicate of the other basil row, two cultivars)"
+ },
+ {
+  "source_id": "kr_src_givens_2025",
+  "value_index": 103,
+  "verdict": "verified",
+  "note": "experiment result (DWC nutrient solution temperature, not root zone in soil): best at 25 C; cilantro 25 C is the top of tested 15-25 so not a proven optimum"
+ },
+ {
+  "source_id": "kr_src_givens_2025",
+  "value_index": 104,
+  "verdict": "verified",
+  "note": "experiment result (DWC nutrient solution temperature, not root zone in soil): greatest at 25 C in tested set"
+ },
+ {
+  "source_id": "kr_src_givens_2025",
+  "value_index": 105,
+  "verdict": "verified",
+  "note": "experiment result (DWC nutrient solution temperature, not root zone in soil): greatest at 25 C in tested set"
+ },
+ {
+  "source_id": "kr_src_chrysargyris_2019",
+  "value_index": 106,
+  "verdict": "verified",
+  "note": "experiment setting for spearmint (P varied 30-70 mg/L; N 200, K 375 fixed; pH/EC adjusted every 2 days; 16 plants/m2, 5 weeks); not a general target"
+ },
+ {
+  "source_id": "kr_src_chrysargyris_2019",
+  "value_index": 107,
+  "verdict": "verified",
+  "note": "experiment setting for spearmint (P varied 30-70 mg/L; N 200, K 375 fixed; pH/EC adjusted every 2 days; 16 plants/m2, 5 weeks); not a general target"
+ },
+ {
+  "source_id": "kr_src_chrysargyris_2019",
+  "value_index": 108,
+  "verdict": "verified",
+  "note": "experiment setting for spearmint (P varied 30-70 mg/L; N 200, K 375 fixed; pH/EC adjusted every 2 days; 16 plants/m2, 5 weeks); not a general target"
+ },
+ {
+  "source_id": "kr_src_chrysargyris_2019",
+  "value_index": 109,
+  "verdict": "verified",
+  "note": "experiment setting for spearmint (P varied 30-70 mg/L; N 200, K 375 fixed; pH/EC adjusted every 2 days; 16 plants/m2, 5 weeks); not a general target"
+ },
+ {
+  "source_id": "kr_src_chrysargyris_2019",
+  "value_index": 110,
+  "verdict": "verified",
+  "note": "experiment setting for spearmint (P varied 30-70 mg/L; N 200, K 375 fixed; pH/EC adjusted every 2 days; 16 plants/m2, 5 weeks); not a general target"
+ },
+ {
+  "source_id": "kr_src_wisconsin_rosemary",
+  "value_index": 111,
+  "verdict": "verified",
+  "note": "\"even at an ideal 60 F for 14 to 21 days\"; 60F=15.56C ok"
+ },
+ {
+  "source_id": "kr_src_wisconsin_rosemary",
+  "value_index": 112,
+  "verdict": "verified",
+  "note": "\"even at an ideal 60 F for 14 to 21 days\"; 60F=15.56C ok"
+ },
+ {
+  "source_id": "kr_src_ncsu_thyme",
+  "value_index": 113,
+  "verdict": "verified",
+  "note": "\"6 to 12 inches high\"; conversion ok"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 114,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 115,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 116,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 117,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 118,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 119,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 120,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 121,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 122,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 123,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 124,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 125,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 126,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 127,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 128,
+  "verdict": "verified",
+  "note": "experiment nutrient solution (modified Hoagland); mM/uM -> mg/L conversion checked"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 129,
+  "verdict": "verified",
+  "note": "15 days after sowing, seedlings moved to raft"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 130,
+  "verdict": "verified",
+  "note": "first harvest 18 DAT (second 32 DAT)"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 131,
+  "verdict": "verified",
+  "note": "55% day / 79% night greenhouse conditions (not a treatment); both rows lack day/night distinction"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 132,
+  "verdict": "verified",
+  "note": "55% day / 79% night greenhouse conditions (not a treatment); both rows lack day/night distinction"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 133,
+  "verdict": "verified",
+  "note": "density treatments D_Low 159 / D_High 317 pl/m2 (experiment factor)"
+ },
+ {
+  "source_id": "kr_src_ciriello_2021",
+  "value_index": 134,
+  "verdict": "verified",
+  "note": "density treatments D_Low 159 / D_High 317 pl/m2 (experiment factor)"
+ }
+]

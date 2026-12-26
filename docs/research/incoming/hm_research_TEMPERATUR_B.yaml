@@ -1,0 +1,243 @@
+schema: "hm_research_v1"
+group: "TEMPERATUR_B"
+generated_on: "2026-11-20"
+sources:
+  - id: tb_src_fao_tomato
+    title: "EcoCrop data sheet: Solanum lycopersicum (Lycopersicon esculentum), id 1379"
+    publisher: "FAO EcoCrop"
+    year: null
+    kind: government
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1379"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+  - id: tb_src_fao_pepper
+    title: "EcoCrop data sheet: Capsicum annuum, id 618"
+    publisher: "FAO EcoCrop"
+    year: null
+    kind: government
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=618"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+  - id: tb_src_fao_bean
+    title: "EcoCrop data sheet: Phaseolus vulgaris, id 1668"
+    publisher: "FAO EcoCrop"
+    year: null
+    kind: government
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1668"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+  - id: tb_src_fao_physalis
+    title: "EcoCrop data sheet: Physalis peruviana, id 1686"
+    publisher: "FAO EcoCrop"
+    year: null
+    kind: government
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1686"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+crops:
+  - scientific: "Solanum lycopersicum"
+    de: "Tomate"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum annuum"
+    de: "Paprika"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum chinense"
+    de: "Habanero / Chili"
+    new: false
+    why_suitable: null
+  - scientific: "Solanum melongena"
+    de: "Aubergine"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis sativus"
+    de: "Gurke"
+    new: false
+    why_suitable: null
+  - scientific: "Cucurbita pepo"
+    de: "Zucchini / Kürbis"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis melo"
+    de: "Melone"
+    new: false
+    why_suitable: null
+  - scientific: "Phaseolus vulgaris"
+    de: "Gartenbohne"
+    new: false
+    why_suitable: null
+  - scientific: "Pisum sativum"
+    de: "Erbse"
+    new: false
+    why_suitable: null
+  - scientific: "Physalis peruviana"
+    de: "Kapstachelbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria × ananassa"
+    de: "Erdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria vesca"
+    de: "Walderdbeere"
+    new: false
+    why_suitable: null
+values:
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: air_temperature_optimum
+    min: 20.0
+    max: 27.0
+    unit: "°C"
+    original: {min: 20, max: 27, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Optimal row"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_tomato
+    where: "dataSheet, row 'Temperat. requir.', Optimal"
+    quote: "Temperat. requir.: Optimal Min 20, Optimal Max 27; Absolute Min 7, Absolute Max 35 (Seite ohne Einheit)"
+    confidence: medium
+    comment: "Unit not printed on the EcoCrop page; EcoCrop uses °C by convention, not verified on the page. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field-type generic FAO value, not greenhouse-specific."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: air_temperature_min_growth
+    min: 7.0
+    max: 7.0
+    unit: "°C"
+    original: {min: 7, max: 7, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Absolute Min (TMIN field)"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_tomato
+    where: "dataSheet, row 'Temperat. requir.', Absolute Min"
+    quote: "Temperat. requir.: Optimal Min 20, Optimal Max 27; Absolute Min 7, Absolute Max 35 (Seite ohne Einheit)"
+    confidence: medium
+    comment: "Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. Unit assumed °C, see above."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: air_temperature_optimum
+    min: 17.0
+    max: 30.0
+    unit: "°C"
+    original: {min: 17, max: 30, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Optimal row"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_pepper
+    where: "dataSheet, row 'Temperat. requir.', Optimal"
+    quote: "Temperat. requir.: Optimal 17 to 30; Absolute 8 to 35 (no units are given on the page)"
+    confidence: medium
+    comment: "Unit not printed; assumed °C. Quote is WebFetch extraction. Field-type generic FAO value."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: air_temperature_min_growth
+    min: 8.0
+    max: 8.0
+    unit: "°C"
+    original: {min: 8, max: 8, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Absolute min"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_pepper
+    where: "dataSheet, row 'Temperat. requir.', Absolute"
+    quote: "Temperat. requir.: Optimal 17 to 30; Absolute 8 to 35 (no units are given on the page)"
+    confidence: medium
+    comment: "Mapped from EcoCrop absolute minimum; unit assumed °C. Quote is WebFetch extraction."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: air_temperature_optimum
+    min: 16.0
+    max: 25.0
+    unit: "°C"
+    original: {min: 16, max: 25, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Optimal row"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_bean
+    where: "dataSheet, row 'Temperat. requir.', Optimal"
+    quote: "Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 7, Absolute Max 32. The page does not state units."
+    confidence: medium
+    comment: "Unit not stated on page; assumed °C. Quote is WebFetch extraction. Field-type generic FAO value."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: air_temperature_min_growth
+    min: 7.0
+    max: 7.0
+    unit: "°C"
+    original: {min: 7, max: 7, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Absolute Min"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_bean
+    where: "dataSheet, row 'Temperat. requir.', Absolute Min"
+    quote: "Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 7, Absolute Max 32. The page does not state units."
+    confidence: medium
+    comment: "Mapped from EcoCrop absolute minimum; unit assumed °C. Quote is WebFetch extraction."
+  - crop: "Physalis peruviana"
+    variety: null
+    quantity: air_temperature_optimum
+    min: 16.0
+    max: 25.0
+    unit: "°C"
+    original: {min: 16, max: 25, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Optimal row"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_physalis
+    where: "dataSheet, row 'Temperat. requir.', Optimal"
+    quote: "Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 10, Absolute Max 32. The page does not state units for these values."
+    confidence: medium
+    comment: "Unit not stated on page; assumed °C. Quote is WebFetch extraction. Field-type generic FAO value."
+  - crop: "Physalis peruviana"
+    variety: null
+    quantity: air_temperature_min_growth
+    min: 10.0
+    max: 10.0
+    unit: "°C"
+    original: {min: 10, max: 10, unit: "not stated on page"}
+    basis: "EcoCrop 'Temperat. requir.' Absolute Min"
+    stage: whole_crop
+    system: null
+    source: tb_src_fao_physalis
+    where: "dataSheet, row 'Temperat. requir.', Absolute Min"
+    quote: "Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 10, Absolute Max 32. The page does not state units for these values."
+    confidence: medium
+    comment: "Mapped from EcoCrop absolute minimum; unit assumed °C. Quote is WebFetch extraction."
+traits: []
+gaps:
+  - crop: "Solanum lycopersicum"
+    quantities: [heat_stress_max]
+  - crop: "Capsicum annuum"
+    quantities: [heat_stress_max]
+  - crop: "Capsicum chinense"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Solanum melongena"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Cucumis sativus"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Cucurbita pepo"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Cucumis melo"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Phaseolus vulgaris"
+    quantities: [heat_stress_max]
+  - crop: "Pisum sativum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Physalis peruviana"
+    quantities: [heat_stress_max]
+  - crop: "Fragaria × ananassa"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Fragaria vesca"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+report: |
+  Kurz: Nur FAO EcoCrop-Datenblätter (dataSheet?id=…) lieferten belegbare Werte. Gefunden für Tomate (1379), Paprika C. annuum (618), Gartenbohne (1668), Kapstachelbeere (1686). Fuer die übrigen acht Kulturen lieferte die Suche keine EcoCrop-Seite (Suchtreffer waren Forschungsartikel); Lücken siehe gaps.
+  Einheit: Die EcoCrop-Seiten nennen keine Einheit. Die Werte sind als °C übernommen (EcoCrop-Konvention, nicht auf der Seite belegt); Confidence daher medium.
+  Zuordnung: "Absolute Min" wurde als air_temperature_min_growth übernommen (TMIN-Feld). "Absolute Max" wurde NICHT als heat_stress_max übernommen, weil EcoCrop es nicht als Stressgrenze beschreibt. Dadurch fehlt heat_stress_max für alle belegten Kulturen.
+  Quotes: Die Zitate sind die Zeilenextraktion durch WebFetch, keine wörtliche Seitenkopie. Vor Übernahme gegenprüfen.
+  Nicht verwendet: cales.arizona.edu und utia.tennessee.edu (HTTP 404 bzw. nur Suchausschnitt, nie geöffnet). Die Suchausschnitte mit 21–26 °C / 60–64 °F wurden nicht übernommen.
+  Neuheit: new ist überall false gesetzt, ohne Abgleich mit früheren Gruppen.

@@ -1,0 +1,4775 @@
+schema: "hm_research_v1"
+group: "FRUCHTGEMUESE"
+generated_on: "2026-11-03"
+sources:
+  - id: "fg_src_osu_ec"
+    title: "Electrical Conductivity and pH Guide for Hydroponics (HLA-6722)"
+    publisher: "Oklahoma State University Extension"
+    year: 2017
+    kind: "extension"
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_uf_tomato"
+    title: "Nutrient Solution Formulation for Hydroponic (Perlite, Rockwool, NFT) Tomatoes in Florida (HS796)"
+    publisher: "University of Florida IFAS Extension"
+    year: null
+    kind: "extension"
+    url: "https://edis.ifas.ufl.edu/publication/CV216/pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_aces_tomato"
+    title: "Greenhouse Tomato Production"
+    publisher: "Alabama Cooperative Extension System / Auburn University"
+    year: 2023
+    kind: "extension"
+    url: "https://www.aces.edu/blog/topics/crop-production/greenhouse-tomato-production/"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_aces_cucumber"
+    title: "Greenhouse Cucumber Production (ANR-2926)"
+    publisher: "Alabama Cooperative Extension System / Auburn University"
+    year: 2022
+    kind: "extension"
+    url: "https://www.aces.edu/blog/topics/crop-production/greenhouse-cucumber-production/"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_uaf_cucumber"
+    title: "Growing Cucumbers in Greenhouses (HGA-00434)"
+    publisher: "University of Alaska Fairbanks Cooperative Extension"
+    year: null
+    kind: "extension"
+    url: "https://www.uaf.edu/ces/publications/database/gardening/growing-cucumbers-greenhouses.php"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_lwg_seedlings"
+    title: "Jungpflanzen – selbst anziehen oder kaufen? (Infoschrift 2110)"
+    publisher: "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    year: null
+    kind: "government"
+    url: "https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/248203/index.php"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_iowa_germination"
+    title: "Germination Requirements for Annuals and Vegetables"
+    publisher: "Iowa State University Extension and Outreach"
+    year: null
+    kind: "extension"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_chinense_2020"
+    title: "Growth, chlorophyll fluorescence and gas exchange of pepper (Capsicum chinense Jacq.) plants in response\
+      \ to uptake and partitioning of nutrients"
+    publisher: "Chilean Journal of Agricultural Research"
+    year: 2020
+    kind: "peer_reviewed"
+    url: "https://www.scielo.cl/scielo.php?pid=S0718-58392020000400585&script=sci_arttext"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_strawberry_media_2023"
+    title: "Effect of different growing media on pomological and phytochemical parameters of Fragaria vesca ʻYellow\
+      \ Wonderʼ and Fragaria ×ananassa ʻCamarosaʼ: a comparative study"
+    publisher: "BMC Plant Biology / Springer Nature"
+    year: 2023
+    kind: "peer_reviewed"
+    url: "https://link.springer.com/article/10.1186/s12870-023-04409-2"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_vesca_2011"
+    title: "Effects of cultural cycles and nutrient solutions on plant growth, yield and fruit quality of alpine\
+      \ strawberry (Fragaria vesca L.) grown in hydroponics"
+    publisher: "Scientia Horticulturae / Università degli Studi di Napoli Federico II (Autorenabstract)"
+    year: 2011
+    kind: "peer_reviewed"
+    url: "https://www.iris.unina.it/handle/11588/393749"
+    paywall: false
+    licence_note: "Autorenabstract frei zugänglich; Volltext im Repositorium nicht hinterlegt; Repositorium nennt\
+      \ vorbehaltene Urheberrechte. Volltextzugang nicht geprüft."
+    accessed: "2026-11-03"
+  - id: "fg_src_resh_home"
+    title: "Hydroponics for the Home Grower – Auszug, Howard M. Resh"
+    publisher: "CRC Press; PDF bereitgestellt von Purdue University"
+    year: null
+    kind: "book"
+    url: "https://www.purdue.edu/hla/sites/master-gardener/wp-content/uploads/sites/9/2022/10/Pages-from-Hydroponics-for-the-Home-Grower-Howard-M-Resh-2.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_intech_nft_2017"
+    title: "Software for Calculation of Nutrient Solution for Fruits and Leafy Vegetables in NFT Hydroponic System"
+    publisher: "IntechOpen"
+    year: 2017
+    kind: "book"
+    url: "https://www.intechopen.com/chapters/58261"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_purdue_strawberry"
+    title: "Greenhouse Strawberry Production"
+    publisher: "Purdue University, Controlled Environment Agriculture"
+    year: null
+    kind: "university"
+    url: "https://www.purdue.edu/hla/sites/cea/wp-content/uploads/sites/15/2024/05/Greenhouse-Strawberry-Production.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_vt_dli"
+    title: "Calculating and Using Daily Light Integral (DLI): An Introductory Guide (SPES-720NP)"
+    publisher: "Virginia Cooperative Extension / Virginia Tech"
+    year: null
+    kind: "extension"
+    url: "https://www.soiltest.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-720/spes-720.html"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_illinois_strawberry"
+    title: "Hydroponic day-neutral strawberry production observations"
+    publisher: "University of Illinois Extension"
+    year: 2023
+    kind: "extension"
+    url: "https://extension.illinois.edu/blogs/commercial-fruit-and-vegetable-growers/2023-10-27-hydroponic-day-neutral-strawberry"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_bzfe_tomato"
+    title: "Tomaten: Auf dem Acker"
+    publisher: "Bundeszentrum für Ernährung / BLE"
+    year: 2026
+    kind: "government"
+    url: "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/tomaten/tomaten-auf-dem-acker"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_bzl_strawberry"
+    title: "Erdbeeren"
+    publisher: "Bundesinformationszentrum Landwirtschaft / BLE"
+    year: 2026
+    kind: "government"
+    url: "https://www.landwirtschaft.de/einkauf/lebensmittel/pflanzliche-lebensmittel/erdbeeren"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_bzfe_cucumber"
+    title: "Vom Snack bis ins Einmachglas – Gurken für jede Gelegenheit"
+    publisher: "Bundeszentrum für Ernährung / BLE"
+    year: null
+    kind: "government"
+    url: "https://www.bzfe.de/presse/pressemeldungen-archiv/vom-snack-bis-ins-einmachglas"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_umn_beans"
+    title: "Growing beans in home gardens"
+    publisher: "University of Minnesota Extension"
+    year: 2024
+    kind: "extension"
+    url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-beans"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_umn_midsummer"
+    title: "Planting vegetables in midsummer for fall harvest"
+    publisher: "University of Minnesota Extension"
+    year: 2026
+    kind: "extension"
+    url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-vegetables-in-midsummer-for-fall-harvest"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_umn_eggplant"
+    title: "Growing eggplant in home gardens"
+    publisher: "University of Minnesota Extension"
+    year: 2024
+    kind: "extension"
+    url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-eggplant"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_umn_peppers"
+    title: "Growing peppers"
+    publisher: "University of Minnesota Extension"
+    year: 2026
+    kind: "extension"
+    url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-peppers"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_lwg_varieties"
+    title: "Gemüsesorten für den Freizeitgärtner"
+    publisher: "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    year: null
+    kind: "government"
+    url: "https://lwg.bayern.de/mam/cms06/gartenakademie/dateien/gem%C3%BCsesorten_2017.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_lwg_strawberry"
+    title: "Neustart bei Erdbeeren"
+    publisher: "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    year: null
+    kind: "government"
+    url: "https://www.lwg.bayern.de/gartenakademie/gartendokumente/gartencast/279627/index.php"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_thuenen_2025"
+    title: "Steckbriefe zum Gartenbau in Deutschland: Gemüsebau, 29.10.2025"
+    publisher: "Thünen-Institut"
+    year: 2025
+    kind: "government"
+    url: "https://www.thuenen.de/media/ti-themenfelder/Pflanzenproduktion/Gartenbau/2025-10-29_Steckbrief_Gemuesebau.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_frontiers_tomato_2014"
+    title: "Guidelines to use tomato in experiments with a controlled environment"
+    publisher: "Frontiers in Plant Science; Schwarz, Thompson und Kläring"
+    year: 2014
+    kind: "peer_reviewed"
+    url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2014.00625/full"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_uf_pepper"
+    title: "Growing Bell Peppers in Soilless Culture under Open Shade Structures (HS-1113)"
+    publisher: "University of Florida IFAS Extension"
+    year: 2007
+    kind: "extension"
+    url: "https://edis.ifas.ufl.edu/publication/HS368/pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "fg_src_hessen_eggplant"
+    title: "Auberginen – salzen oder nicht salzen?"
+    publisher: "VerbraucherFenster Hessen"
+    year: 2024
+    kind: "government"
+    url: "https://verbraucherfenster.hessen.de/ernaehrung/obst-gemuese/auberginen-salzen-oder-nicht-salzen"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+crops:
+  - scientific: "Solanum lycopersicum"
+    de: "Tomate"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum annuum"
+    de: "Paprika"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum chinense"
+    de: "Chili"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis sativus"
+    de: "Gurke"
+    new: false
+    why_suitable: null
+  - scientific: "Solanum melongena"
+    de: "Aubergine"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria × ananassa"
+    de: "Erdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria vesca"
+    de: "Walderdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Phaseolus vulgaris"
+    de: "Bohne"
+    new: false
+    why_suitable: null
+values:
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ec"
+    min: 2
+    max: 4
+    unit: "mS/cm"
+    original:
+      min: 2
+      max: 4
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Tomate"
+    quote: "2.0"
+    confidence: "medium"
+    comment: "Gesamt-EC aus Messanweisung abgeleitet; Stadium/System ungenannt."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6.5
+    unit: "pH"
+    original:
+      min: 6
+      max: 6.5
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Tomate"
+    quote: "6"
+    confidence: "medium"
+    comment: "Allgemeine Hydroponiktabelle; Stadium/System ungenannt."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ec"
+    min: 0.8
+    max: 1.8
+    unit: "mS/cm"
+    original:
+      min: 0.8
+      max: 1.8
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Paprika"
+    quote: "0.8"
+    confidence: "medium"
+    comment: "Gesamt-EC aus Messanweisung abgeleitet; Stadium/System ungenannt."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Paprika"
+    quote: "5.5"
+    confidence: "medium"
+    comment: "Allgemeine Hydroponiktabelle; Stadium/System ungenannt."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ec"
+    min: 1.7
+    max: 2
+    unit: "mS/cm"
+    original:
+      min: 1.7
+      max: 2
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Gurke"
+    quote: "1.7"
+    confidence: "medium"
+    comment: "Gesamt-EC aus Messanweisung abgeleitet; Stadium/System ungenannt."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ph"
+    min: 5
+    max: 5.5
+    unit: "pH"
+    original:
+      min: 5
+      max: 5.5
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Gurke"
+    quote: "5.0"
+    confidence: "medium"
+    comment: "Allgemeine Hydroponiktabelle; Stadium/System ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "ec"
+    min: 2.5
+    max: 3.5
+    unit: "mS/cm"
+    original:
+      min: 2.5
+      max: 3.5
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Aubergine"
+    quote: "2.5"
+    confidence: "medium"
+    comment: "Gesamt-EC aus Messanweisung abgeleitet; Stadium/System ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6
+    unit: "pH"
+    original:
+      min: 6
+      max: 6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Aubergine"
+    quote: "6"
+    confidence: "medium"
+    comment: "Allgemeine Hydroponiktabelle; Stadium/System ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ec"
+    min: 1.8
+    max: 2.2
+    unit: "mS/cm"
+    original:
+      min: 1.8
+      max: 2.2
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Erdbeere"
+    quote: "1.8"
+    confidence: "medium"
+    comment: "Gesamt-EC aus Messanweisung abgeleitet; Stadium/System ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6
+    unit: "pH"
+    original:
+      min: 6
+      max: 6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Erdbeere"
+    quote: "6"
+    confidence: "medium"
+    comment: "Allgemeine Hydroponiktabelle; Stadium/System ungenannt."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ec"
+    min: 2
+    max: 4
+    unit: "mS/cm"
+    original:
+      min: 2
+      max: 4
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Bohne"
+    quote: "2.0"
+    confidence: "medium"
+    comment: "Gesamt-EC aus Messanweisung abgeleitet; Stadium/System ungenannt."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6
+    unit: "pH"
+    original:
+      min: 6
+      max: 6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_osu_ec"
+    where: "Table2; Bohne"
+    quote: "6"
+    confidence: "medium"
+    comment: "Allgemeine Hydroponiktabelle; Stadium/System ungenannt."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_N"
+    min: 70
+    max: 70
+    unit: "mg/L"
+    original:
+      min: 70
+      max: 70
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; N; Spalte1"
+    quote: "70"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; P; Spalte1"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_K"
+    min: 120
+    max: 120
+    unit: "mg/L"
+    original:
+      min: 120
+      max: 120
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; K; Spalte1"
+    quote: "120"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Ca; Spalte1"
+    quote: "150"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 40
+    max: 40
+    unit: "mg/L"
+    original:
+      min: 40
+      max: 40
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Mg; Spalte1"
+    quote: "40"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_S"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; S; Spalte1"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 2.8
+    max: 2.8
+    unit: "mg/L"
+    original:
+      min: 2.8
+      max: 2.8
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Fe; Spalte1"
+    quote: "2.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original:
+      min: 0.2
+      max: 0.2
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Cu; Spalte1"
+    quote: "0.2"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.8
+    max: 0.8
+    unit: "mg/L"
+    original:
+      min: 0.8
+      max: 0.8
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Mn; Spalte1"
+    quote: "0.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Zn; Spalte1"
+    quote: "0.3"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.7
+    max: 0.7
+    unit: "mg/L"
+    original:
+      min: 0.7
+      max: 0.7
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; B; Spalte1"
+    quote: "0.7"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "ppm"
+    basis: null
+    stage: "vegetative"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Mo; Spalte1"
+    quote: "0.05"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Auspflanzen–erster Blütenstand."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_N"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; N; Spalte5"
+    quote: "150"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; P; Spalte5"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_K"
+    min: 200
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 200
+      max: 200
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; K; Spalte5"
+    quote: "200"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Ca; Spalte5"
+    quote: "150"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Mg; Spalte5"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_S"
+    min: 60
+    max: 60
+    unit: "mg/L"
+    original:
+      min: 60
+      max: 60
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; S; Spalte5"
+    quote: "60"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 2.8
+    max: 2.8
+    unit: "mg/L"
+    original:
+      min: 2.8
+      max: 2.8
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Fe; Spalte5"
+    quote: "2.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original:
+      min: 0.2
+      max: 0.2
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Cu; Spalte5"
+    quote: "0.2"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.8
+    max: 0.8
+    unit: "mg/L"
+    original:
+      min: 0.8
+      max: 0.8
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Mn; Spalte5"
+    quote: "0.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Zn; Spalte5"
+    quote: "0.3"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.7
+    max: 0.7
+    unit: "mg/L"
+    original:
+      min: 0.7
+      max: 0.7
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; B; Spalte5"
+    quote: "0.7"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "ppm"
+    basis: null
+    stage: "flowering_fruiting"
+    system: null
+    source: "fg_src_uf_tomato"
+    where: "Tabelle1/S.4; Mo; Spalte5"
+    quote: "0.05"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS796; Fünfter Blütenstand–Kulturende."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_N"
+    min: 70
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 70
+      max: 150
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile N"
+    quote: "70–150"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile P"
+    quote: "50"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_K"
+    min: 120
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 120
+      max: 200
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile K"
+    quote: "120–200"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Ca"
+    quote: "150"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 40
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 40
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Mg"
+    quote: "40-50"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_S"
+    min: 50
+    max: 60
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 60
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile S"
+    quote: "50–60"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 2.8
+    max: 2.8
+    unit: "mg/L"
+    original:
+      min: 2.8
+      max: 2.8
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Fe"
+    quote: "2.8"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original:
+      min: 0.2
+      max: 0.2
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Cu"
+    quote: "0.2"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.8
+    max: 0.8
+    unit: "mg/L"
+    original:
+      min: 0.8
+      max: 0.8
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Mn"
+    quote: "0.8"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Zn"
+    quote: "0.3"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.7
+    max: 0.7
+    unit: "mg/L"
+    original:
+      min: 0.7
+      max: 0.7
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile B"
+    quote: "0.7"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Table 1, Spalte Nutrient Solution Concentration Ranges, Zeile Mo"
+    quote: "0.05"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Hochmuth; Lösungsspalte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_N"
+    min: 80
+    max: 80
+    unit: "mg/L"
+    original:
+      min: 80
+      max: 80
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; N; Spalte1"
+    quote: "80"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; P; Spalte1"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_K"
+    min: 120
+    max: 120
+    unit: "mg/L"
+    original:
+      min: 120
+      max: 120
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; K; Spalte1"
+    quote: "120"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Ca; Spalte1"
+    quote: "150"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 40
+    max: 40
+    unit: "mg/L"
+    original:
+      min: 40
+      max: 40
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Mg; Spalte1"
+    quote: "40"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_S"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; S; Spalte1"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 2.8
+    max: 2.8
+    unit: "mg/L"
+    original:
+      min: 2.8
+      max: 2.8
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Fe; Spalte1"
+    quote: "2.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original:
+      min: 0.2
+      max: 0.2
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Cu; Spalte1"
+    quote: "0.2"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.8
+    max: 0.8
+    unit: "mg/L"
+    original:
+      min: 0.8
+      max: 0.8
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Mn; Spalte1"
+    quote: "0.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Zn; Spalte1"
+    quote: "0.3"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.7
+    max: 0.7
+    unit: "mg/L"
+    original:
+      min: 0.7
+      max: 0.7
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; B; Spalte1"
+    quote: "0.7"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "ppm mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Mo; Spalte1"
+    quote: "0.05"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Auspflanzen–erste Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_N"
+    min: 130
+    max: 130
+    unit: "mg/L"
+    original:
+      min: 130
+      max: 130
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; N; Spalte2"
+    quote: "130"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; P; Spalte2"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_K"
+    min: 200
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 200
+      max: 200
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; K; Spalte2"
+    quote: "200"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Ca; Spalte2"
+    quote: "150"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Mg; Spalte2"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_S"
+    min: 60
+    max: 60
+    unit: "mg/L"
+    original:
+      min: 60
+      max: 60
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; S; Spalte2"
+    quote: "60"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 2.8
+    max: 2.8
+    unit: "mg/L"
+    original:
+      min: 2.8
+      max: 2.8
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Fe; Spalte2"
+    quote: "2.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original:
+      min: 0.2
+      max: 0.2
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Cu; Spalte2"
+    quote: "0.2"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.8
+    max: 0.8
+    unit: "mg/L"
+    original:
+      min: 0.8
+      max: 0.8
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Mn; Spalte2"
+    quote: "0.8"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Zn; Spalte2"
+    quote: "0.3"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.7
+    max: 0.7
+    unit: "mg/L"
+    original:
+      min: 0.7
+      max: 0.7
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; B; Spalte2"
+    quote: "0.7"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "ppm mg/L"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "fg_src_uf_pepper"
+    where: "Tabelle1/S.3; Mo; Spalte2"
+    quote: "0.05"
+    confidence: "high"
+    comment: "Rezept UF/IFAS HS1113; Nach erster Blüte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_N"
+    min: 150
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 200
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile N"
+    quote: "150–200"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile P"
+    quote: "50"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_K"
+    min: 300
+    max: 500
+    unit: "mg/L"
+    original:
+      min: 300
+      max: 500
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile K"
+    quote: "300–500"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 150
+    max: 300
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 300
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Ca"
+    quote: "150–300"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Mg"
+    quote: "50"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_S"
+    min: 50
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 200
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile S"
+    quote: "50–200"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 6
+    max: 6
+    unit: "mg/L"
+    original:
+      min: 6
+      max: 6
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Fe"
+    quote: "6"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 1
+    max: 1
+    unit: "mg/L"
+    original:
+      min: 1
+      max: 1
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Mn"
+    quote: "1"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.3
+    max: 0.5
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.5
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile B"
+    quote: "0.3–0.5"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.1
+    max: 0.1
+    unit: "mg/L"
+    original:
+      min: 0.1
+      max: 0.1
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Cu"
+    quote: "0.1"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.5
+    max: 0.5
+    unit: "mg/L"
+    original:
+      min: 0.5
+      max: 0.5
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Zn"
+    quote: "0.5"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_cucumber"
+    where: "Table 2, Spalte Nutrient Solution Concentration Ranges, Zeile Mo"
+    quote: "0.05"
+    confidence: "medium"
+    comment: "Rezeptübersicht Mills/Jones und Papadopoulos; Lösungsspalte."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_NO3_N"
+    min: 179
+    max: 179
+    unit: "mg/L"
+    original:
+      min: 179
+      max: 179
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; NO3_N"
+    quote: "179"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_P"
+    min: 46
+    max: 46
+    unit: "mg/L"
+    original:
+      min: 46
+      max: 46
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; P"
+    quote: "46"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_K"
+    min: 303
+    max: 303
+    unit: "mg/L"
+    original:
+      min: 303
+      max: 303
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; K"
+    quote: "303"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 127
+    max: 127
+    unit: "mg/L"
+    original:
+      min: 127
+      max: 127
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Ca"
+    quote: "127"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 39
+    max: 39
+    unit: "mg/L"
+    original:
+      min: 39
+      max: 39
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Mg"
+    quote: "39"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_S"
+    min: 48
+    max: 48
+    unit: "mg/L"
+    original:
+      min: 48
+      max: 48
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; S"
+    quote: "48"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; B"
+    quote: "0.3"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Cu"
+    quote: "0.05"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 3.2
+    max: 3.2
+    unit: "mg/L"
+    original:
+      min: 3.2
+      max: 3.2
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Fe"
+    quote: "3.2"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.6
+    max: 0.6
+    unit: "mg/L"
+    original:
+      min: 0.6
+      max: 0.6
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Mn"
+    quote: "0.6"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Mo"
+    quote: "0.05"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Eggplant; Zn"
+    quote: "0.3"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_NO3_N"
+    min: 125
+    max: 125
+    unit: "mg/L"
+    original:
+      min: 125
+      max: 125
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; NO3_N"
+    quote: "125"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_P"
+    min: 46
+    max: 46
+    unit: "mg/L"
+    original:
+      min: 46
+      max: 46
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; P"
+    quote: "46"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_K"
+    min: 176
+    max: 176
+    unit: "mg/L"
+    original:
+      min: 176
+      max: 176
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; K"
+    quote: "176"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 119
+    max: 119
+    unit: "mg/L"
+    original:
+      min: 119
+      max: 119
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Ca"
+    quote: "119"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 24
+    max: 24
+    unit: "mg/L"
+    original:
+      min: 24
+      max: 24
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Mg"
+    quote: "24"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_S"
+    min: 32
+    max: 32
+    unit: "mg/L"
+    original:
+      min: 32
+      max: 32
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; S"
+    quote: "32"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original:
+      min: 0.2
+      max: 0.2
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; B"
+    quote: "0.2"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.03
+    max: 0.03
+    unit: "mg/L"
+    original:
+      min: 0.03
+      max: 0.03
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Cu"
+    quote: "0.03"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 2.5
+    max: 2.5
+    unit: "mg/L"
+    original:
+      min: 2.5
+      max: 2.5
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Fe"
+    quote: "2.5"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.4
+    max: 0.4
+    unit: "mg/L"
+    original:
+      min: 0.4
+      max: 0.4
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Mn"
+    quote: "0.4"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.05
+    max: 0.05
+    unit: "mg/L"
+    original:
+      min: 0.05
+      max: 0.05
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Mo"
+    quote: "0.05"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: "nft"
+    source: "fg_src_intech_nft_2017"
+    where: "Table7; Strawberry; Zn"
+    quote: "0.3"
+    confidence: "medium"
+    comment: "Rezept Castellane&Araújo(1995); Stadium ungenannt."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ec"
+    min: 2
+    max: 2.5
+    unit: "mS/cm"
+    original:
+      min: 2
+      max: 2.5
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Fertilization and Irrigation"
+    quote: "2. 0"
+    confidence: "high"
+    comment: null
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.5
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 6.5
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Fertilization and Irrigation"
+    quote: "5. 5"
+    confidence: "high"
+    comment: null
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "nutrient_N"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "ppm"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_aces_tomato"
+    where: "Seedling Production"
+    quote: "50"
+    confidence: "high"
+    comment: "Nach Erscheinen erster echter Blätter."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 21.111111
+    max: 23.888889
+    unit: "°C"
+    original:
+      min: 70
+      max: 75
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Tomato"
+    quote: "70-75"
+    confidence: "medium"
+    comment: "Ideale Lufttemperatur bei Keimung laut Tabellenlegende. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "germination_days"
+    min: 6
+    max: 12
+    unit: "Tage"
+    original:
+      min: 6
+      max: 12
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Tomato"
+    quote: "6-12"
+    confidence: "high"
+    comment: "Bei Bohne Direktsaat im Freiland."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 35
+    max: 49
+    unit: "Tage"
+    original:
+      min: 5
+      max: 7
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Tomato"
+    quote: "5-7"
+    confidence: "medium"
+    comment: "Wochen ×7; Aussaat bis Freilandpflanzung."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 21.111111
+    max: 23.888889
+    unit: "°C"
+    original:
+      min: 70
+      max: 75
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Pepper"
+    quote: "70-75"
+    confidence: "medium"
+    comment: "Ideale Lufttemperatur bei Keimung laut Tabellenlegende. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 10
+    unit: "Tage"
+    original:
+      min: 7
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Pepper"
+    quote: "7-10"
+    confidence: "high"
+    comment: "Bei Bohne Direktsaat im Freiland."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 42
+    max: 56
+    unit: "Tage"
+    original:
+      min: 6
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Pepper"
+    quote: "6-8"
+    confidence: "medium"
+    comment: "Wochen ×7; Aussaat bis Freilandpflanzung."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 23.888889
+    max: 26.666667
+    unit: "°C"
+    original:
+      min: 75
+      max: 80
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Cucumber"
+    quote: "75-80"
+    confidence: "medium"
+    comment: "Ideale Lufttemperatur bei Keimung laut Tabellenlegende. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "germination_days"
+    min: 3
+    max: 10
+    unit: "Tage"
+    original:
+      min: 3
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Cucumber"
+    quote: "3-10"
+    confidence: "high"
+    comment: "Bei Bohne Direktsaat im Freiland."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "propagation_duration"
+    min: 21
+    max: 28
+    unit: "Tage"
+    original:
+      min: 3
+      max: 4
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Cucumber"
+    quote: "3-4"
+    confidence: "medium"
+    comment: "Wochen ×7; Aussaat bis Freilandpflanzung."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 21.111111
+    max: 23.888889
+    unit: "°C"
+    original:
+      min: 70
+      max: 75
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Eggplant"
+    quote: "70-75"
+    confidence: "medium"
+    comment: "Ideale Lufttemperatur bei Keimung laut Tabellenlegende. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 10
+    unit: "Tage"
+    original:
+      min: 7
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Eggplant"
+    quote: "7-10"
+    confidence: "high"
+    comment: "Bei Bohne Direktsaat im Freiland."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "propagation_duration"
+    min: 42
+    max: 56
+    unit: "Tage"
+    original:
+      min: 6
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Eggplant"
+    quote: "6-8"
+    confidence: "medium"
+    comment: "Wochen ×7; Aussaat bis Freilandpflanzung."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 21.111111
+    max: 26.666667
+    unit: "°C"
+    original:
+      min: 70
+      max: 80
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Beans"
+    quote: "70-80"
+    confidence: "medium"
+    comment: "Ideale Lufttemperatur bei Keimung laut Tabellenlegende. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "germination_days"
+    min: 8
+    max: 10
+    unit: "Tage"
+    original:
+      min: 8
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "fg_src_iowa_germination"
+    where: "Tabelle Vegetables/Herbs; Beans"
+    quote: "8-10"
+    confidence: "high"
+    comment: "Bei Bohne Direktsaat im Freiland."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 22
+    max: 22
+    unit: "°C"
+    original:
+      min: 22
+      max: 22
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_lwg_seedlings"
+    where: "Kulturabschnitt Tomate"
+    quote: "Keimtemperatur 22 °C"
+    confidence: "high"
+    comment: "Empfohlene Keimtemperatur; Anzuchtmedium nicht festgelegt."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 25
+    max: 25
+    unit: "°C"
+    original:
+      min: 25
+      max: 25
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_lwg_seedlings"
+    where: "Kulturabschnitt Paprika"
+    quote: "Keimtemperatur 25 °C"
+    confidence: "high"
+    comment: "Empfohlene Keimtemperatur; Anzuchtmedium nicht festgelegt."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 25
+    max: 25
+    unit: "°C"
+    original:
+      min: 25
+      max: 25
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_lwg_seedlings"
+    where: "Kulturabschnitt Gurke"
+    quote: "Keimtemperatur 25 °C"
+    confidence: "high"
+    comment: "Empfohlene Keimtemperatur; Anzuchtmedium nicht festgelegt."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 26.666667
+    max: 27.777778
+    unit: "°C"
+    original:
+      min: 80
+      max: 82
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_uaf_cucumber"
+    where: "Seeding"
+    quote: "80° to 82°F"
+    confidence: "medium"
+    comment: "Samenlose Gewächshausgurken. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 21.111111
+    max: 23.888889
+    unit: "°C"
+    original:
+      min: 70
+      max: 75
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_uaf_cucumber"
+    where: "Seeding"
+    quote: "70° to 75°F"
+    confidence: "medium"
+    comment: "Samenbildende Typen. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "germination_temperature_min"
+    min: 15.555556
+    max: 15.555556
+    unit: "°C"
+    original:
+      min: 60
+      max: 60
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_uaf_cucumber"
+    where: "Seeding"
+    quote: "60°F"
+    confidence: "medium"
+    comment: "Empfohlene Mindesttemperatur des Keimsubstrats; kein experimentelles Kardinalminimum. °C=(°F−32)×5/9;\
+      \ auf 6 Dezimalstellen gerundet."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "propagation_duration"
+    min: 14
+    max: 21
+    unit: "Tage"
+    original:
+      min: 2
+      max: 3
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "greenhouse"
+    source: "fg_src_uaf_cucumber"
+    where: "The Greenhouse Environment"
+    quote: "Two to three weeks"
+    confidence: "medium"
+    comment: "Wochen ×7."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 50
+    max: 70
+    unit: "Tage"
+    original:
+      min: 50
+      max: 70
+      unit: "Tage"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "fg_src_uaf_cucumber"
+    where: "The Greenhouse Environment"
+    quote: "50 to 70"
+    confidence: "high"
+    comment: "Tage ab Aussaat."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 23.888889
+    max: 26.666667
+    unit: "°C"
+    original:
+      min: 75
+      max: 80
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_uaf_cucumber"
+    where: "The Greenhouse Environment"
+    quote: "75° to 80°F"
+    confidence: "medium"
+    comment: "°C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "photoperiod"
+    min: 14
+    max: 14
+    unit: "h"
+    original:
+      min: 14
+      max: 14
+      unit: "h"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_uaf_cucumber"
+    where: "Seeding"
+    quote: "14"
+    confidence: "high"
+    comment: "Mindestens; max=min kodiert nur den Mindestwert, keine Obergrenze."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "plants_per_slot"
+    min: 1
+    max: 2
+    unit: "Pflanzen/Pflanzplatz"
+    original:
+      min: 1
+      max: 2
+      unit: "Pflanzen/Pflanzplatz"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_uaf_cucumber"
+    where: "The Greenhouse Environment"
+    quote: "One or two"
+    confidence: "high"
+    comment: "Je Behälter mit 5–8 US-gal Substrat; keine Festlegung für Dutch Bucket."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: "vegetative"
+    system: "nft"
+    source: "fg_src_chinense_2020"
+    where: "Materials and Methods, Nutrient solutions; PDF S.586"
+    quote: "5.5-6.0"
+    confidence: "high"
+    comment: "Versuchsparameter, kein nachgewiesenes Optimum."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "ppfd"
+    min: 450
+    max: 450
+    unit: "µmol/m²/s"
+    original:
+      min: 450
+      max: 450
+      unit: "µmol/m²/s"
+    basis: null
+    stage: "vegetative"
+    system: "nft"
+    source: "fg_src_chinense_2020"
+    where: "Materials and Methods, Plant material; PDF S.586"
+    quote: "450"
+    confidence: "high"
+    comment: "Versuchsparameter."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "photoperiod"
+    min: 16
+    max: 16
+    unit: "h"
+    original:
+      min: 16
+      max: 16
+      unit: "h Licht"
+    basis: null
+    stage: "vegetative"
+    system: "nft"
+    source: "fg_src_chinense_2020"
+    where: "Materials and Methods, Plant material; PDF S.586"
+    quote: "16:8"
+    confidence: "high"
+    comment: "Versuchszyklus Licht:Dunkel=16:8."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "dark_period"
+    min: 8
+    max: 8
+    unit: "h"
+    original:
+      min: 8
+      max: 8
+      unit: "h Dunkel"
+    basis: null
+    stage: "vegetative"
+    system: "nft"
+    source: "fg_src_chinense_2020"
+    where: "Materials and Methods, Plant material; PDF S.586"
+    quote: "16:8"
+    confidence: "high"
+    comment: "Versuchszyklus; kein biologisches Mindestbedürfnis."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "humidity"
+    min: 60
+    max: 60
+    unit: "% rF"
+    original:
+      min: 60
+      max: 60
+      unit: "% rF"
+    basis: null
+    stage: "vegetative"
+    system: "nft"
+    source: "fg_src_chinense_2020"
+    where: "Materials and Methods, Plant material; PDF S.586"
+    quote: "60%"
+    confidence: "high"
+    comment: "Versuchsparameter."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "propagation_duration"
+    min: 50
+    max: 50
+    unit: "Tage"
+    original:
+      min: 50
+      max: 50
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_chinense_2020"
+    where: "Materials and Methods, Plant material; PDF S.586"
+    quote: "50"
+    confidence: "high"
+    comment: "Versuch: Aussaat bis Transfer in NFT."
+  - crop: "Fragaria × ananassa"
+    variety: "Camarosa"
+    quantity: "ec"
+    min: 1.5
+    max: 1.8
+    unit: "mS/cm"
+    original:
+      min: 1.5
+      max: 1.8
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: null
+    system: "substrate"
+    source: "fg_src_strawberry_media_2023"
+    where: "Material and method; Soilless media"
+    quote: "1.50–1.80"
+    confidence: "high"
+    comment: "Versuchsführung in Kokossäcken, Antalya; keine Optimierung des EC."
+  - crop: "Fragaria × ananassa"
+    variety: "Camarosa"
+    quantity: "ph"
+    min: 5.8
+    max: 5.8
+    unit: "pH"
+    original:
+      min: 5.8
+      max: 5.8
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: "substrate"
+    source: "fg_src_strawberry_media_2023"
+    where: "Material and method; Soilless media"
+    quote: "5.8"
+    confidence: "high"
+    comment: "Versuchsführung in Kokossäcken, Antalya."
+  - crop: "Fragaria vesca"
+    variety: "Yellow Wonder"
+    quantity: "ec"
+    min: 1.5
+    max: 1.8
+    unit: "mS/cm"
+    original:
+      min: 1.5
+      max: 1.8
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: null
+    system: "substrate"
+    source: "fg_src_strawberry_media_2023"
+    where: "Material and method; Soilless media"
+    quote: "1.50–1.80"
+    confidence: "high"
+    comment: "Versuchsführung in Kokossäcken, Antalya; keine Optimierung des EC."
+  - crop: "Fragaria vesca"
+    variety: "Yellow Wonder"
+    quantity: "ph"
+    min: 5.8
+    max: 5.8
+    unit: "pH"
+    original:
+      min: 5.8
+      max: 5.8
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: "substrate"
+    source: "fg_src_strawberry_media_2023"
+    where: "Material and method; Soilless media"
+    quote: "5.8"
+    confidence: "high"
+    comment: "Versuchsführung in Kokossäcken, Antalya."
+  - crop: "Fragaria vesca"
+    variety: null
+    quantity: "ec"
+    min: 1.3
+    max: 1.3
+    unit: "mS/cm"
+    original:
+      min: 1.3
+      max: 1.3
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: "flowering_fruiting"
+    system: "nft"
+    source: "fg_src_vesca_2011"
+    where: "Abstract; letzter Absatz"
+    quote: "1.3mScm−1"
+    confidence: "high"
+    comment: "Frühjahr; günstigste Gesamternte. Nur Autorenabstract gelesen; Süditalien."
+  - crop: "Fragaria vesca"
+    variety: null
+    quantity: "ec"
+    min: 2.2
+    max: 2.2
+    unit: "mS/cm"
+    original:
+      min: 2.2
+      max: 2.2
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: "flowering_fruiting"
+    system: "nft"
+    source: "fg_src_vesca_2011"
+    where: "Abstract; letzter Absatz"
+    quote: "2.2mScm−1"
+    confidence: "high"
+    comment: "Winter; beste Fruchtqualität, kein Mehrertrag belegt. Nur Autorenabstract gelesen; Süditalien."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "dli"
+    min: 20
+    max: 30
+    unit: "mol/m²/d"
+    original:
+      min: 20
+      max: 30
+      unit: "mol/m²/d"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_vt_dli"
+    where: "Table 3, Tomato"
+    quote: "20−30"
+    confidence: "medium"
+    comment: "Allgemeine Richtwerte, kein ausgewiesenes Stadium/System."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "dli"
+    min: 20
+    max: 30
+    unit: "mol/m²/d"
+    original:
+      min: 20
+      max: 30
+      unit: "mol/m²/d"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_vt_dli"
+    where: "Table 3, Cucumber"
+    quote: "20−30"
+    confidence: "medium"
+    comment: "Allgemeine Richtwerte, kein ausgewiesenes Stadium/System."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "humidity"
+    min: 60
+    max: 70
+    unit: "% rF"
+    original:
+      min: 60
+      max: 70
+      unit: "% rF"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "The Greenhouse Environment"
+    quote: "60"
+    confidence: "high"
+    comment: null
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "dli"
+    min: 30
+    max: 30
+    unit: "mol/m²/d"
+    original:
+      min: 30
+      max: 30
+      unit: "mol/m²/d"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "Harvesting and Fruit Quality"
+    quote: "30"
+    confidence: "high"
+    comment: "Quelle: DLI 30 oder höher; min=max bezeichnet Schwelle, keine Obergrenze."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 49
+    max: 49
+    unit: "Tage"
+    original:
+      min: 7
+      max: 7
+      unit: "Wochen"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "Einleitung"
+    quote: "7"
+    confidence: "medium"
+    comment: "Frühestangabe: bereits 7 Wochen ab Aussaat; ×7."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "harvest_duration"
+    min: 84
+    max: 84
+    unit: "Tage"
+    original:
+      min: 12
+      max: 12
+      unit: "Wochen"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "Harvesting and Fruit Quality"
+    quote: "12-week"
+    confidence: "medium"
+    comment: "Bezugsdauer des Ertragsbeispiels, keine maximale Erntedauer; ×7."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "yield_per_plant"
+    min: 9.0718474
+    max: 11.33980925
+    unit: "kg"
+    original:
+      min: 20
+      max: 25
+      unit: "lb/Pflanze"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "Harvesting and Fruit Quality"
+    quote: "20 to 25"
+    confidence: "medium"
+    comment: "Frühjahrskultur; Ernte über 12 Wochen, kein Ganzjahresertrag; lb ×0.45359237."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "piece_weight"
+    min: 0.3
+    max: 0.4
+    unit: "kg"
+    original:
+      min: 300
+      max: 400
+      unit: "g"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "Harvesting and Fruit Quality; English types"
+    quote: "300 to 400"
+    confidence: "medium"
+    comment: "Typ englische Schlangengurke; g/1000."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.3048
+    max: 0.4572
+    unit: "m"
+    original:
+      min: 12
+      max: 18
+      unit: "inch"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_aces_cucumber"
+    where: "Training, Pruning, and Spacing; vertical cordon"
+    quote: "12 to 18"
+    confidence: "medium"
+    comment: "Abstand in der Einzelreihe; nicht Reihenabstand; inch ×0.0254."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 21
+    max: 22
+    unit: "°C"
+    original:
+      min: 70
+      max: 72
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Eggplants"
+    quote: "21–22°C"
+    confidence: "medium"
+    comment: "°C direkt wie gedruckt; parallele °F-Angabe der Quelle, keine exakte Umrechnung."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 18
+    max: 20
+    unit: "°C"
+    original:
+      min: 65
+      max: 68
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Eggplants"
+    quote: "18–20°C"
+    confidence: "medium"
+    comment: "°C direkt wie gedruckt; parallele °F-Angabe der Quelle, keine exakte Umrechnung."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 21
+    max: 21
+    unit: "°C"
+    original:
+      min: 70
+      max: 70
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Peppers"
+    quote: "21°C"
+    confidence: "medium"
+    comment: "°C direkt wie gedruckt; parallele °F-Angabe der Quelle, keine exakte Umrechnung."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 16
+    max: 17
+    unit: "°C"
+    original:
+      min: 61
+      max: 63
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Peppers"
+    quote: "16–17°C"
+    confidence: "medium"
+    comment: "°C direkt wie gedruckt; parallele °F-Angabe der Quelle, keine exakte Umrechnung."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ec"
+    min: 2.5
+    max: 3.5
+    unit: "mS/cm"
+    original:
+      min: 2.5
+      max: 3.5
+      unit: "mMhos"
+    basis: "unknown"
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Peppers"
+    quote: "2.5–3.5"
+    confidence: "low"
+    comment: "Feed-EC; Leitfähigkeitspräfix/Längeneinheit im Buch unvollständig. mMhos als mS/cm interpretiert."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6.5
+    unit: "pH"
+    original:
+      min: 6
+      max: 6.5
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Peppers"
+    quote: "6.0–6.5"
+    confidence: "medium"
+    comment: null
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6.5
+    unit: "pH"
+    original:
+      min: 6
+      max: 6.5
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: "substrate"
+    source: "fg_src_resh_home"
+    where: "S.266; Eggplants"
+    quote: "6.0–6.5"
+    confidence: "medium"
+    comment: null
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "plants_per_slot"
+    min: 2
+    max: 2
+    unit: "Pflanzen/Pflanzplatz"
+    original:
+      min: 2
+      max: 2
+      unit: "Pflanzen/Pflanzplatz"
+    basis: null
+    stage: null
+    system: "dutch_bucket"
+    source: "fg_src_resh_home"
+    where: "S.198; Kapitel20; Bato Buckets"
+    quote: "two"
+    confidence: "medium"
+    comment: "Belegung nach Buch; passende externe Rankhilfe erforderlich."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "plants_per_slot"
+    min: 2
+    max: 2
+    unit: "Pflanzen/Pflanzplatz"
+    original:
+      min: 2
+      max: 2
+      unit: "Pflanzen/Pflanzplatz"
+    basis: null
+    stage: null
+    system: "dutch_bucket"
+    source: "fg_src_resh_home"
+    where: "S.198; Kapitel20; Bato Buckets"
+    quote: "two"
+    confidence: "medium"
+    comment: "Belegung nach Buch; passende externe Rankhilfe erforderlich."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "plants_per_slot"
+    min: 1
+    max: 1
+    unit: "Pflanzen/Pflanzplatz"
+    original:
+      min: 1
+      max: 1
+      unit: "Pflanzen/Pflanzplatz"
+    basis: null
+    stage: null
+    system: "dutch_bucket"
+    source: "fg_src_resh_home"
+    where: "S.198; Kapitel20; Bato Buckets"
+    quote: "one European cucumber"
+    confidence: "medium"
+    comment: "Belegung nach Buch; passende externe Rankhilfe erforderlich."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "plants_per_slot"
+    min: 1
+    max: 1
+    unit: "Pflanzen/Pflanzplatz"
+    original:
+      min: 1
+      max: 1
+      unit: "Pflanzen/Pflanzplatz"
+    basis: null
+    stage: null
+    system: "dutch_bucket"
+    source: "fg_src_resh_home"
+    where: "S.198; Kapitel20; Bato Buckets"
+    quote: "one eggplant"
+    confidence: "medium"
+    comment: "Quelle nennt alternativ zwei, empfiehlt eine wegen großer Blätter."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "dli"
+    min: 20
+    max: 25
+    unit: "mol/m²/d"
+    original:
+      min: 20
+      max: 25
+      unit: "mol/m²/d"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_purdue_strawberry"
+    where: "Folie Environmental Conditions"
+    quote: "20-25"
+    confidence: "high"
+    comment: null
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "dli"
+    min: 15
+    max: 15
+    unit: "mol/m²/d"
+    original:
+      min: 15
+      max: 15
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_purdue_strawberry"
+    where: "Folie Day-neutral varieties are recommended for greenhouses"
+    quote: "15"
+    confidence: "medium"
+    comment: "Kulturablauf tagneutraler Sorten; Phasenzuordnung aus Ablaufgrafik, vorsichtig verwenden."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "photoperiod"
+    min: 16
+    max: 16
+    unit: "h"
+    original:
+      min: 16
+      max: 16
+      unit: "h"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_purdue_strawberry"
+    where: "Environmental Conditions; Day Neutral Strawberries"
+    quote: "16"
+    confidence: "high"
+    comment: "Empfehlung für tagneutrale Sorten, keine kritische Tageslänge."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 12.777778
+    max: 12.777778
+    unit: "°C"
+    original:
+      min: 55
+      max: 55
+      unit: "°F"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "greenhouse"
+    source: "fg_src_purdue_strawberry"
+    where: "Environmental Conditions; Night temperature (Fruiting)"
+    quote: "55"
+    confidence: "medium"
+    comment: "°C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 23.888889
+    max: 23.888889
+    unit: "°C"
+    original:
+      min: 75
+      max: 75
+      unit: "°F"
+    basis: null
+    stage: "vegetative"
+    system: "greenhouse"
+    source: "fg_src_purdue_strawberry"
+    where: "Environmental Conditions; Day temperature"
+    quote: "75"
+    confidence: "medium"
+    comment: "°C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ec"
+    min: 1
+    max: 1.5
+    unit: "mS/cm"
+    original:
+      min: 1
+      max: 1.5
+      unit: "dS/m"
+    basis: "unknown"
+    stage: null
+    system: "substrate"
+    source: "fg_src_purdue_strawberry"
+    where: "Environmental Conditions; Fertilizer EC"
+    quote: "1.0 to 1.5"
+    confidence: "medium"
+    comment: "dS/m = mS/cm; Ausgangswasserbasis ungenannt."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.1
+    max: 0.1
+    unit: "m"
+    original:
+      min: 10
+      max: 10
+      unit: "cm"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_purdue_strawberry"
+    where: "Environmental Conditions; Spacing"
+    quote: "10 cm"
+    confidence: "medium"
+    comment: "In der Reihe, Rinnenkanäle mit Substrat, nicht NFT; cm/100."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "plant_spacing"
+    min: 1
+    max: 1
+    unit: "m"
+    original:
+      min: 1
+      max: 1
+      unit: "m"
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "fg_src_purdue_strawberry"
+    where: "Environmental Conditions; Spacing"
+    quote: "1 m"
+    confidence: "high"
+    comment: "Reihenabstand; nicht mit dem Abstand innerhalb der Reihe zusammenführen."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "piece_weight"
+    min: 0.015
+    max: 0.02
+    unit: "kg"
+    original:
+      min: 15
+      max: 20
+      unit: "g"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_purdue_strawberry"
+    where: "Preferred strawberry qualities; Fruit size"
+    quote: "15-20"
+    confidence: "medium"
+    comment: "Gewünschte Fruchtqualität, kein gemessener Mittelwert; g/1000."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ec"
+    min: 1.8
+    max: 1.8
+    unit: "mS/cm"
+    original:
+      min: 1.8
+      max: 1.8
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: null
+    system: "tower"
+    source: "fg_src_illinois_strawberry"
+    where: "Planting and care"
+    quote: "1.8"
+    confidence: "high"
+    comment: "Beobachtungsanlage mit mehreren gemeinsam gedüngten Kulturen; kein Optimum."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ph"
+    min: 6.6
+    max: 6.6
+    unit: "pH"
+    original:
+      min: 6.6
+      max: 6.6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: "tower"
+    source: "fg_src_illinois_strawberry"
+    where: "Planting and care"
+    quote: "6.6"
+    confidence: "high"
+    comment: "Beobachtungsanlage, kein Optimum."
+  - crop: "Fragaria × ananassa"
+    variety: "Monterey"
+    quantity: "yield_per_plant"
+    min: 0.3447302012
+    max: 0.3447302012
+    unit: "kg"
+    original:
+      min: 0.76
+      max: 0.76
+      unit: "lb/Pflanze"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "tower"
+    source: "fg_src_illinois_strawberry"
+    where: "Yields; Monterey"
+    quote: "0.76"
+    confidence: "medium"
+    comment: "Marktfähige Ernte, Erfassung 5.Mai–18.Oktober 2023; danach noch Ertrag. Keine vollständige Jahressumme;\
+      \ lb ×0.45359237."
+  - crop: "Fragaria × ananassa"
+    variety: "San Andreas"
+    quantity: "yield_per_plant"
+    min: 0.2449398798
+    max: 0.2449398798
+    unit: "kg"
+    original:
+      min: 0.54
+      max: 0.54
+      unit: "lb/Pflanze"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "tower"
+    source: "fg_src_illinois_strawberry"
+    where: "Yields; San Andreas"
+    quote: "0.54"
+    confidence: "medium"
+    comment: "Marktfähige Ernte, Erfassung 5.Mai–18.Oktober 2023; danach noch Ertrag. Keine vollständige Jahressumme;\
+      \ lb ×0.45359237."
+  - crop: "Fragaria × ananassa"
+    variety: "Albion"
+    quantity: "yield_per_plant"
+    min: 0.2177243376
+    max: 0.2177243376
+    unit: "kg"
+    original:
+      min: 0.48
+      max: 0.48
+      unit: "lb/Pflanze"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "tower"
+    source: "fg_src_illinois_strawberry"
+    where: "Yields; Albion"
+    quote: "0.48"
+    confidence: "medium"
+    comment: "Marktfähige Ernte, Erfassung 5.Mai–18.Oktober 2023; danach noch Ertrag. Keine vollständige Jahressumme;\
+      \ lb ×0.45359237."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "per_capita_consumption"
+    min: 22.7
+    max: 22.7
+    unit: "kg/Person/Jahr"
+    original:
+      min: 22.7
+      max: 22.7
+      unit: "kg/Person/Jahr"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_bzfe_tomato"
+    where: "Äußerst beliebt; Wirtschaftsjahr 2024/25"
+    quote: "22,7"
+    confidence: "high"
+    comment: "Gerundeter Quellenwert; Bezugsdefinition nicht weiter aufgeschlüsselt. Widerspricht anderen BLE-Seiten."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "harvest_months_greenhouse"
+    min: 3
+    max: 12
+    unit: "Monat"
+    original:
+      min: "März"
+      max: "Dezember"
+      unit: "Monate"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_bzfe_tomato"
+    where: "Geschützter Anbau unter Folie oder Glas"
+    quote: "im März und reicht bis in den Dezember"
+    confidence: "medium"
+    comment: "Deutscher Erwerbsanbau mit Klimasteuerung; kein Kalender für ungeheiztes Hobbygewächshaus."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 18
+    max: 22
+    unit: "°C"
+    original:
+      min: 18
+      max: 22
+      unit: "°C"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_bzfe_tomato"
+    where: "Geschützter Anbau unter Folie oder Glas"
+    quote: "18 und 22"
+    confidence: "medium"
+    comment: "Genannter Tagesbereich; keine experimentelle Bestimmung des Optimums."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "per_capita_consumption"
+    min: 3.3
+    max: 3.3
+    unit: "kg/Person/Jahr"
+    original:
+      min: 3.3
+      max: 3.3
+      unit: "kg/Person/Jahr"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_bzl_strawberry"
+    where: "Verbrauch; Wirtschaftsjahr 2024/25"
+    quote: "3,3"
+    confidence: "high"
+    comment: "Einschließlich Verarbeitungserzeugnissen; Deutschland."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.2
+    max: 0.35
+    unit: "m"
+    original:
+      min: 20
+      max: 35
+      unit: "cm"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_bzl_strawberry"
+    where: "Wie wachsen Erdbeeren auf dem Feld?"
+    quote: "20 bis 35 Zentimetern"
+    confidence: "medium"
+    comment: "In der Reihe; cm/100."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.8
+    max: 1
+    unit: "m"
+    original:
+      min: 80
+      max: 100
+      unit: "cm"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_bzl_strawberry"
+    where: "Wie wachsen Erdbeeren auf dem Feld?"
+    quote: "80 bis 100"
+    confidence: "medium"
+    comment: "Reihenabstand; cm/100."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "productive_years"
+    min: 1
+    max: 2
+    unit: "Jahre"
+    original:
+      min: 1
+      max: 2
+      unit: "Jahre"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_bzl_strawberry"
+    where: "Wie wachsen Erdbeeren auf dem Feld?"
+    quote: "ein oder meist zwei Jahre"
+    confidence: "high"
+    comment: "Übliche Beerntungsdauer eines Feldbestands, keine biologische Lebensdauer."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 5
+    max: 7
+    unit: "Monat"
+    original:
+      min: "Mai"
+      max: "Juli"
+      unit: "Monate"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_bzl_strawberry"
+    where: "Die Erdbeerernte"
+    quote: "Anfang Mai bis Ende Juli"
+    confidence: "medium"
+    comment: null
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "yield_per_area"
+    min: 2.3
+    max: 2.3
+    unit: "kg/m²"
+    original:
+      min: 23
+      max: 23
+      unit: "t/ha"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_bzl_strawberry"
+    where: "Anbau 2025; geschützter Anbau"
+    quote: "23 Tonnen je Hektar"
+    confidence: "medium"
+    comment: "Quellenwert rund; ×0.1. Gemisch geschützter Verfahren, kein reiner Hydroponikertrag."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "per_capita_consumption"
+    min: 8.5
+    max: 8.5
+    unit: "kg/Person/Jahr"
+    original:
+      min: 8.5
+      max: 8.5
+      unit: "kg/Person/Jahr"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_bzfe_cucumber"
+    where: "Einleitung; Wirtschaftsjahr 2024/25"
+    quote: "8,5"
+    confidence: "high"
+    comment: "Gurken insgesamt; Deutschland."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 6
+    max: 9
+    unit: "Monat"
+    original:
+      min: "Juni"
+      max: "September"
+      unit: "Monate"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_bzfe_cucumber"
+    where: "Heimische Gurken-Saison"
+    quote: "Juni bis September"
+    confidence: "medium"
+    comment: "Land-, Einlege- und Schälgurken."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "harvest_months_greenhouse"
+    min: 3
+    max: 10
+    unit: "Monat"
+    original:
+      min: "März"
+      max: "Oktober"
+      unit: "Monate"
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "fg_src_bzfe_cucumber"
+    where: "Heimische Gurken-Saison"
+    quote: "März bis Oktober"
+    confidence: "medium"
+    comment: "Aus Saisonabsatz zu Salat-/Minigurken abgeleitet; Erwerbsanbau, kein reiner Berliner Hobbykalender."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "per_capita_consumption"
+    min: 27
+    max: 27
+    unit: "kg/Person/Jahr"
+    original:
+      min: 27
+      max: 27
+      unit: "kg/Person/Jahr"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_thuenen_2025"
+    where: "S.3; Absätze nach Abbildung3"
+    quote: "27 kg"
+    confidence: "medium"
+    comment: "2024; Gesamtverbrauch, Quellenwert rund. Quelle AMI Marktbilanz Gemüse2025."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "per_capita_consumption"
+    min: 8.5
+    max: 8.5
+    unit: "kg/Person/Jahr"
+    original:
+      min: 8.5
+      max: 8.5
+      unit: "kg/Person/Jahr"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_thuenen_2025"
+    where: "S.3; Absätze nach Abbildung3"
+    quote: "8,5 kg"
+    confidence: "medium"
+    comment: "2024; nur Frischtomaten. Quelle AMI Marktbilanz Gemüse2025."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "per_capita_consumption"
+    min: 8.2
+    max: 8.2
+    unit: "kg/Person/Jahr"
+    original:
+      min: 8.2
+      max: 8.2
+      unit: "kg/Person/Jahr"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_thuenen_2025"
+    where: "S.3; Absätze nach Abbildung3"
+    quote: "8,2 kg"
+    confidence: "medium"
+    comment: "2024; Gurken insgesamt. Quelle AMI Marktbilanz Gemüse2025."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "plant_height"
+    min: 0.6096
+    max: 0.6096
+    unit: "m"
+    original:
+      min: 2
+      max: 2
+      unit: "ft"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_beans"
+    where: "Growth habits; Bush beans"
+    quote: "two feet"
+    confidence: "medium"
+    comment: "Buschbohnen, ungefährer Wert; ft ×0.3048."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.1016
+    max: 0.1016
+    unit: "m"
+    original:
+      min: 4
+      max: 4
+      unit: "inch"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_beans"
+    where: "Starting seeds; Bush beans"
+    quote: "four inches"
+    confidence: "medium"
+    comment: "In der Reihe; inch ×0.0254."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.6096
+    max: 0.9144
+    unit: "m"
+    original:
+      min: 2
+      max: 3
+      unit: "ft"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_beans"
+    where: "Starting seeds; Bush beans"
+    quote: "two to three feet"
+    confidence: "medium"
+    comment: "Reihenabstand; ft ×0.3048."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "succession_interval"
+    min: 14
+    max: 14
+    unit: "Tage"
+    original:
+      min: 2
+      max: 2
+      unit: "Wochen"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_beans"
+    where: "Starting seeds; bush beans"
+    quote: "every two weeks"
+    confidence: "medium"
+    comment: "Folgesaaten von Buschbohnen; ×7. Nicht für Stangenbohnen nötig."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 7
+    unit: "pH"
+    original:
+      min: 6
+      max: 7
+      unit: "pH"
+    basis: "soil"
+    stage: null
+    system: "soil"
+    source: "fg_src_umn_beans"
+    where: "Soil testing and fertilizer"
+    quote: "6 and 7"
+    confidence: "high"
+    comment: "Ausschließlich Boden-pH; nicht Nährlösung."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 45
+    max: 65
+    unit: "Tage"
+    original:
+      min: 45
+      max: 65
+      unit: "Tage"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_midsummer"
+    where: "Tabelle Vegetables for midsummer planting; Bush Beans"
+    quote: "45-65"
+    confidence: "medium"
+    comment: "Buschbohnen ab Direktsaat; Reifezeit gemäß Aussaatkontext."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 26.666667
+    max: 32.222222
+    unit: "°C"
+    original:
+      min: 80
+      max: 90
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_umn_peppers"
+    where: "Starting seeds; Heizmatte"
+    quote: "80°F to 90°F"
+    confidence: "medium"
+    comment: "Allgemeine Anleitung umfasst C.annuum und C.chinense; Saatkistenführung, kein artspezifischer Versuch.\
+      \ °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 56
+    max: 56
+    unit: "Tage"
+    original:
+      min: 8
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_umn_peppers"
+    where: "Starting seeds"
+    quote: "eight weeks"
+    confidence: "medium"
+    comment: "Ungefähr; Anleitung für beide Capsicum-Arten; ×7."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "plant_out_night_min"
+    min: 10
+    max: 10
+    unit: "°C"
+    original:
+      min: 50
+      max: 50
+      unit: "°F"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "fg_src_umn_peppers"
+    where: "Climate"
+    quote: "50°F"
+    confidence: "medium"
+    comment: "Nachttiefstwerte müssen oberhalb der Schwelle liegen; keine Gewächshaus-Nachtsolltemperatur. °C=(°F−32)×5/9;\
+      \ auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "heat_stress_max"
+    min: 32.222222
+    max: 32.222222
+    unit: "°C"
+    original:
+      min: 90
+      max: 90
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_peppers"
+    where: "Climate"
+    quote: "90°F"
+    confidence: "medium"
+    comment: "Oberhalb: Wachstumsbeeinträchtigung; Trockenheit und Nachttemperatur wirken mit. °C=(°F−32)×5/9;\
+      \ auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.4572
+    max: 0.4572
+    unit: "m"
+    original:
+      min: 18
+      max: 18
+      unit: "inch"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_peppers"
+    where: "Location"
+    quote: "18 inches"
+    confidence: "medium"
+    comment: "Allgemeine Anleitung für beide Arten; in der Reihe; ×0.0254."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 26.666667
+    max: 32.222222
+    unit: "°C"
+    original:
+      min: 80
+      max: 90
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_umn_peppers"
+    where: "Starting seeds; Heizmatte"
+    quote: "80°F to 90°F"
+    confidence: "medium"
+    comment: "Allgemeine Anleitung umfasst C.annuum und C.chinense; Saatkistenführung, kein artspezifischer Versuch.\
+      \ °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "propagation_duration"
+    min: 56
+    max: 56
+    unit: "Tage"
+    original:
+      min: 8
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_umn_peppers"
+    where: "Starting seeds"
+    quote: "eight weeks"
+    confidence: "medium"
+    comment: "Ungefähr; Anleitung für beide Capsicum-Arten; ×7."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "plant_out_night_min"
+    min: 10
+    max: 10
+    unit: "°C"
+    original:
+      min: 50
+      max: 50
+      unit: "°F"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "fg_src_umn_peppers"
+    where: "Climate"
+    quote: "50°F"
+    confidence: "medium"
+    comment: "Nachttiefstwerte müssen oberhalb der Schwelle liegen; keine Gewächshaus-Nachtsolltemperatur. °C=(°F−32)×5/9;\
+      \ auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "heat_stress_max"
+    min: 32.222222
+    max: 32.222222
+    unit: "°C"
+    original:
+      min: 90
+      max: 90
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_peppers"
+    where: "Climate"
+    quote: "90°F"
+    confidence: "medium"
+    comment: "Oberhalb: Wachstumsbeeinträchtigung; Trockenheit und Nachttemperatur wirken mit. °C=(°F−32)×5/9;\
+      \ auf 6 Dezimalstellen gerundet."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.4572
+    max: 0.4572
+    unit: "m"
+    original:
+      min: 18
+      max: 18
+      unit: "inch"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_peppers"
+    where: "Location"
+    quote: "18 inches"
+    confidence: "medium"
+    comment: "Allgemeine Anleitung für beide Arten; in der Reihe; ×0.0254."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 23.888889
+    max: 29.444444
+    unit: "°C"
+    original:
+      min: 75
+      max: 85
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "fg_src_umn_eggplant"
+    where: "Starting seeds"
+    quote: "75°F to 85°F"
+    confidence: "medium"
+    comment: "Empfohlene Saatkistentemperatur bis Auflaufen. °C=(°F−32)×5/9; auf 6 Dezimalstellen gerundet."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "propagation_duration"
+    min: 56
+    max: 56
+    unit: "Tage"
+    original:
+      min: 8
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "fg_src_umn_eggplant"
+    where: "Starting seeds"
+    quote: "eight weeks"
+    confidence: "medium"
+    comment: "Ungefähr; ×7."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "plant_out_night_min"
+    min: 10
+    max: 10
+    unit: "°C"
+    original:
+      min: 50
+      max: 50
+      unit: "°F"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "fg_src_umn_eggplant"
+    where: "Climate"
+    quote: "50°F"
+    confidence: "medium"
+    comment: "Nachttiefstwerte dauerhaft oberhalb der Schwelle; keine Nachtoptimumangabe. °C=(°F−32)×5/9; auf\
+      \ 6 Dezimalstellen gerundet."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "heat_stress_max"
+    min: 32.222222
+    max: 32.222222
+    unit: "°C"
+    original:
+      min: 90
+      max: 90
+      unit: "°F"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_eggplant"
+    where: "Climate"
+    quote: "90°F"
+    confidence: "medium"
+    comment: "Schlechte Blütenbildung oberhalb der Schwelle bei Trockenheit; kein absoluter Letalwert. °C=(°F−32)×5/9;\
+      \ auf 6 Dezimalstellen gerundet."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.4572
+    max: 0.4572
+    unit: "m"
+    original:
+      min: 18
+      max: 18
+      unit: "inch"
+    basis: null
+    stage: null
+    system: "field"
+    source: "fg_src_umn_eggplant"
+    where: "Location"
+    quote: "18 inches"
+    confidence: "medium"
+    comment: "In der Reihe; ×0.0254."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 7.5
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 7.5
+      unit: "pH"
+    basis: "soil"
+    stage: null
+    system: "soil"
+    source: "fg_src_umn_eggplant"
+    where: "Soil testing and fertilizer"
+    quote: "5.5 and 7.5"
+    confidence: "high"
+    comment: "Nur Boden, keine Nährlösung."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ec"
+    min: 2.5
+    max: 5.5
+    unit: "mS/cm"
+    original:
+      min: 2.5
+      max: 5.5
+      unit: "dS/m"
+    basis: "total"
+    stage: null
+    system: null
+    source: "fg_src_frontiers_tomato_2014"
+    where: "Table7.2; Root environment (range)"
+    quote: "2.5–5.5"
+    confidence: "medium"
+    comment: "De Kreij et al.1997; Wurzelraumlösung, kein Zulaufwert. dS/m=mS/cm."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ph"
+    min: 5
+    max: 6
+    unit: "pH"
+    original:
+      min: 5
+      max: 6
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "fg_src_frontiers_tomato_2014"
+    where: "Table7.2; Root environment (range)"
+    quote: "5–6"
+    confidence: "medium"
+    comment: "De Kreij et al.1997; Wurzelraumlösung."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "photoperiod"
+    min: 8
+    max: 16
+    unit: "h"
+    original:
+      min: 8
+      max: 16
+      unit: "h"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_frontiers_tomato_2014"
+    where: "Abstract"
+    quote: "8 and 16"
+    confidence: "high"
+    comment: "Für Wachstum, Blüte und Fruchtbildung geeigneter Bereich; kein Optimum für jede Lichtintensität."
+  - crop: "Fragaria vesca"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 6
+    max: 10
+    unit: "Monat"
+    original:
+      min: "Juni"
+      max: "Oktober"
+      unit: "Monate"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "field"
+    source: "fg_src_lwg_strawberry"
+    where: "Sortenwahl; Monatserdbeeren Alexandria/Rügen"
+    quote: "von Juni bis Ende Oktober"
+    confidence: "medium"
+    comment: "Gilt für diese Monatserdbeertypen, nicht jede wilde Population."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "air_temperature_min_growth"
+    min: 16
+    max: 16
+    unit: "°C"
+    original:
+      min: 16
+      max: 16
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "fg_src_hessen_eggplant"
+    where: "Letzter Absatz vor Stand: April 2024"
+    quote: "unter 16 Grad Celsius"
+    confidence: "medium"
+    comment: "Redaktionelle Regierungsinformation nennt Wachstumsstillstand unterhalb; keine experimentelle Bestimmung\
+      \ des Kardinalminimums."
+traits:
+  - crop: "Solanum lycopersicum"
+    trait: "support"
+    value: "Rankhilfe erforderlich. Stabtomaten eintriebig führen; mindestens wöchentlich ausgeizen; nach Bedarf\
+      \ wöchentlich ablassen/entblättern. Quelle: Plant Spacing and Training und Leaning."
+    source: "fg_src_aces_tomato"
+    quote: "once a week"
+  - crop: "Solanum lycopersicum"
+    trait: "pollination"
+    value: "Selbstfruchtbar; im Gewächshaus Blütenstände mechanisch rütteln oder Hummeln einsetzen. Quelle empfiehlt\
+      \ dreimal wöchentlich Bestäubungshilfe (Pollination)."
+    source: "fg_src_aces_tomato"
+    quote: "three times a week"
+  - crop: "Phaseolus vulgaris"
+    trait: "growing_system_suitable"
+    value: "Dutch Bucket mit Substrat: Buschbohnen als geeignete Kultur genannt (S.198, Kapitel20, Bato Buckets)."
+    source: "fg_src_resh_home"
+    quote: "bush beans"
+  - crop: "Capsicum annuum"
+    trait: "pollination"
+    value: "Gewächshauspaprika setzen meist ohne Insekten oder mechanisches Rütteln Früchte an; sortenabhängige\
+      \ Unterschiede (S.267)."
+    source: "fg_src_resh_home"
+    quote: "without assistance"
+  - crop: "Solanum melongena"
+    trait: "support"
+    value: "Rankhilfe und zweitriebige Erziehung im Gewächshausverfahren des Buches (S.265–266)."
+    source: "fg_src_resh_home"
+    quote: "eggplants"
+  - crop: "Fragaria × ananassa"
+    trait: "day_length_response"
+    value: "Sortenabhängig: Junisorten Kurztag; tagneutrale Sorten für Gewächshaus empfohlen. Die Bezeichnung\
+      \ tagneutral schließt Temperaturwirkungen nicht aus."
+    source: "fg_src_purdue_strawberry"
+    quote: "Short-day"
+  - crop: "Fragaria × ananassa"
+    trait: "growing_system_suitable"
+    value: "Vertikales Stapelsystem mit Perlit im Folientunnel praktisch erprobt; source beschreibt Beobachtungen,\
+      \ keine Optimierungsstudie."
+    source: "fg_src_illinois_strawberry"
+    quote: "vertical stack growing system"
+  - crop: "Fragaria × ananassa"
+    trait: "recommended_variety"
+    value: "Albion: tagneutrale Sorte, verbreitet in Hydroponik; amerikanischer Versuch, keine ausdrücklich deutsche\
+      \ Sortenempfehlung."
+    source: "fg_src_illinois_strawberry"
+    quote: "‘Albion’"
+  - crop: "Solanum lycopersicum"
+    trait: "frost_sensitivity"
+    value: "empfindlich; Freiland- und unbeheizte Gewächshauskultur frostfrei halten."
+    source: "fg_src_bzfe_tomato"
+    quote: "frostempfindliche"
+  - crop: "Solanum lycopersicum"
+    trait: "growing_system_suitable"
+    value: "Substratkultur in Containern/Säcken mit Steinwolle, Perlit oder Kokos und Tropfbewässerung im deutschen\
+      \ Erwerbsanbau beschrieben."
+    source: "fg_src_bzfe_tomato"
+    quote: "Steinwolle"
+  - crop: "Fragaria × ananassa"
+    trait: "frost_sensitivity"
+    value: "bedingt; ausgepflanzte Staude winterfest, keine belegte Freigabe für durchfrierende Hydroponikbehälter\
+      \ oder offene Blüten."
+    source: "fg_src_bzl_strawberry"
+    quote: "winterfest"
+  - crop: "Phaseolus vulgaris"
+    trait: "pollination"
+    value: "Selbstfruchtbar; keine routinemäßige Insektenbestäubung vorausgesetzt."
+    source: "fg_src_umn_beans"
+    quote: "self-fertile"
+  - crop: "Phaseolus vulgaris"
+    trait: "support"
+    value: "Buschbohnen ohne Rankhilfe; Stangenbohnen benötigen Rankgerüst. Typen getrennt planen."
+    source: "fg_src_umn_beans"
+    quote: "must support with a trellis"
+  - crop: "Phaseolus vulgaris"
+    trait: "frost_sensitivity"
+    value: "empfindlich; Frost tötet die Pflanze."
+    source: "fg_src_umn_midsummer"
+    quote: "Killed by frost"
+  - crop: "Solanum lycopersicum"
+    trait: "growing_system_suitable"
+    value: "NFT, Substrate und weitere Wasserkulturen für experimentelle Tomatenkultur beschrieben; Betreuung\
+      \ und Wurzelbelüftung entscheidend."
+    source: "fg_src_frontiers_tomato_2014"
+    quote: "NFT"
+  - crop: "Solanum lycopersicum"
+    trait: "recommended_variety"
+    value: "Philovita F1: rote, frühreife Kirschtomate; LWG-Hausgartenempfehlung, S.13. Keine ausdrücklich hydroponische\
+      \ Sortenprüfung; Gewächshauseignung in diesem Eintrag nicht separat ausgewiesen."
+    source: "fg_src_lwg_varieties"
+    quote: "'Philovita'"
+  - crop: "Solanum lycopersicum"
+    trait: "recommended_variety"
+    value: "Siderno F1: kompakte Buschtomate für Balkon/Kübel, S.14; deutsche Hausgartenliste, keine hydroponische\
+      \ Sortenprüfung."
+    source: "fg_src_lwg_varieties"
+    quote: "'Siderno'"
+  - crop: "Capsicum annuum"
+    trait: "recommended_variety"
+    value: "Kobold F1: roter Mini-Blockpaprika; ausdrücklich für Balkon und Gewächshaus, S.11."
+    source: "fg_src_lwg_varieties"
+    quote: "'Kobold'"
+  - crop: "Capsicum annuum"
+    trait: "recommended_variety"
+    value: "Estilo F1: rote, spitze, frühe Paprika; ausdrücklich für Balkon und Gewächshaus, S.11."
+    source: "fg_src_lwg_varieties"
+    quote: "'Estilo'"
+  - crop: "Cucumis sativus"
+    trait: "recommended_variety"
+    value: "Dominica F1: parthenokarpe Schlangengurke für Gewächshaus, S.10; keine Bestäubung erforderlich."
+    source: "fg_src_lwg_varieties"
+    quote: "'Dominica'"
+  - crop: "Cucumis sativus"
+    trait: "recommended_variety"
+    value: "Katrina F1: parthenokarpe Gurke für Gewächshaus und Balkon, S.10."
+    source: "fg_src_lwg_varieties"
+    quote: "'Katrina'"
+  - crop: "Solanum melongena"
+    trait: "recommended_variety"
+    value: "Elisa F1: Aubergine für Gewächshaus und Balkon, S.9."
+    source: "fg_src_lwg_varieties"
+    quote: "'Elisa'"
+  - crop: "Fragaria vesca"
+    trait: "recommended_variety"
+    value: "Alexandria und Rügen: horstbildende Monatserdbeeren, kleine aromatische Früchte; deutsche Gartenempfehlung,\
+      \ kein Hydroponik-Sortenvergleich (Abschnitt Sortenwahl)."
+    source: "fg_src_lwg_strawberry"
+    quote: "‘Alexandria’ und ‘Rügen’"
+  - crop: "Cucumis sativus"
+    trait: "pollination"
+    value: "Parthenokarpe Gewächshaustypen ohne Bestäubung anbauen. Samenbildende Gurkentypen brauchen Pollenübertragung,\
+      \ im Gewächshaus gegebenenfalls per Hand (Abschnitt Pollination)."
+    source: "fg_src_uaf_cucumber"
+    quote: "pollination is not necessary"
+gaps:
+  - crop: "Solanum lycopersicum"
+    quantities:
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "ppfd"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+  - crop: "Capsicum annuum"
+    quantities:
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "germination_temperature_min"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - crop: "Capsicum chinense"
+    quantities:
+      - "ec"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "germination_temperature_min"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "germination_days"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - crop: "Cucumis sativus"
+    quantities:
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "ppfd"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_area"
+  - crop: "Solanum melongena"
+    quantities:
+      - "nutrient_N"
+      - "nutrient_NH4_N"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "germination_temperature_min"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - crop: "Fragaria × ananassa"
+    quantities:
+      - "nutrient_N"
+      - "nutrient_NH4_N"
+      - "ppfd"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "germination_days"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "harvest_months_greenhouse"
+  - crop: "Fragaria vesca"
+    quantities:
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "germination_days"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - crop: "Phaseolus vulgaris"
+    quantities:
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+report: |
+  Umfang: ausschließlich die acht vorhandenen Kulturen der Gruppe FRUCHTGEMUESE. Keine neuen Kulturen und keine anderen Gruppen. Die Datei ist ein Quellenregister mit Einzelbefunden, kein einheitliches, automatisch aktivierbares Kulturrezept. Null bei stage/system bedeutet, dass die Quelle keine eindeutige Zuordnung ermöglicht; whole_crop wird nicht als Ersatz für unbekannte Stadien verwendet. Fachbuch-Auszug, Autorenabstract und ausländische Versuche sind entsprechend gekennzeichnet. Nicht erfolgreich geöffnete Seiten, Suchtreffer-Snippets und nicht lesbare Tabellen wurden nicht als Zahlenbeleg verwendet. Bibliografische Jahre bleiben null, wenn sie im gelesenen Material nicht sicher bestimmbar sind.
+
+  Rezeptkontext: UF/IFAS HS796 betrifft die fertig ausgebrachte Tomatenlösung in Perlit, Steinwolle oder NFT; übernommen sind die erste und letzte Tabellenstufe, nicht die Zwischenstufen. Das Wasser sowie Säurezugaben beeinflussen insbesondere Ca, Mg und S. HS1113 betrifft Paprika in Pinienrinde unter offenem Schattendach, nicht einen deutschen Wintergewächshausversuch. Die Alabama-Tabellen sind getrennte Sekundärübersichten. NFT-Rezepte für Aubergine und Kulturerdbeere stammen aus der wiedergegebenen Tabelle von Castellane & Araújo; der erste Stickstoffeintrag ist Nitrat-N, nicht Gesamt-N. Diese Rezepte wurden nicht auf Walderdbeeren übertragen. Rezeptnamen stehen in comment; das vorgegebene Schema bietet kein eigenes Rezeptfeld.
+
+  Widersprüche bleiben erhalten: Die allgemeine Oklahoma-Tabelle, der Resh-Auszug, die konkreten Versuche und die Wurzelraumwerte bei Tomaten beschreiben unterschiedliche Bezugsebenen. Sie dürfen nicht gemittelt oder wahllos kombiniert werden. EC total bei Oklahoma ist aus der Messanweisung nach Zugabe des Düngers abgeleitet, nicht wörtlich als Basis bezeichnet; deshalb medium. Unklare EC-Basis bleibt unknown. Die Einheit mMhos bei Resh ist unvollständig; ihre Interpretation ist ausdrücklich vermerkt. Die Chinense-Studie druckt eine auffällige EC-Einheit dS/cm; dieser Wert wurde nicht als mS/cm korrigiert und fehlt deshalb. Nicht übertragen wurde auch die unvollständige Hitzeschwelle im Alabama-Gurken-Fließtext. Die Verbrauchszahlen sind nach Wirtschaftsjahr und Frisch-/Gesamtverbrauch getrennt. Der BZfE-Tomatenwert weicht von anderen amtlichen Darstellungen ab; ungeklärt, keine Harmonisierung.
+
+  Temperaturen mit vorhandenen Celsiusangaben wurden wie gedruckt übernommen; parallele Fahrenheitangaben können bereits in der Quelle gerundet sein. Ausschließlich in Fahrenheit vorliegende Werte wurden mit der im comment genannten Formel und ausdrücklich ausgewiesener Rundung umgerechnet. Wochen wurden mit dem festen Tagesfaktor, Längen und Massen mit den jeweils genannten Einheitenfaktoren umgerechnet. Keine selbst gebildeten Mittelwerte. Ein gleiches min/max kann eine Mindest- oder Stressschwelle bezeichnen; der Kommentar nennt dann die Ungleichung. Mindestwerte sind keine Obergrenzen. ph verwendet mangels physikalischer Einheit die Kennzeichnung pH; für Monate, Jahre und Pflanzplatzbelegungen sind semantische Einheiten ergänzt, weil die Einheitenliste diese verlangten Größen nicht abdeckt. Bei Monatswerten bewahrt original die ursprünglichen Monatsnamen.
+
+  Erträge aus begrenzten Erfassungszeiträumen sind ausdrücklich keine vollen Saison- oder Jahresprognosen. Pflanzenabstände innerhalb und zwischen Reihen bleiben getrennt. Keine Pflanzenzahl pro Quadratmeter wurde aus Abständen errechnet. Amerikanische Sortenversuche sind keine deutschen Sortenempfehlungen; einige deutsche Hausgartensorten sind nur als solche gekennzeichnet. Bei Walderdbeeren beziehen sich die deutschen Erntemonate auf genannte Monatserdbeertypen. Erwerbsanbau-Erntemonate sind nicht der garantierte Kalender eines kleinen, unbeheizten Gewächshauses bei Berlin.
+
+  Pflege ist nur im passenden zulässigen Trait erfasst: Rankführung/Ausgeizen unter support, Bestäubungshilfen unter pollination. Das Schema besitzt keinen allgemeinen Pflege- oder Intervallschlüssel; zusätzliche Intervalle wurden deshalb nicht als fremde quantity angelegt. Für Gurken erläutert die Alaska-Quelle den Unterschied zwischen bestäubungsbedürftigen und parthenokarpen Typen; pauschale Bestäubungsempfehlungen wären falsch.
+
+  Lücken: gaps listet fehlende quantity-Schlüssel je Kultur, nicht jede fehlende Kombination aus Stadium, Sorte und System. Die vorhandenen Werte decken überwiegend keine vollständigen Phasenprofile ab. Besonders unvollständig bleiben quantitative Wurzeltemperaturgrenzen, VPD, zusammenhängende Dunkelheitsanforderungen, Zellbesatz und systemspezifische Belegungen für NFT, DWC, Kratky und Türme. Bei Chili fehlen belastbare Nährstoff-Sollrezepte in Elementkonzentrationen; die gelesene Studie nennt Versuchssalze statt direkt übernehmbarer Element-Sollwerte. Bei Walderdbeere fehlen ebenso vollständige Elementrezepte. Es fehlen streng belegte deutsche Gewächshaus-/Hydroponik-Sortenempfehlungen insbesondere für Chinense-Chili und Bohne, ferner mehrere Frost-, Lebenszyklus- und Vermehrungsmerkmale. Ein Versuchsparameter ersetzt keinen nachgewiesenen Optimalwert. Für ein betriebliches Sollprofil sind diese Teilbefunde vor Verwendung fachlich auszuwählen.
+
+  Abschlussprüfung: Alle Quellen-URLs wurden erneut aufgerufen und alle gespeicherten Zitate gegen die geöffneten Quellenauszüge geprüft. Beim Direktabruf der PDFs des Resh-Auszuges, der LWG-Sortenliste und des Thünen-Steckbriefs traten zeitweise Abruf-/Weiterleitungsfehler auf; dieselben zuvor geöffneten Dokumente ließen sich über ihre Dokumentreferenzen erneut lesen. Die Prüfung belegt den gelesenen Inhalt, nicht eine dauerhaft störungsfreie URL-Erreichbarkeit. Zitate sind bewusst kurze Originalausschnitte; die Fundstelle bestimmt Kultur, Spalte, Stadium und vollständigen Wertebereich.

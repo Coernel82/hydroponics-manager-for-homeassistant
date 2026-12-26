@@ -1,0 +1,763 @@
+schema: hm_research_v1
+group: TEMPERATUR2_BLATT
+generated_on: '2026-11-20'
+sources:
+- id: t2_src_usu_tunnel
+  title: Temperature Management in High Tunnels (Horticulture/HighTunnels/2010-04), Table 3 'Cardinal temperature for growth of selected vegetables'
+  publisher: Utah State University Extension (Brent Black, Dan Drost); table from Knott's Handbook for Vegetable Growers, 4th ed.
+  year: 2010
+  kind: university_extension
+  url: https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_fao_lettuce
+  title: 'EcoCrop data sheet: Lactuca sativa var. capitata, id 1313'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1313
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_fao_broccoli
+  title: 'EcoCrop data sheet: Brassica oleracea var. italica, id 556'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=556
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+crops:
+- scientific: Lactuca sativa
+  de: Kopfsalat
+  new: false
+  why_suitable: null
+- scientific: Cichorium endivia
+  de: Endivie
+  new: false
+  why_suitable: null
+- scientific: Spinacia oleracea
+  de: Spinat
+  new: false
+  why_suitable: null
+- scientific: Beta vulgaris subsp. vulgaris
+  de: Mangold
+  new: false
+  why_suitable: null
+- scientific: Brassica oleracea var. sabellica
+  de: Grünkohl
+  new: false
+  why_suitable: null
+- scientific: Brassica juncea
+  de: Braunsenf
+  new: false
+  why_suitable: null
+- scientific: Brassica oleracea var. italica
+  de: Brokkoli
+  new: false
+  why_suitable: null
+- scientific: Raphanus sativus
+  de: Radieschen
+  new: false
+  why_suitable: null
+- scientific: Apium graveolens var. dulce
+  de: Sellerie
+  new: false
+  why_suitable: null
+- scientific: Allium cepa
+  de: Zwiebel
+  new: false
+  why_suitable: null
+values:
+- crop: Allium cepa
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.2
+  max: 7.2
+  unit: °C
+  original:
+    min: 45
+    max: 45
+    unit: °F
+  basis: Table 3, row group 'Chive, Garlic, Leek, Onion', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Chive, Garlic, Leek, Onion', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Chive, Garlic, Leek, Onion 45 55 75 85
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Allium cepa
+  variety: null
+  quantity: air_temperature_optimum
+  min: 12.8
+  max: 23.9
+  unit: °C
+  original:
+    min: 55
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Chive, Garlic, Leek, Onion', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Chive, Garlic, Leek, Onion', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Chive, Garlic, Leek, Onion 45 55 75 85
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Allium cepa
+  variety: null
+  quantity: heat_stress_max
+  min: 29.4
+  max: 29.4
+  unit: °C
+  original:
+    min: 85
+    max: 85
+    unit: °F
+  basis: Table 3, row group 'Chive, Garlic, Leek, Onion', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Chive, Garlic, Leek, Onion', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Chive, Garlic, Leek, Onion 45 55 75 85
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Beta vulgaris subsp. vulgaris
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.4
+  max: 4.4
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Beta vulgaris subsp. vulgaris
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Beta vulgaris subsp. vulgaris
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica oleracea var. sabellica
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.4
+  max: 4.4
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica oleracea var. sabellica
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica oleracea var. sabellica
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica oleracea var. italica
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.4
+  max: 4.4
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica oleracea var. italica
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica oleracea var. italica
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Raphanus sativus
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.4
+  max: 4.4
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Raphanus sativus
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Raphanus sativus
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Spinacia oleracea
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.4
+  max: 4.4
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Spinacia oleracea
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Spinacia oleracea
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Beet, Broad Bean, Broccoli, Cabbage, Chard, Collards, Kale, Parsnips, Radish, Spinach, Turnip', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Beet, Broad Bean, Broccoli, Cabbage Chard, Collards, Kale, Parsnips 40 60 65 75 Radish, Spinach, Turnip
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Lactuca sativa
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.2
+  max: 7.2
+  unit: °C
+  original:
+    min: 45
+    max: 45
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Lactuca sativa
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Lactuca sativa
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Cichorium endivia
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.2
+  max: 7.2
+  unit: °C
+  original:
+    min: 45
+    max: 45
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Cichorium endivia
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Cichorium endivia
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Apium graveolens var. dulce
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.2
+  max: 7.2
+  unit: °C
+  original:
+    min: 45
+    max: 45
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Apium graveolens var. dulce
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell).
+    Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Apium graveolens var. dulce
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: 'Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott''s Handbook. '
+- crop: Brassica juncea
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.2
+  max: 7.2
+  unit: °C
+  original:
+    min: 45
+    max: 45
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: Cardinal minimum for growth, mapped to growth-stop threshold. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott's Handbook. Mustard is listed generically; mapped to Brassica juncea (brown mustard).
+- crop: Brassica juncea
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.6
+  max: 18.3
+  unit: °C
+  original:
+    min: 60
+    max: 65
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: Optimum printed as two numbers in the extraction, read as a range. PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell of a 3-line crop cell). Cardinal
+    temperatures for growth (not germination), high-tunnel/field general values from Knott's Handbook. Mustard is listed generically; mapped to Brassica juncea (brown mustard).
+- crop: Brassica juncea
+  variety: null
+  quantity: heat_stress_max
+  min: 23.9
+  max: 23.9
+  unit: °C
+  original:
+    min: 75
+    max: 75
+    unit: °F
+  basis: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row group 'Artichoke, Carrot, Cauliflower, Celery, Endive, Lettuce, Mustard, Parsley, Pea, Potato', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) ... Artichoke, Carrot, Cauliflower, Celery Endive, Lettuce, Mustard, 45 60 65 75 Parsley, Pea, Potato
+  confidence: medium
+  comment: Cardinal maximum for growth, mapped to heat_stress_max (the page does not call it heat stress). PDF text extraction; table cells flattened, row grouping inferred from layout (values sit mid-cell
+    of a 3-line crop cell). Cardinal temperatures for growth (not germination), high-tunnel/field general values from Knott's Handbook. Mustard is listed generically; mapped to Brassica juncea (brown mustard).
+- crop: Lactuca sativa
+  variety: null
+  quantity: air_temperature_optimum
+  min: 12
+  max: 21
+  unit: °C
+  original:
+    min: 12
+    max: 21
+    unit: °C
+  basis: dataSheet, row 'Temperat. requir.', Optimal
+  stage: whole_crop
+  system: null
+  source: t2_src_fao_lettuce
+  where: dataSheet, row 'Temperat. requir.', Optimal
+  quote: 'Plant name: Lactuca sativa var. capitata. Temperat. requir. | 12 | 21 | 5 | 30'
+  confidence: medium
+  comment: Unit not printed on the EcoCrop page (columns assumed Optimal Min, Optimal Max, Absolute Min, Absolute Max, degC); quote is the WebFetch extraction, not a verbatim page copy. Field-type generic
+    FAO value. Variety var. capitata (head lettuce) only.
+- crop: Lactuca sativa
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 5
+  max: 5
+  unit: °C
+  original:
+    min: 5
+    max: 5
+    unit: °C
+  basis: dataSheet, row 'Temperat. requir.', Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_fao_lettuce
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Plant name: Lactuca sativa var. capitata. Temperat. requir. | 12 | 21 | 5 | 30'
+  confidence: low
+  comment: Unit not printed on the EcoCrop page (columns assumed Optimal Min, Optimal Max, Absolute Min, Absolute Max, degC); quote is the WebFetch extraction, not a verbatim page copy. Field-type generic
+    FAO value. Variety var. capitata (head lettuce) only. Absolute minimum mapped to growth minimum; EcoCrop does not call it the growth-stop temperature.
+- crop: Lactuca sativa
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: dataSheet, row 'Temperat. requir.', Absolute Max
+  stage: whole_crop
+  system: null
+  source: t2_src_fao_lettuce
+  where: dataSheet, row 'Temperat. requir.', Absolute Max
+  quote: 'Plant name: Lactuca sativa var. capitata. Temperat. requir. | 12 | 21 | 5 | 30'
+  confidence: low
+  comment: Unit not printed on the EcoCrop page (columns assumed Optimal Min, Optimal Max, Absolute Min, Absolute Max, degC); quote is the WebFetch extraction, not a verbatim page copy. Field-type generic
+    FAO value. Variety var. capitata (head lettuce) only. Absolute maximum mapped to heat_stress_max; not described as heat stress on the page.
+- crop: Brassica oleracea var. italica
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15
+  max: 24
+  unit: °C
+  original:
+    min: 15
+    max: 24
+    unit: °C
+  basis: dataSheet, row 'Temperat. requir.', Optimal
+  stage: whole_crop
+  system: null
+  source: t2_src_fao_broccoli
+  where: dataSheet, row 'Temperat. requir.', Optimal
+  quote: 'Plant name: Brassica oleracea var. italica. Temperat. requir. | 15 | 24 | 3 | 35'
+  confidence: medium
+  comment: Unit not printed on the EcoCrop page (columns assumed Optimal Min, Optimal Max, Absolute Min, Absolute Max, degC); quote is the WebFetch extraction, not a verbatim page copy. Field-type generic
+    FAO value.
+- crop: Brassica oleracea var. italica
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 3
+  max: 3
+  unit: °C
+  original:
+    min: 3
+    max: 3
+    unit: °C
+  basis: dataSheet, row 'Temperat. requir.', Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_fao_broccoli
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Plant name: Brassica oleracea var. italica. Temperat. requir. | 15 | 24 | 3 | 35'
+  confidence: low
+  comment: Unit not printed on the EcoCrop page (columns assumed Optimal Min, Optimal Max, Absolute Min, Absolute Max, degC); quote is the WebFetch extraction, not a verbatim page copy. Field-type generic
+    FAO value. Absolute minimum mapped to growth minimum; EcoCrop does not call it the growth-stop temperature.
+- crop: Brassica oleracea var. italica
+  variety: null
+  quantity: heat_stress_max
+  min: 35
+  max: 35
+  unit: °C
+  original:
+    min: 35
+    max: 35
+    unit: °C
+  basis: dataSheet, row 'Temperat. requir.', Absolute Max
+  stage: whole_crop
+  system: null
+  source: t2_src_fao_broccoli
+  where: dataSheet, row 'Temperat. requir.', Absolute Max
+  quote: 'Plant name: Brassica oleracea var. italica. Temperat. requir. | 15 | 24 | 3 | 35'
+  confidence: low
+  comment: Unit not printed on the EcoCrop page (columns assumed Optimal Min, Optimal Max, Absolute Min, Absolute Max, degC); quote is the WebFetch extraction, not a verbatim page copy. Field-type generic
+    FAO value. Absolute maximum mapped to heat_stress_max; not described as heat stress on the page.
+gaps:
+- 'Corn salad (Valerianella locusta), Pak choi, Mizuna, Tatsoi, Kohlrabi: no temperature values found in sources actually read (Utah Table 3 does not list them; no EcoCrop id found).'
+- 'day_temperature_optimum and night_temperature_optimum: no verbatim page text read. Kentucky CCD hydroponic lettuce PDF and Produce Grower page could not be read (PDF text not extractable / empty page);
+  search snippets only, so no values recorded.'
+- EcoCrop sheets for spinach, kale, radish, onion, celery, chard, endive were not located (ids unknown).
+- 'Host failures: producegrower.com returned empty content once (dropped); ccd.uky.edu PDF unreadable via fetch.'

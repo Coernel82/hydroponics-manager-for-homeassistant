@@ -1,0 +1,452 @@
+[
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 0,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 1,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 2,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 3,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 4,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 5,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 6,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 7,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 8,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 9,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 10,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 11,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 12,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 13,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 14,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 15,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 16,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 17,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 18,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 19,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 20,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 21,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 22,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_kane_2006",
+  "value_index": 23,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_won_2005",
+  "value_index": 24,
+  "verdict": "verified",
+  "note": "Quote in English abstract; recommended optimal EC of nutrient solution, conclusion; Allium fistulosum (welsh onion), 1 dS/m=1 mS/cm"
+ },
+ {
+  "source_id": "wz_src_won_2005",
+  "value_index": 25,
+  "verdict": "verified",
+  "note": "Quote in English abstract; recommended optimal EC of nutrient solution, conclusion; Allium fistulosum (welsh onion), 1 dS/m=1 mS/cm"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 26,
+  "verdict": "verified",
+  "note": "pH 5.5-6.0 adjusted every 2 days in EC-based treatment of Exp 2"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 27,
+  "verdict": "verified",
+  "note": "EC maintained approx 0.7-0.8 dS/m; page does not say total vs addition; experiment setting, not recommendation"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 28,
+  "verdict": "verified",
+  "note": "10 cm spacing, 3 seeds/pot (1 seedling kept), approx 30 g (page also says 30-35 g)"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 29,
+  "verdict": "verified",
+  "note": "10 cm spacing, 3 seeds/pot (1 seedling kept), approx 30 g (page also says 30-35 g)"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 30,
+  "verdict": "verified",
+  "note": "10 cm spacing, 3 seeds/pot (1 seedling kept), approx 30 g (page also says 30-35 g)"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "Microelements Fe3 Mn0.5 B0.5 Zn0.05 Cu0.02 Mo0.01 ppm; experiment setting"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 32,
+  "verdict": "verified",
+  "note": "Microelements Fe3 Mn0.5 B0.5 Zn0.05 Cu0.02 Mo0.01 ppm; experiment setting"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 33,
+  "verdict": "verified",
+  "note": "Microelements Fe3 Mn0.5 B0.5 Zn0.05 Cu0.02 Mo0.01 ppm; experiment setting"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 34,
+  "verdict": "verified",
+  "note": "Microelements Fe3 Mn0.5 B0.5 Zn0.05 Cu0.02 Mo0.01 ppm; experiment setting"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "Microelements Fe3 Mn0.5 B0.5 Zn0.05 Cu0.02 Mo0.01 ppm; experiment setting"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "Microelements Fe3 Mn0.5 B0.5 Zn0.05 Cu0.02 Mo0.01 ppm; experiment setting"
+ },
+ {
+  "source_id": "wz_src_takei_2014",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "4 me/L NO3-; 4*14.007=56.028 mg/L N correct; full table not in page text"
+ },
+ {
+  "source_id": "wz_src_umn_onion",
+  "value_index": 38,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_umn_onion",
+  "value_index": 39,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_umd_onion",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "4 x 4 inch block planting; 4in=0.1016 m"
+ },
+ {
+  "source_id": "wz_src_usu_onion",
+  "value_index": 41,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_usu_onion",
+  "value_index": 42,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_uc_germination",
+  "value_index": 43,
+  "verdict": "verified",
+  "note": "Table values match; F to C conversion correct"
+ },
+ {
+  "source_id": "wz_src_uc_germination",
+  "value_index": 44,
+  "verdict": "verified",
+  "note": "Table values match; F to C conversion correct"
+ },
+ {
+  "source_id": "wz_src_uc_germination",
+  "value_index": 45,
+  "verdict": "verified",
+  "note": "Table values match; F to C conversion correct"
+ },
+ {
+  "source_id": "wz_src_uc_germination",
+  "value_index": 46,
+  "verdict": "verified",
+  "note": "Table values match; F to C conversion correct"
+ },
+ {
+  "source_id": "wz_src_usu_transplants",
+  "value_index": 47,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_usu_transplants",
+  "value_index": 48,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_umn_radish",
+  "value_index": 49,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_umn_radish",
+  "value_index": 50,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_umn_radish",
+  "value_index": 51,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_umd_radish",
+  "value_index": 52,
+  "verdict": "verified",
+  "note": "25-35 days; every five days"
+ },
+ {
+  "source_id": "wz_src_umd_radish",
+  "value_index": 53,
+  "verdict": "verified",
+  "note": "25-35 days; every five days"
+ },
+ {
+  "source_id": "wz_src_usu_radish",
+  "value_index": 54,
+  "verdict": "verified",
+  "note": "5-10 days, 55-75F (12.8-23.9C), 10-day intervals"
+ },
+ {
+  "source_id": "wz_src_usu_radish",
+  "value_index": 55,
+  "verdict": "verified",
+  "note": "5-10 days, 55-75F (12.8-23.9C), 10-day intervals"
+ },
+ {
+  "source_id": "wz_src_usu_radish",
+  "value_index": 56,
+  "verdict": "verified",
+  "note": "5-10 days, 55-75F (12.8-23.9C), 10-day intervals"
+ },
+ {
+  "source_id": "wz_src_bzfe_calendar",
+  "value_index": 57,
+  "verdict": "unreachable",
+  "note": "HTTP 404 on the PDF URL; not retried"
+ },
+ {
+  "source_id": "wz_src_bzfe_calendar",
+  "value_index": 58,
+  "verdict": "unreachable",
+  "note": "HTTP 404 on the PDF URL; not retried"
+ },
+ {
+  "source_id": "wz_src_bzfe_calendar",
+  "value_index": 59,
+  "verdict": "unreachable",
+  "note": "HTTP 404 on the PDF URL; not retried"
+ },
+ {
+  "source_id": "wz_src_bzfe_calendar",
+  "value_index": 60,
+  "verdict": "unreachable",
+  "note": "HTTP 404 on the PDF URL; not retried"
+ },
+ {
+  "source_id": "wz_src_lwg_nachkultur",
+  "value_index": 61,
+  "verdict": "verified",
+  "note": "Months match; 63 includes (November) in parentheses, range 9-11 ok"
+ },
+ {
+  "source_id": "wz_src_lwg_nachkultur",
+  "value_index": 62,
+  "verdict": "verified",
+  "note": "Months match; 63 includes (November) in parentheses, range 9-11 ok"
+ },
+ {
+  "source_id": "wz_src_lwg_nachkultur",
+  "value_index": 63,
+  "verdict": "verified",
+  "note": "Months match; 63 includes (November) in parentheses, range 9-11 ok"
+ },
+ {
+  "source_id": "wz_src_bzl_onion",
+  "value_index": 64,
+  "verdict": "verified",
+  "note": "10,7 Kilogramm stated; no year given on page"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 65,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 66,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 67,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 68,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 69,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 70,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 71,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 72,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 73,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ },
+ {
+  "source_id": "wz_src_ashs_2005",
+  "value_index": 74,
+  "verdict": "not_checked",
+  "note": "host excluded or not requested (usu one request only / refused host)"
+ }
+]

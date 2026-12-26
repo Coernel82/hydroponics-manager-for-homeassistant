@@ -1,0 +1,1362 @@
+schema: hm_research_v1
+group: TEMPERATUR2_KRAEUTER
+generated_on: '2026-11-20'
+sources:
+- id: t2_src_1547
+  title: 'EcoCrop data sheet: Ocimum basilicum, id 1547'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1547
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_365
+  title: 'EcoCrop data sheet: Allium fistulosum, id 365'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=365
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2192
+  title: 'EcoCrop data sheet: Anethum graveolens, id 2192'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2192
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_784
+  title: 'EcoCrop data sheet: Coriandrum sativum, id 784'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=784
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2340
+  title: 'EcoCrop data sheet: Melissa officinalis, id 2340'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2340
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2099
+  title: 'EcoCrop data sheet: Mentha piperita, id 2099'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2099
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_7710
+  title: 'EcoCrop data sheet: Mentha spicata var. crispa, id 7710'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=7710
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2368
+  title: 'EcoCrop data sheet: Origanum majorana, id 2368'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2368
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2369
+  title: 'EcoCrop data sheet: Origanum vulgare, id 2369'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2369
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_1661
+  title: 'EcoCrop data sheet: Petroselinum crispum, id 1661'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1661
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2412
+  title: 'EcoCrop data sheet: Salvia officinalis, id 2412'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2412
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_9326
+  title: 'EcoCrop data sheet: Rosmarinus officinalis, id 9326'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=9326
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_2441
+  title: 'EcoCrop data sheet: Thymus vulgaris, id 2441'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2441
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_3265
+  title: 'EcoCrop data sheet: Anthriscus cerefolium, id 3265'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=3265
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_810
+  title: 'EcoCrop data sheet: Allium schoenoprasum, id 810'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=810
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_7227
+  title: 'EcoCrop data sheet: Lepidium sativum, id 7227'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=7227
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_1522
+  title: 'EcoCrop data sheet: Nasturtium officinale, id 1522'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1522
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_5794
+  title: 'EcoCrop data sheet: Eruca sativa, id 5794'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=5794
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+crops:
+- scientific: Ocimum basilicum
+  de: Basilikum
+  new: false
+  why_suitable: null
+- scientific: Allium fistulosum
+  de: Winterzwiebel
+  new: false
+  why_suitable: null
+- scientific: Anethum graveolens
+  de: Dill
+  new: false
+  why_suitable: null
+- scientific: Coriandrum sativum
+  de: Koriander
+  new: false
+  why_suitable: null
+- scientific: Melissa officinalis
+  de: Zitronenmelisse
+  new: false
+  why_suitable: null
+- scientific: Mentha x piperita
+  de: Pfefferminze
+  new: false
+  why_suitable: null
+- scientific: Mentha spicata
+  de: Grüne Minze
+  new: false
+  why_suitable: null
+- scientific: Origanum majorana
+  de: Majoran
+  new: false
+  why_suitable: null
+- scientific: Origanum vulgare
+  de: Oregano
+  new: false
+  why_suitable: null
+- scientific: Petroselinum crispum
+  de: Petersilie
+  new: false
+  why_suitable: null
+- scientific: Salvia officinalis
+  de: Salbei
+  new: false
+  why_suitable: null
+- scientific: Salvia rosmarinus
+  de: Rosmarin
+  new: false
+  why_suitable: null
+- scientific: Thymus vulgaris
+  de: Thymian
+  new: false
+  why_suitable: null
+- scientific: Anthriscus cerefolium
+  de: Kerbel
+  new: false
+  why_suitable: null
+- scientific: Allium schoenoprasum
+  de: Schnittlauch
+  new: false
+  why_suitable: null
+- scientific: Lepidium sativum
+  de: Gartenkresse
+  new: false
+  why_suitable: null
+- scientific: Nasturtium officinale
+  de: Brunnenkresse
+  new: false
+  why_suitable: null
+- scientific: Eruca vesicaria subsp. sativa
+  de: Rucola
+  new: false
+  why_suitable: null
+- scientific: Diplotaxis tenuifolia
+  de: Wilde Rauke
+  new: false
+  why_suitable: null
+values:
+- crop: Ocimum basilicum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 18.0
+  max: 27.0
+  unit: °C
+  original:
+    min: 18
+    max: 27
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_1547
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 18, Optimal Max 27, Absolute Min 7, Absolute Max 36 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Ocimum basilicum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.0
+  max: 7.0
+  unit: °C
+  original:
+    min: 7
+    max: 7
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_1547
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 18, Optimal Max 27, Absolute Min 7, Absolute Max 36 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Allium fistulosum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 12.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 12
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_365
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 12, Optimal Max 25, Absolute Min 6, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Allium fistulosum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_365
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 12, Optimal Max 25, Absolute Min 6, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Anethum graveolens
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 18.0
+  unit: °C
+  original:
+    min: 15
+    max: 18
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2192
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 18, Absolute Min 6, Absolute Max 26 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Anethum graveolens
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2192
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 18, Absolute Min 6, Absolute Max 26 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Coriandrum sativum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 15
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_784
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 32 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Coriandrum sativum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_784
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 32 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Melissa officinalis
+  variety: null
+  quantity: air_temperature_optimum
+  min: 14.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 14
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2340
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 14, Optimal Max 25, Absolute Min 6, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Melissa officinalis
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2340
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 14, Optimal Max 25, Absolute Min 6, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Mentha x piperita
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 15
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2099
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 35 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Mentha x piperita
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2099
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 35 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Mentha spicata
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 15
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_7710
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 36 (no units given on the page)'
+  confidence: low
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific. Page is the variety
+    crispa (curly spearmint), not the species.
+- crop: Mentha spicata
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_7710
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 36 (no units given on the page)'
+  confidence: low
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific. Page is the variety crispa (curly spearmint), not the species.
+- crop: Origanum majorana
+  variety: null
+  quantity: air_temperature_optimum
+  min: 20.0
+  max: 26.0
+  unit: °C
+  original:
+    min: 20
+    max: 26
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2368
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 20, Optimal Max 26, Absolute Min 10, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Origanum majorana
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 10.0
+  max: 10.0
+  unit: °C
+  original:
+    min: 10
+    max: 10
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2368
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 20, Optimal Max 26, Absolute Min 10, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Origanum vulgare
+  variety: null
+  quantity: air_temperature_optimum
+  min: 17.0
+  max: 28.0
+  unit: °C
+  original:
+    min: 17
+    max: 28
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2369
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 17, Optimal Max 28, Absolute Min 4, Absolute Max 32 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Origanum vulgare
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2369
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 17, Optimal Max 28, Absolute Min 4, Absolute Max 32 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Petroselinum crispum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 11.0
+  max: 20.0
+  unit: °C
+  original:
+    min: 11
+    max: 20
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_1661
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 11, Optimal Max 20, Absolute Min 7, Absolute Max 28 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Petroselinum crispum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.0
+  max: 7.0
+  unit: °C
+  original:
+    min: 7
+    max: 7
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_1661
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 11, Optimal Max 20, Absolute Min 7, Absolute Max 28 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Salvia officinalis
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 26.0
+  unit: °C
+  original:
+    min: 15
+    max: 26
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2412
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 26, Absolute Min 5, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Salvia officinalis
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 5.0
+  max: 5.0
+  unit: °C
+  original:
+    min: 5
+    max: 5
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2412
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 26, Absolute Min 5, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Salvia rosmarinus
+  variety: null
+  quantity: air_temperature_optimum
+  min: 18.0
+  max: 30.0
+  unit: °C
+  original:
+    min: 18
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_9326
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 18, Optimal Max 30, Absolute Min 8, Absolute Max 38 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific. Page lists the synonym
+    Rosmarinus officinalis.
+- crop: Salvia rosmarinus
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 8.0
+  max: 8.0
+  unit: °C
+  original:
+    min: 8
+    max: 8
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_9326
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 18, Optimal Max 30, Absolute Min 8, Absolute Max 38 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific. Page lists the synonym Rosmarinus officinalis.
+- crop: Thymus vulgaris
+  variety: null
+  quantity: air_temperature_optimum
+  min: 16.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 16
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_2441
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 4, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Thymus vulgaris
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_2441
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 4, Absolute Max 30 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Anthriscus cerefolium
+  variety: null
+  quantity: air_temperature_optimum
+  min: 7.0
+  max: 21.0
+  unit: °C
+  original:
+    min: 7
+    max: 21
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_3265
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 7, Optimal Max 21, Absolute Min 4, Absolute Max 25 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Anthriscus cerefolium
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_3265
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 7, Optimal Max 21, Absolute Min 4, Absolute Max 25 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Allium schoenoprasum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 10.0
+  max: 20.0
+  unit: °C
+  original:
+    min: 10
+    max: 20
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_810
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 10, Optimal Max 20, Absolute Min 2, Absolute Max 35 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Allium schoenoprasum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 2.0
+  max: 2.0
+  unit: °C
+  original:
+    min: 2
+    max: 2
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_810
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 10, Optimal Max 20, Absolute Min 2, Absolute Max 35 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Lepidium sativum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 14.0
+  max: 21.0
+  unit: °C
+  original:
+    min: 14
+    max: 21
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_7227
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 14, Optimal Max 21, Absolute Min 3, Absolute Max 28 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Lepidium sativum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 3.0
+  max: 3.0
+  unit: °C
+  original:
+    min: 3
+    max: 3
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_7227
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 14, Optimal Max 21, Absolute Min 3, Absolute Max 28 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Nasturtium officinale
+  variety: null
+  quantity: air_temperature_optimum
+  min: 12.0
+  max: 17.0
+  unit: °C
+  original:
+    min: 12
+    max: 17
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_1522
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 12, Optimal Max 17, Absolute Min 6, Absolute Max 32 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific.
+- crop: Nasturtium officinale
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_1522
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 12, Optimal Max 17, Absolute Min 6, Absolute Max 32 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific.
+- crop: Eruca vesicaria subsp. sativa
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 25.0
+  unit: °C
+  original:
+    min: 15
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Optimal Min/Max
+  stage: whole_crop
+  system: null
+  source: t2_src_5794
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 8, Absolute Max 29 (no units given on the page)'
+  confidence: medium
+  comment: Unit not printed; assumed degC by EcoCrop convention. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic FAO value, not greenhouse-specific. Page lists the name
+    Eruca sativa.
+- crop: Eruca vesicaria subsp. sativa
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 8.0
+  max: 8.0
+  unit: °C
+  original:
+    min: 8
+    max: 8
+    unit: °C
+  basis: EcoCrop 'Temperat. requir.' Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_src_5794
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 8, Absolute Max 29 (no units given on the page)'
+  confidence: medium
+  comment: Mapped from EcoCrop absolute minimum; EcoCrop does not call it the growth-stop temperature. Unit assumed degC. Quote is the WebFetch extraction of the row, not a verbatim page copy. Field/generic
+    FAO value, not greenhouse-specific. Page lists the name Eruca sativa.
+- crop: Ocimum basilicum
+  variety: null
+  quantity: heat_stress_max
+  min: 36
+  max: 36
+  unit: °C
+  original:
+    min: 36
+    max: 36
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_1547
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 18, Optimal Max 27, Absolute Min 7, Absolute Max 36 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Allium fistulosum
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_365
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 12, Optimal Max 25, Absolute Min 6, Absolute Max 30 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Anethum graveolens
+  variety: null
+  quantity: heat_stress_max
+  min: 26
+  max: 26
+  unit: °C
+  original:
+    min: 26
+    max: 26
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2192
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 18, Absolute Min 6, Absolute Max 26 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Coriandrum sativum
+  variety: null
+  quantity: heat_stress_max
+  min: 32
+  max: 32
+  unit: °C
+  original:
+    min: 32
+    max: 32
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_784
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 32 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Melissa officinalis
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2340
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 14, Optimal Max 25, Absolute Min 6, Absolute Max 30 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Mentha x piperita
+  variety: null
+  quantity: heat_stress_max
+  min: 35
+  max: 35
+  unit: °C
+  original:
+    min: 35
+    max: 35
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2099
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 35 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Mentha spicata
+  variety: null
+  quantity: heat_stress_max
+  min: 36
+  max: 36
+  unit: °C
+  original:
+    min: 36
+    max: 36
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_7710
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 4, Absolute Max 36 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Origanum majorana
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2368
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 20, Optimal Max 26, Absolute Min 10, Absolute Max 30 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Origanum vulgare
+  variety: null
+  quantity: heat_stress_max
+  min: 32
+  max: 32
+  unit: °C
+  original:
+    min: 32
+    max: 32
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2369
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 17, Optimal Max 28, Absolute Min 4, Absolute Max 32 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Petroselinum crispum
+  variety: null
+  quantity: heat_stress_max
+  min: 28
+  max: 28
+  unit: °C
+  original:
+    min: 28
+    max: 28
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_1661
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 11, Optimal Max 20, Absolute Min 7, Absolute Max 28 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Salvia officinalis
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2412
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 26, Absolute Min 5, Absolute Max 30 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Salvia rosmarinus
+  variety: null
+  quantity: heat_stress_max
+  min: 38
+  max: 38
+  unit: °C
+  original:
+    min: 38
+    max: 38
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_9326
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 18, Optimal Max 30, Absolute Min 8, Absolute Max 38 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Thymus vulgaris
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_2441
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 16, Optimal Max 25, Absolute Min 4, Absolute Max 30 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Anthriscus cerefolium
+  variety: null
+  quantity: heat_stress_max
+  min: 25
+  max: 25
+  unit: °C
+  original:
+    min: 25
+    max: 25
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_3265
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 7, Optimal Max 21, Absolute Min 4, Absolute Max 25 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Allium schoenoprasum
+  variety: null
+  quantity: heat_stress_max
+  min: 35
+  max: 35
+  unit: °C
+  original:
+    min: 35
+    max: 35
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_810
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 10, Optimal Max 20, Absolute Min 2, Absolute Max 35 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Lepidium sativum
+  variety: null
+  quantity: heat_stress_max
+  min: 28
+  max: 28
+  unit: °C
+  original:
+    min: 28
+    max: 28
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_7227
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 14, Optimal Max 21, Absolute Min 3, Absolute Max 28 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Nasturtium officinale
+  variety: null
+  quantity: heat_stress_max
+  min: 32
+  max: 32
+  unit: °C
+  original:
+    min: 32
+    max: 32
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_1522
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 12, Optimal Max 17, Absolute Min 6, Absolute Max 32 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Eruca vesicaria subsp. sativa
+  variety: null
+  quantity: heat_stress_max
+  min: 29
+  max: 29
+  unit: °C
+  original:
+    min: 29
+    max: 29
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_src_5794
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: 'Temperat. requir.: Optimal Min 15, Optimal Max 25, Absolute Min 8, Absolute Max 29 (no units given on the page)'
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+gaps:
+- crop: Ocimum basilicum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Allium fistulosum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Anethum graveolens
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Coriandrum sativum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Melissa officinalis
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Mentha x piperita
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Mentha spicata
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Origanum majorana
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Origanum vulgare
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Petroselinum crispum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Salvia officinalis
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Salvia rosmarinus
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Thymus vulgaris
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Anthriscus cerefolium
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Allium schoenoprasum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Lepidium sativum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Nasturtium officinale
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Eruca vesicaria subsp. sativa
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Diplotaxis tenuifolia
+  quantities:
+  - air_temperature_min_growth
+  - air_temperature_optimum
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+report: 'Only FAO EcoCrop data sheets were used; 18 of 19 crops have optimum range and absolute minimum. EcoCrop prints no units (degC assumed, confidence medium). Quotes are WebFetch row extractions, not
+  verbatim page copies; verify before adoption.
+
+  EcoCrop Absolute Max was NOT mapped to heat_stress_max (not described as a stress limit). Day/night optima: no source found. Spearmint is from var. crispa (low). Diplotaxis tenuifolia is absent from EcoCrop.
+  Watercress/rocket/rosemary names are EcoCrop synonyms.
+
+  No host failed (no 403/error). No extension/LWG pages were searched.
+
+  '

@@ -1,0 +1,28 @@
+{
+  "entity": {
+    "sensor": {
+      "slots": { "default": "mdi:grid" },
+      "active_plantings": { "default": "mdi:sprout" },
+      "status": { "default": "mdi:progress-wrench" },
+      "modules_not_implemented": { "default": "mdi:puzzle-outline" }
+    },
+    "todo": {
+      "tasks": { "default": "mdi:clipboard-check-outline" }
+    }
+  },
+  "services": {
+    "create_spot": { "service": "mdi:map-marker-plus" },
+    "create_container_type": { "service": "mdi:cylinder" },
+    "create_crop": { "service": "mdi:leaf" },
+    "plant": { "service": "mdi:sprout" },
+    "move_planting": { "service": "mdi:swap-horizontal" },
+    "end_planting": { "service": "mdi:flag-checkered" },
+    "list_slots": { "service": "mdi:format-list-bulleted" },
+    "history_sources": { "service": "mdi:database-search" },
+    "influx_write_status": { "service": "mdi:database-export" },
+    "greenhouse_envelope": { "service": "mdi:home-thermometer-outline" },
+    "set_greenhouse_envelope": { "service": "mdi:texture-box" },
+    "set_floor_build_up": { "service": "mdi:layers-outline" },
+    "envelope_calibration": { "service": "mdi:chart-bell-curve-cumulative" }
+  }
+}

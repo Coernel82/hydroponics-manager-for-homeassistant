@@ -1,0 +1,2465 @@
+schema: "hm_research_v1"
+group: "TOLERANZ"
+generated_on: "2026-11-04"
+sources:
+  - id: "tz_src_fao_idp61_annex1"
+    title: "Agricultural Drainage Water Management in Arid and Semi-Arid Areas, FAO Irrigation and Drainage Paper 61, Annex 1:\
+      \ Crop salt tolerance data"
+    publisher: "Food and Agriculture Organization of the United Nations (FAO)"
+    year: 2002
+    kind: "government"
+    url: "https://www.fao.org/4/y4263e/y4263e0e.htm"
+    paywall: false
+    licence_note: "Copyright FAO; edukative und nichtkommerzielle Vervielfältigung mit vollständiger Quellenangabe gestattet; kommerzielle\
+      \ Nutzung genehmigungspflichtig."
+    accessed: "2026-11-04"
+  - id: "tz_src_cornell_lettuce_2013"
+    title: "Cornell Controlled Environment Agriculture: Hydroponic Lettuce Handbook"
+    publisher: "Cornell University, Controlled Environment Agriculture Program"
+    year: 2013
+    kind: "university"
+    url: "https://cea.cals.cornell.edu/files/2019/06/Cornell-CEA-Lettuce-Handbook-.pdf"
+    paywall: false
+    licence_note: "© Cornell University CEA Program 2013; weitere Nachnutzungsrechte not stated"
+    accessed: "2026-11-04"
+  - id: "tz_src_lettuce_rzt_2023"
+    title: "Controlling root zone temperature improves plant growth and pigments in hydroponic lettuce"
+    publisher: "Annals of Botany / Oxford University Press"
+    year: 2023
+    kind: "peer_reviewed"
+    url: "https://academic.oup.com/aob/article/132/3/455/7265388"
+    paywall: false
+    licence_note: "Creative Commons Attribution 4.0 (CC BY 4.0)"
+    accessed: "2026-11-04"
+  - id: "tz_src_uky_fruiting_2019"
+    title: "Tomatoes, Peppers and Cucumbers in Small-Scale Soilless and Hydroponics Systems (W 844-C)"
+    publisher: "University of Tennessee Extension / University of Florida Extension; hosted by University of Kentucky"
+    year: 2019
+    kind: "extension"
+    url: "https://greenhousehort.mgcafe.uky.edu/sites/greenhousehort.ca.uky.edu/files/W844-C.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "tz_src_unh_home_hydroponics"
+    title: "Hydroponics at Home"
+    publisher: "University of New Hampshire Extension"
+    year: null
+    kind: "extension"
+    url: "https://extension.unh.edu/resource/hydroponics-home"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "tz_src_frontiers_baby_leaf_2021"
+    title: "Reduction of Nitrate Content in Baby-Leaf Lettuce and Cichorium endivia Through the Soilless Cultivation System, Electrical\
+      \ Conductivity and Management of Nutrient Solution"
+    publisher: "Frontiers in Plant Science"
+    year: 2021
+    kind: "peer_reviewed"
+    url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.645671/full"
+    paywall: false
+    licence_note: "Open access; Creative Commons Attribution (CC BY)"
+    accessed: "2026-11-04"
+  - id: "tz_src_akotec_overview"
+    title: "Datenblatt Weiser Power Kollektoren"
+    publisher: "AKOTEC Produktionsgesellschaft mbH"
+    year: null
+    kind: "manufacturer"
+    url: "https://akotec.eu/wp-content/uploads/AKOTEC-Datenblatt-Weiser-Power-Kollektoren.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "tz_src_akotec_keymark_reflector"
+    title: "Annex to Solar Keymark Certificate 011-7S471 R: Weiser Power 3000"
+    publisher: "AKOTEC / DIN CERTCO / ISFH CalTeC"
+    year: 2021
+    kind: "manufacturer"
+    url: "https://akotec.eu/wp-content/uploads/AKOTEC-Solar-Keymark-Datenblatt-Weiser-Power-1000-1500-2000-3000.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "tz_src_akotec_keymark_plain"
+    title: "Annex to Solar Keymark Certificate 011-7S2994 R: Weiser Power 2400"
+    publisher: "AKOTEC / DIN CERTCO / ISFH CalTeC"
+    year: 2021
+    kind: "manufacturer"
+    url: "https://akotec.eu/wp-content/uploads/akotec-solar_keymark_datenblatt_weiser_power_800_1200_1600_2400.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+crops:
+  - scientific: "Lactuca sativa"
+    de: "Salat"
+    new: false
+    why_suitable: null
+  - scientific: "Ocimum basilicum"
+    de: "Basilikum"
+    new: false
+    why_suitable: null
+  - scientific: "Solanum lycopersicum"
+    de: "Tomate"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria × ananassa"
+    de: "Gartenerdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Allium cepa"
+    de: "Zwiebel"
+    new: false
+    why_suitable: null
+  - scientific: "Allium fistulosum"
+    de: "Winterzwiebel"
+    new: false
+    why_suitable: null
+  - scientific: "Allium schoenoprasum"
+    de: "Schnittlauch"
+    new: false
+    why_suitable: null
+  - scientific: "Anethum graveolens"
+    de: "Dill"
+    new: false
+    why_suitable: null
+  - scientific: "Beta vulgaris subsp. vulgaris"
+    de: "Mangold/Rote Bete (Kulturgruppen)"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica juncea"
+    de: "Brauner Senf"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. sabellica"
+    de: "Grünkohl"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa subsp. chinensis"
+    de: "Pak Choi"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum annuum"
+    de: "Paprika/Chili"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum chinense"
+    de: "Chili (C. chinense)"
+    new: false
+    why_suitable: null
+  - scientific: "Coriandrum sativum"
+    de: "Koriander"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis sativus"
+    de: "Gurke"
+    new: false
+    why_suitable: null
+  - scientific: "Diplotaxis tenuifolia"
+    de: "Wilde Rauke"
+    new: false
+    why_suitable: null
+  - scientific: "Eruca vesicaria subsp. sativa"
+    de: "Rucola"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria vesca"
+    de: "Walderdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Lepidium sativum"
+    de: "Gartenkresse"
+    new: false
+    why_suitable: null
+  - scientific: "Melissa officinalis"
+    de: "Zitronenmelisse"
+    new: false
+    why_suitable: null
+  - scientific: "Mentha × piperita"
+    de: "Pfefferminze"
+    new: false
+    why_suitable: null
+  - scientific: "Mentha spicata"
+    de: "Grüne Minze"
+    new: false
+    why_suitable: null
+  - scientific: "Origanum majorana"
+    de: "Majoran"
+    new: false
+    why_suitable: null
+  - scientific: "Origanum vulgare"
+    de: "Oregano"
+    new: false
+    why_suitable: null
+  - scientific: "Petroselinum crispum"
+    de: "Petersilie"
+    new: false
+    why_suitable: null
+  - scientific: "Phaseolus vulgaris"
+    de: "Bohne"
+    new: false
+    why_suitable: null
+  - scientific: "Raphanus sativus"
+    de: "Radieschen/Rettich"
+    new: false
+    why_suitable: null
+  - scientific: "Salvia officinalis"
+    de: "Salbei"
+    new: false
+    why_suitable: null
+  - scientific: "Salvia rosmarinus"
+    de: "Rosmarin"
+    new: false
+    why_suitable: null
+  - scientific: "Solanum melongena"
+    de: "Aubergine"
+    new: false
+    why_suitable: null
+  - scientific: "Spinacia oleracea"
+    de: "Spinat"
+    new: false
+    why_suitable: null
+  - scientific: "Thymus vulgaris"
+    de: "Thymian"
+    new: false
+    why_suitable: null
+  - scientific: "Valerianella locusta"
+    de: "Feldsalat"
+    new: false
+    why_suitable: null
+  - scientific: "Cucurbita pepo"
+    de: "Zucchini/Kürbis"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis melo"
+    de: "Melone"
+    new: false
+    why_suitable: null
+  - scientific: "Pisum sativum"
+    de: "Erbse"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. gongylodes"
+    de: "Kohlrabi"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa var. nipposinica"
+    de: "Mizuna"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa subsp. narinosa"
+    de: "Tatsoi"
+    new: false
+    why_suitable: null
+  - scientific: "Cichorium endivia"
+    de: "Endivie"
+    new: false
+    why_suitable: null
+  - scientific: "Apium graveolens var. dulce"
+    de: "Stangensellerie"
+    new: false
+    why_suitable: null
+  - scientific: "Anthriscus cerefolium"
+    de: "Kerbel"
+    new: false
+    why_suitable: null
+  - scientific: "Nasturtium officinale"
+    de: "Brunnenkresse"
+    new: false
+    why_suitable: null
+  - scientific: "Physalis peruviana"
+    de: "Andenbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Zingiber officinale"
+    de: "Ingwer"
+    new: false
+    why_suitable: null
+  - scientific: "Ipomoea aquatica"
+    de: "Wasserspinat"
+    new: false
+    why_suitable: null
+values:
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ec_threshold"
+    min: 1.0
+    max: 1.0
+    unit: "mS/cm"
+    original:
+      min: 1.0
+      max: 1.0
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Bean, common  | Phaseolus vulgaris L.  | Seed yield  | 1.0  | 19  | S"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ec_slope"
+    min: 19
+    max: 19
+    unit: "% je mS/cm"
+    original:
+      min: 19
+      max: 19
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Bean, common  | Phaseolus vulgaris L.  | Seed yield  | 1.0  | 19  | S"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rote Bete (nicht Mangold oder Zuckerrübe)"
+    quantity: "ec_threshold"
+    min: 4.0
+    max: 4.0
+    unit: "mS/cm"
+    original:
+      min: 4.0
+      max: 4.0
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Beet, red^{##}  | Beta vulgaris L.  | Storage root  | 4.0  | 9.0  | MT"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Betrifft die Kulturgruppe Rote Bete;\
+      \ keine Extrapolation auf Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rote Bete (nicht Mangold oder Zuckerrübe)"
+    quantity: "ec_slope"
+    min: 9.0
+    max: 9.0
+    unit: "% je mS/cm"
+    original:
+      min: 9.0
+      max: 9.0
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Beet, red^{##}  | Beta vulgaris L.  | Storage root  | 4.0  | 9.0  | MT"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Betrifft die Kulturgruppe Rote Bete;\
+      \ keine Extrapolation auf Mangold."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "ec_threshold"
+    min: 1.8
+    max: 1.8
+    unit: "mS/cm"
+    original:
+      min: 1.8
+      max: 1.8
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Celery  | Apium graveolens L. var dulce (Mill.) Pers.  | Petiole FW  | 1.8  | 6.2  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "ec_slope"
+    min: 6.2
+    max: 6.2
+    unit: "% je mS/cm"
+    original:
+      min: 6.2
+      max: 6.2
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Celery  | Apium graveolens L. var dulce (Mill.) Pers.  | Petiole FW  | 1.8  | 6.2  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ec_threshold"
+    min: 2.5
+    max: 2.5
+    unit: "mS/cm"
+    original:
+      min: 2.5
+      max: 2.5
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Cucumber  | Cucumis sativus L.  | Fruit yield  | 2.5  | 13  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ec_slope"
+    min: 13
+    max: 13
+    unit: "% je mS/cm"
+    original:
+      min: 13
+      max: 13
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Cucumber  | Cucumis sativus L.  | Fruit yield  | 2.5  | 13  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Solanum melongena"
+    variety: "var. esculentum"
+    quantity: "ec_threshold"
+    min: 1.1
+    max: 1.1
+    unit: "mS/cm"
+    original:
+      min: 1.1
+      max: 1.1
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Eggplant  | Solanum melongena L. var esculentum Nees.  | Fruit yield  | 1.1  | 6.9  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Solanum melongena"
+    variety: "var. esculentum"
+    quantity: "ec_slope"
+    min: 6.9
+    max: 6.9
+    unit: "% je mS/cm"
+    original:
+      min: 6.9
+      max: 6.9
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Eggplant  | Solanum melongena L. var esculentum Nees.  | Fruit yield  | 1.1  | 6.9  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: "ec_threshold"
+    min: 1.3
+    max: 1.3
+    unit: "mS/cm"
+    original:
+      min: 1.3
+      max: 1.3
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Lettuce  | Lactuca sativa L.  | Top FW  | 1.3  | 13  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: "ec_slope"
+    min: 13
+    max: 13
+    unit: "% je mS/cm"
+    original:
+      min: 13
+      max: 13
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Lettuce  | Lactuca sativa L.  | Top FW  | 1.3  | 13  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Cucumis melo"
+    variety: "Reticulatus Group (Netzmelone)"
+    quantity: "ec_threshold"
+    min: 1.0
+    max: 1.0
+    unit: "mS/cm"
+    original:
+      min: 1.0
+      max: 1.0
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Muskmelon  | Cucumis melo L. (Reticulatus Group)  | Fruit yield  | 1.0  | 8.4  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Nur Netzmelonen-Gruppe, nicht alle\
+      \ Formen von Cucumis melo."
+  - crop: "Cucumis melo"
+    variety: "Reticulatus Group (Netzmelone)"
+    quantity: "ec_slope"
+    min: 8.4
+    max: 8.4
+    unit: "% je mS/cm"
+    original:
+      min: 8.4
+      max: 8.4
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Muskmelon  | Cucumis melo L. (Reticulatus Group)  | Fruit yield  | 1.0  | 8.4  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Nur Netzmelonen-Gruppe, nicht alle\
+      \ Formen von Cucumis melo."
+  - crop: "Allium cepa"
+    variety: "Speisezwiebel (Zwiebelernte)"
+    quantity: "ec_threshold"
+    min: 1.2
+    max: 1.2
+    unit: "mS/cm"
+    original:
+      min: 1.2
+      max: 1.2
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Onion (bulb)  | Allium cepa L.  | Bulb yield  | 1.2  | 16  | S"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Allium cepa"
+    variety: "Speisezwiebel (Zwiebelernte)"
+    quantity: "ec_slope"
+    min: 16
+    max: 16
+    unit: "% je mS/cm"
+    original:
+      min: 16
+      max: 16
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Onion (bulb)  | Allium cepa L.  | Bulb yield  | 1.2  | 16  | S"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "ec_threshold"
+    min: 3.4
+    max: 3.4
+    unit: "mS/cm"
+    original:
+      min: 3.4
+      max: 3.4
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Pea  | Pisum sativum L.  | Seed FW  | 3.4  | 10.6  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "ec_slope"
+    min: 10.6
+    max: 10.6
+    unit: "% je mS/cm"
+    original:
+      min: 10.6
+      max: 10.6
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Pea  | Pisum sativum L.  | Seed FW  | 3.4  | 10.6  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ec_threshold"
+    min: 1.5
+    max: 1.5
+    unit: "mS/cm"
+    original:
+      min: 1.5
+      max: 1.5
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Pepper  | Capsicum annuum L.  | Fruit yield  | 1.5  | 14  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Kein Beleg für Capsicum chinense."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ec_slope"
+    min: 14
+    max: 14
+    unit: "% je mS/cm"
+    original:
+      min: 14
+      max: 14
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Pepper  | Capsicum annuum L.  | Fruit yield  | 1.5  | 14  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Kein Beleg für Capsicum chinense."
+  - crop: "Raphanus sativus"
+    variety: null
+    quantity: "ec_threshold"
+    min: 1.2
+    max: 1.2
+    unit: "mS/cm"
+    original:
+      min: 1.2
+      max: 1.2
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Radish  | Raphanus sativus L.  | Storage root  | 1.2  | 13  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Raphanus sativus"
+    variety: null
+    quantity: "ec_slope"
+    min: 13
+    max: 13
+    unit: "% je mS/cm"
+    original:
+      min: 13
+      max: 13
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Radish  | Raphanus sativus L.  | Storage root  | 1.2  | 13  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Spinacia oleracea"
+    variety: null
+    quantity: "ec_threshold"
+    min: 2.0
+    max: 2.0
+    unit: "mS/cm"
+    original:
+      min: 2.0
+      max: 2.0
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Spinach  | Spinacia oleracea L.  | Top FW  | 2.0  | 7.6  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Spinacia oleracea"
+    variety: null
+    quantity: "ec_slope"
+    min: 7.6
+    max: 7.6
+    unit: "% je mS/cm"
+    original:
+      min: 7.6
+      max: 7.6
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Spinach  | Spinacia oleracea L.  | Top FW  | 2.0  | 7.6  | MS"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Cucurbita pepo"
+    variety: "var. melopepo (Patisson)"
+    quantity: "ec_threshold"
+    min: 3.2
+    max: 3.2
+    unit: "mS/cm"
+    original:
+      min: 3.2
+      max: 3.2
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Squash, scallop  | Cucurbita pepo L. var melopepo (L.) Alef.  | Fruit yield  | 3.2  | 16  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Patisson/Scallop; nicht auf Zucchini\
+      \ oder Kürbis übertragen."
+  - crop: "Cucurbita pepo"
+    variety: "var. melopepo (Patisson)"
+    quantity: "ec_slope"
+    min: 16
+    max: 16
+    unit: "% je mS/cm"
+    original:
+      min: 16
+      max: 16
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Squash, scallop  | Cucurbita pepo L. var melopepo (L.) Alef.  | Fruit yield  | 3.2  | 16  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Patisson/Scallop; nicht auf Zucchini\
+      \ oder Kürbis übertragen."
+  - crop: "Cucurbita pepo"
+    variety: "var. melopepo (Zucchini)"
+    quantity: "ec_threshold"
+    min: 4.9
+    max: 4.9
+    unit: "mS/cm"
+    original:
+      min: 4.9
+      max: 4.9
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Squash, zucchini  | C. pepo L. var melopepo (L.) Alef.  | Fruit yield  | 4.9  | 10.5  | MT"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Zucchini; innerhalb derselben botanischen\
+      \ Varietät gesonderter Kulturtyp."
+  - crop: "Cucurbita pepo"
+    variety: "var. melopepo (Zucchini)"
+    quantity: "ec_slope"
+    min: 10.5
+    max: 10.5
+    unit: "% je mS/cm"
+    original:
+      min: 10.5
+      max: 10.5
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Squash, zucchini  | C. pepo L. var melopepo (L.) Alef.  | Fruit yield  | 4.9  | 10.5  | MT"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. Zucchini; innerhalb derselben botanischen\
+      \ Varietät gesonderter Kulturtyp."
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ec_threshold"
+    min: 1.0
+    max: 1.0
+    unit: "mS/cm"
+    original:
+      min: 1.0
+      max: 1.0
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Strawberry  | Fragaria x Ananassa Duch.  | Fruit yield  | 1.0  | 33  | S"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Fragaria × ananassa"
+    variety: null
+    quantity: "ec_slope"
+    min: 33
+    max: 33
+    unit: "% je mS/cm"
+    original:
+      min: 33
+      max: 33
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Strawberry  | Fragaria x Ananassa Duch.  | Fruit yield  | 1.0  | 33  | S"
+    confidence: "high"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. "
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ec_threshold"
+    min: 2.5
+    max: 2.5
+    unit: "mS/cm"
+    original:
+      min: 2.5
+      max: 2.5
+      unit: "dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Fruit yield  | 2.5  | 9.9  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. FAO führt ältere synonyme botanische\
+      \ Bezeichnung."
+  - crop: "Solanum lycopersicum"
+    variety: null
+    quantity: "ec_slope"
+    min: 9.9
+    max: 9.9
+    unit: "% je mS/cm"
+    original:
+      min: 9.9
+      max: 9.9
+      unit: "% per dS/m"
+    basis: "soil_extract"
+    stage: "whole_crop"
+    system: "soil"
+    source: "tz_src_fao_idp61_annex1"
+    where: "Annex 1, Table A1.1, Vegetables and fruit crops"
+    quote: "Fruit yield  | 2.5  | 9.9  | MS"
+    confidence: "medium"
+    comment: "Ertragsdaten für Bodensättigungsextrakt ECe; keine Hydroponik-Nährlösungs-EC. FAO führt ältere synonyme botanische\
+      \ Bezeichnung."
+  - crop: "Lactuca sativa"
+    variety: "Red Fire"
+    quantity: "root_zone_temperature_min"
+    min: 15
+    max: 15
+    unit: "°C"
+    original:
+      min: 15
+      max: 15
+      unit: "°C"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "tz_src_lettuce_rzt_2023"
+    where: "Abstract; Results, Root zone temperature affects plant growth and pigments; Fig. 2"
+    quote: "In comparison to the 25 °C RZT treatment, the root dry weight, shoot-to-root ratio, total root length and root volume\
+      \ were all significantly decreased at both 15 and 35 °C, and shoot dry weight significantly decreased at 35 °C"
+    confidence: "high"
+    comment: "Beobachtete untere Versuchsstufe mit signifikant vermindertem Wurzelwachstum gegenüber 25 °C. KEINE absolut ermittelte\
+      \ untere Toleranzgrenze."
+  - crop: "Lactuca sativa"
+    variety: "Red Fire"
+    quantity: "root_zone_temperature_optimum"
+    min: 25
+    max: 25
+    unit: "°C"
+    original:
+      min: 25
+      max: 25
+      unit: "°C"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "tz_src_lettuce_rzt_2023"
+    where: "Abstract; Results, Root zone temperature affects plant growth and pigments; Fig. 2"
+    quote: "The 25 °C RZT treatment achieved maximum shoot and root dry weight."
+    confidence: "high"
+    comment: "Versuchsoptimum der Trockenmasse bei Sorte Red Fire; keine allgemeine Schadensgrenze."
+  - crop: "Lactuca sativa"
+    variety: "Red Fire"
+    quantity: "root_zone_temperature_max"
+    min: 35
+    max: 35
+    unit: "°C"
+    original:
+      min: 35
+      max: 35
+      unit: "°C"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "tz_src_lettuce_rzt_2023"
+    where: "Abstract; Results, Root zone temperature affects plant growth and pigments; Fig. 2"
+    quote: "In comparison to the 25 °C RZT treatment, the root dry weight, shoot-to-root ratio, total root length and root volume\
+      \ were all significantly decreased at both 15 and 35 °C, and shoot dry weight significantly decreased at 35 °C"
+    confidence: "high"
+    comment: "Beobachtete obere Versuchsstufe mit signifikant reduziertem Wurzel- und Sprosswachstum gegenüber 25 °C. KEINE exakt\
+      \ ermittelte obere Toleranzgrenze."
+  - crop: "Lactuca sativa"
+    variety: "Römersalat (Lastra / Green Forest)"
+    quantity: "ec_damage"
+    min: 3.5
+    max: 3.5
+    unit: "mS/cm"
+    original:
+      min: 3.5
+      max: 3.5
+      unit: "dS/m"
+    basis: "solution"
+    stage: "vegetative"
+    system: "substrate"
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Experiment 1, Methods and Results, Figure 2C; Discussion"
+    quote: "The salt-stress that occurred with the combination EF/EC3.5 also resulted in a substantial reduction in plant fresh\
+      \ weight (yield)"
+    confidence: "medium"
+    comment: "Nachgewiesener Ertragsverlust als beobachtete Versuchsstufe 3,5 mS/cm, nur in Ebbe-Flut-System (EF) mit Perlit/Salzakkumulation.\
+      \ KEINE isoliert bestimmte EC-Schadensschwelle; beim Floßsystem mit derselben Lösungs-EC keine signifikante Ertragsreduktion."
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: "humidity"
+    min: 50
+    max: 70
+    unit: "% rF"
+    original:
+      min: 50
+      max: 70
+      unit: "% RH"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Chapter 3, Section 3.3 Set-points, Relative Humidity"
+    quote: "Relative Humidity minimum 50 and no higher than70%"
+    confidence: "high"
+    comment: "Management-Sollbereich für hydroponischen Salat; kein experimentell nachgewiesener Schadensgrenzbereich."
+  - crop: "general"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 7.0
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 7.0
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "tz_src_unh_home_hydroponics"
+    where: "Hydroponics at Home, Water"
+    quote: "For home hydroponics a water pH between 5.5 and 7.0 is fine."
+    confidence: "high"
+    comment: "Allgemeine pH-Praxisempfehlung für Wasser im Hydroponiksystem; keine Schadensgrenze."
+  - crop: "general"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.0
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 6.0
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "tz_src_uky_fruiting_2019"
+    where: "p. 5, Managing pH in soilless vine crop nutrient solutions"
+    quote: "Nutrient solution pH for fruiting crops is usually delivered in a range (often 5.5 to 6.0 pH)"
+    confidence: "high"
+    comment: "Praxisbereich für Nährlösungen bei Fruchtgemüse, KEINE pH-Schadensgrenze."
+  - crop: "general"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.5
+    unit: "pH"
+    original:
+      min: 5.5
+      max: 6.5
+      unit: "pH"
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The pH was maintained between 5.5 and 6.5, through the addition of 1M HCl."
+    confidence: "high"
+    comment: "Betriebsbereich eines Versuchs mit Römersalat und Endivie, KEIN allgemein bestimmter Grenz- oder Optimalbereich."
+  - crop: "general"
+    variety: null
+    quantity: "ec"
+    min: 2.0
+    max: 3.0
+    unit: "mS/cm"
+    original:
+      min: 2.0
+      max: 3.0
+      unit: "mS/cm"
+    basis: "solution"
+    stage: null
+    system: null
+    source: "tz_src_uky_fruiting_2019"
+    where: "Section Managing electrical conductivity (EC) in soilless vine crop nutrient solutions, p. 5"
+    quote: "Most fruiting crops are grown during much of the season with EC levels of 2.0 to 3.0 milli-Siemens (mS, which is also\
+      \ equivalent to mmhos) per centimeter."
+    confidence: "high"
+    comment: "Übliche Lösungskonzentration für Fruchtgemüse, nicht für alle Hydroponikkulturen; KEINE Schadensgrenze."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_N"
+    min: 125
+    max: 125
+    unit: "mg/L"
+    original:
+      min: 125
+      max: 125
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "N  | 8.9 millimol l-1  | (125 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_P"
+    min: 31
+    max: 31
+    unit: "mg/L"
+    original:
+      min: 31
+      max: 31
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "P  | 1.0 millimol l-1  | ( 31 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_K"
+    min: 215
+    max: 215
+    unit: "mg/L"
+    original:
+      min: 215
+      max: 215
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "K  | 5.5 millimol l-1  | (215 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 84
+    max: 84
+    unit: "mg/L"
+    original:
+      min: 84
+      max: 84
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Ca  | 2.1 millimol l-1  | ( 84 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 24
+    max: 24
+    unit: "mg/L"
+    original:
+      min: 24
+      max: 24
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Mg  | 1.0 millimol l-1  | ( 24 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_S"
+    min: 35
+    max: 35
+    unit: "mg/L"
+    original:
+      min: 35
+      max: 35
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "S  | 1.1 millimol l-1  | ( 35 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 0.94
+    max: 0.94
+    unit: "mg/L"
+    original:
+      min: 0.94
+      max: 0.94
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Fe  | 16.8 micromol l-1  | (0.94 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.14
+    max: 0.14
+    unit: "mg/L"
+    original:
+      min: 0.14
+      max: 0.14
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Mn  | 2.5 micromol l-1  | (0.14 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.13
+    max: 0.13
+    unit: "mg/L"
+    original:
+      min: 0.13
+      max: 0.13
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Zn  | 2.0 micromol l-1  | (0.13 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.16
+    max: 0.16
+    unit: "mg/L"
+    original:
+      min: 0.16
+      max: 0.16
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "B  | 15.0 micromol l-1  | (0.16 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.03
+    max: 0.03
+    unit: "mg/L"
+    original:
+      min: 0.03
+      max: 0.03
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Cu  | 0.4 micromol l-1  | (0.03 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.03
+    max: 0.03
+    unit: "mg/L"
+    original:
+      min: 0.03
+      max: 0.03
+      unit: "ppm"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Final Fertilizer Solution Concentrations, pp. 47–48 (PDF)"
+    quote: "Mo  | 0.3 micromol l-1  | (0.03 ppm)"
+    confidence: "high"
+    comment: "Rezeptkonzentration für hydroponischen Salat; kein Schadens- oder Toxizitätsgrenzwert. ppm in verdünnter wässriger\
+      \ Lösung als mg/L ausgewiesen."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_N"
+    min: 140
+    max: 140
+    unit: "mg/L"
+    original:
+      min: 140
+      max: 140
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The concentrations of the nutrients in the basic NS were 140 (10 mM), 50 (1.6 mM), 200 (5.1 mM) 100 (2.5 mM), 38.4\
+      \ (1.6 mM) and 136 (4.2 mM) mg L−1 of N, P, K, Ca, Mg and S, respectively"
+    confidence: "high"
+    comment: "Basale Versuchs-Nährlösung für Römersalat und Endivie (ohne spätere NaCl-Zugabe); kein allgemeingültiger Soll- oder\
+      \ Grenzbereich."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The concentrations of the nutrients in the basic NS were 140 (10 mM), 50 (1.6 mM), 200 (5.1 mM) 100 (2.5 mM), 38.4\
+      \ (1.6 mM) and 136 (4.2 mM) mg L−1 of N, P, K, Ca, Mg and S, respectively"
+    confidence: "high"
+    comment: "Basale Versuchs-Nährlösung für Römersalat und Endivie (ohne spätere NaCl-Zugabe); kein allgemeingültiger Soll- oder\
+      \ Grenzbereich."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_K"
+    min: 200
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 200
+      max: 200
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The concentrations of the nutrients in the basic NS were 140 (10 mM), 50 (1.6 mM), 200 (5.1 mM) 100 (2.5 mM), 38.4\
+      \ (1.6 mM) and 136 (4.2 mM) mg L−1 of N, P, K, Ca, Mg and S, respectively"
+    confidence: "high"
+    comment: "Basale Versuchs-Nährlösung für Römersalat und Endivie (ohne spätere NaCl-Zugabe); kein allgemeingültiger Soll- oder\
+      \ Grenzbereich."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 100
+    max: 100
+    unit: "mg/L"
+    original:
+      min: 100
+      max: 100
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The concentrations of the nutrients in the basic NS were 140 (10 mM), 50 (1.6 mM), 200 (5.1 mM) 100 (2.5 mM), 38.4\
+      \ (1.6 mM) and 136 (4.2 mM) mg L−1 of N, P, K, Ca, Mg and S, respectively"
+    confidence: "high"
+    comment: "Basale Versuchs-Nährlösung für Römersalat und Endivie (ohne spätere NaCl-Zugabe); kein allgemeingültiger Soll- oder\
+      \ Grenzbereich."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 38.4
+    max: 38.4
+    unit: "mg/L"
+    original:
+      min: 38.4
+      max: 38.4
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The concentrations of the nutrients in the basic NS were 140 (10 mM), 50 (1.6 mM), 200 (5.1 mM) 100 (2.5 mM), 38.4\
+      \ (1.6 mM) and 136 (4.2 mM) mg L−1 of N, P, K, Ca, Mg and S, respectively"
+    confidence: "high"
+    comment: "Basale Versuchs-Nährlösung für Römersalat und Endivie (ohne spätere NaCl-Zugabe); kein allgemeingültiger Soll- oder\
+      \ Grenzbereich."
+  - crop: "general"
+    variety: null
+    quantity: "nutrient_S"
+    min: 136
+    max: 136
+    unit: "mg/L"
+    original:
+      min: 136
+      max: 136
+      unit: "mg/L"
+    basis: null
+    stage: null
+    system: null
+    source: "tz_src_frontiers_baby_leaf_2021"
+    where: "Materials and Methods, Crop Systems and Nutrient Solutions"
+    quote: "The concentrations of the nutrients in the basic NS were 140 (10 mM), 50 (1.6 mM), 200 (5.1 mM) 100 (2.5 mM), 38.4\
+      \ (1.6 mM) and 136 (4.2 mM) mg L−1 of N, P, K, Ca, Mg and S, respectively"
+    confidence: "high"
+    comment: "Basale Versuchs-Nährlösung für Römersalat und Endivie (ohne spätere NaCl-Zugabe); kein allgemeingültiger Soll- oder\
+      \ Grenzbereich."
+traits:
+  - crop: "Phaseolus vulgaris"
+    trait: "salt_tolerance_class"
+    value: "sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Bean, common  | Phaseolus vulgaris L.  | Seed yield  | 1.0  | 19  | S"
+  - crop: "Beta vulgaris subsp. vulgaris"
+    trait: "salt_tolerance_class"
+    value: "moderately tolerant"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Beet, red^{##}  | Beta vulgaris L.  | Storage root  | 4.0  | 9.0  | MT"
+  - crop: "Apium graveolens var. dulce"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Celery  | Apium graveolens L. var dulce (Mill.) Pers.  | Petiole FW  | 1.8  | 6.2  | MS"
+  - crop: "Cucumis sativus"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Cucumber  | Cucumis sativus L.  | Fruit yield  | 2.5  | 13  | MS"
+  - crop: "Solanum melongena"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Eggplant  | Solanum melongena L. var esculentum Nees.  | Fruit yield  | 1.1  | 6.9  | MS"
+  - crop: "Lactuca sativa"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Lettuce  | Lactuca sativa L.  | Top FW  | 1.3  | 13  | MS"
+  - crop: "Cucumis melo"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Muskmelon  | Cucumis melo L. (Reticulatus Group)  | Fruit yield  | 1.0  | 8.4  | MS"
+  - crop: "Allium cepa"
+    trait: "salt_tolerance_class"
+    value: "sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Onion (bulb)  | Allium cepa L.  | Bulb yield  | 1.2  | 16  | S"
+  - crop: "Pisum sativum"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Pea  | Pisum sativum L.  | Seed FW  | 3.4  | 10.6  | MS"
+  - crop: "Capsicum annuum"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Pepper  | Capsicum annuum L.  | Fruit yield  | 1.5  | 14  | MS"
+  - crop: "Raphanus sativus"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Radish  | Raphanus sativus L.  | Storage root  | 1.2  | 13  | MS"
+  - crop: "Spinacia oleracea"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Spinach  | Spinacia oleracea L.  | Top FW  | 2.0  | 7.6  | MS"
+  - crop: "Fragaria × ananassa"
+    trait: "salt_tolerance_class"
+    value: "sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Strawberry  | Fragaria x Ananassa Duch.  | Fruit yield  | 1.0  | 33  | S"
+  - crop: "Solanum lycopersicum"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Fruit yield  | 2.5  | 9.9  | MS"
+  - crop: "Brassica oleracea var. sabellica"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Kale  | Brassica oleracea L. (Acephala Group)  | -  | -  | MS*"
+  - crop: "Brassica oleracea var. gongylodes"
+    trait: "salt_tolerance_class"
+    value: "moderately sensitive"
+    source: "tz_src_fao_idp61_annex1"
+    quote: "Kohlrabi  | Brassica oleracea L. (Gongylodes Group)  | -  | -  | MS*"
+rules:
+  - id: "tz_rule_separate_ca_phosphate"
+    rule: "Calciumnitrat und Monokaliumphosphat nicht gemeinsam als hochkonzentrierte Stammlösung ansetzen: Calcium in Tank A,\
+      \ Phosphat in Tank B; erst separat in viel Wasser verdünnen."
+    applies_to:
+      - "calcium nitrate"
+      - "monopotassium phosphate"
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Stock Solutions, STOCK A and STOCK B"
+    quote: "Two stock solutions are prepared to prevent certain chemical reactions. These chemical reactions will cause some of\
+      \ the chemicals to form a precipitate and become inactive."
+  - id: "tz_rule_separate_ca_sulfate"
+    rule: "Calciumnitrat und Magnesiumsulfat/Kaliumsulfat nicht zusammen im selben Dünger-Konzentrat lagern: Calcium in A, Sulfate\
+      \ in B; Verdünnung in der Nährlösung vor dem Zusammenführen."
+    applies_to:
+      - "calcium nitrate"
+      - "magnesium sulfate"
+      - "potassium sulfate"
+    source: "tz_src_cornell_lettuce_2013"
+    where: "Appendix, Stock Solutions, STOCK A and STOCK B"
+    quote: "The precipitates will not form if mixed one after another with a large volume of RO water."
+equipment:
+  - id: "tz_eq_weiser_power_3000_df_reflector"
+    product: "AKOTEC Weiser Power 3000 df"
+    variant: "mit Reflektor"
+    certificate: "Solar Keymark 011-7S471 R"
+    reference_area:
+      value: 4.74
+      kind: "gross"
+    eta0: 0.583
+    a1: 1.08
+    a2: 0.004
+    heat_capacity: 4.1
+    iam_transversal:
+      - angle: 10
+        value: 1.02
+      - angle: 20
+        value: 1.05
+      - angle: 30
+        value: 1.05
+      - angle: 40
+        value: 1.04
+      - angle: 50
+        value: 1.05
+      - angle: 60
+        value: 1.05
+      - angle: 70
+        value: 0.87
+      - angle: 80
+        value: 0.43
+      - angle: 90
+        value: 0.0
+    iam_longitudinal:
+      - angle: 10
+        value: 1.0
+      - angle: 20
+        value: 0.99
+      - angle: 30
+        value: 0.98
+      - angle: 40
+        value: 0.95
+      - angle: 50
+        value: 0.91
+      - angle: 60
+        value: 0.84
+      - angle: 70
+        value: 0.69
+      - angle: 80
+        value: 0.34
+      - angle: 90
+        value: 0.0
+    iam_diffuse: 0.93
+    source: "tz_src_akotec_keymark_reflector"
+    where: "Annex to Solar Keymark Certificate, Seite 1, Collector name / Performance parameters (related to AG) / Incidence angle\
+      \ modifier; Seite 2 Aperture area"
+    quote: "Test results 0.583 1.08 0.004 4 100 0.93"
+  - id: "tz_eq_weiser_power_2400_df_no_reflector"
+    product: "AKOTEC Weiser Power 2400 df"
+    variant: "ohne Reflektor"
+    certificate: "Solar Keymark 011-7S2994 R"
+    reference_area:
+      value: 4.74
+      kind: "gross"
+    eta0: 0.495
+    a1: 0.8
+    a2: 0.007
+    heat_capacity: 4.06
+    iam_transversal:
+      - angle: 10
+        value: 1.01
+      - angle: 20
+        value: 1.02
+      - angle: 30
+        value: 1.03
+      - angle: 40
+        value: 1.04
+      - angle: 50
+        value: 1.07
+      - angle: 60
+        value: 1.08
+      - angle: 70
+        value: 0.83
+      - angle: 80
+        value: 0.42
+      - angle: 90
+        value: 0.0
+    iam_longitudinal:
+      - angle: 10
+        value: 1.0
+      - angle: 20
+        value: 0.99
+      - angle: 30
+        value: 0.98
+      - angle: 40
+        value: 0.96
+      - angle: 50
+        value: 0.93
+      - angle: 60
+        value: 0.87
+      - angle: 70
+        value: 0.75
+      - angle: 80
+        value: 0.38
+      - angle: 90
+        value: 0.0
+    iam_diffuse: 0.88
+    source: "tz_src_akotec_keymark_plain"
+    where: "Annex to Solar Keymark Certificate, Seite 1, Collector name / Performance parameters (related to AG) / Incidence angle\
+      \ modifier; Seite 2 Aperture area"
+    quote: "Test results 0.495 0.80 0.007 4 060 0.88"
+gaps:
+  - crop: "Lactuca sativa"
+    quantities:
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "vpd"
+  - crop: "Ocimum basilicum"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Solanum lycopersicum"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Fragaria × ananassa"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Allium cepa"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Allium fistulosum"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Allium schoenoprasum"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Anethum graveolens"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Beta vulgaris subsp. vulgaris"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Brassica juncea"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Brassica oleracea var. sabellica"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Brassica rapa subsp. chinensis"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Capsicum annuum"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Capsicum chinense"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Coriandrum sativum"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Cucumis sativus"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Diplotaxis tenuifolia"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Eruca vesicaria subsp. sativa"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Fragaria vesca"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Lepidium sativum"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Melissa officinalis"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Mentha × piperita"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Mentha spicata"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Origanum majorana"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Origanum vulgare"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Petroselinum crispum"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Phaseolus vulgaris"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Raphanus sativus"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Salvia officinalis"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Salvia rosmarinus"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Solanum melongena"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Spinacia oleracea"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Thymus vulgaris"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Valerianella locusta"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Cucurbita pepo"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Cucumis melo"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Pisum sativum"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Brassica oleracea var. gongylodes"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Brassica rapa var. nipposinica"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Brassica rapa subsp. narinosa"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Cichorium endivia"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Apium graveolens var. dulce"
+    quantities:
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Anthriscus cerefolium"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Nasturtium officinale"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Physalis peruviana"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Zingiber officinale"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+  - crop: "Ipomoea aquatica"
+    quantities:
+      - "ec_threshold"
+      - "ec_slope"
+      - "ec_damage"
+      - "ph_tolerance_min"
+      - "ph_tolerance_max"
+      - "nutrient_B_max"
+      - "nutrient_Mn_max"
+      - "nutrient_Zn_max"
+      - "nutrient_Cu_max"
+      - "nutrient_Na_max"
+      - "nutrient_Cl_max"
+      - "nh4_share_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "humidity"
+report: |
+  A / SALZTOLERANZ: Die FAO-Tabelle A1.1 ist ein ECe-Ertragsmodell (Leitfähigkeit des gesättigten Bodenextrakts), KEINE Hydroponik-Nährlösungs-EC. Die Schwelle kennzeichnet den Schnittpunkt der zwei Modellsegmente; die Steigung gibt den relativen Ertragsverlust in Prozentpunkten je dS/m oberhalb der Schwelle an. Die Umsetzung dS/m zu mS/cm ist dimensionsgleich (Faktor 1). Keine Umrechnung der Bodensättigungsextrakte in Nährlösungswerte. Die Vergleichbarkeit ist insbesondere wegen Chlorid-dominierten Böden, Kulturstadium und klimatischen Bedingungen begrenzt. Das FAO-Modell liefert keine direkt experimentell abgelesenen ec_damage-Werte. Ergänzend dokumentiert eine separate Frontiers-Studie 3,5 mS/cm Nährlösungs-EC als nachgewiesene ungünstige Versuchsstufe beim Ebbe-Flut-Anbau von Römersalat auf Perlit. Bei demselben Lösungs-EC im Floßsystem entstand kein signifikanter Ertragsverlust. Es ist deshalb KEINE allgemeine Hydroponik-EC-Schadensgrenze und der tatsächliche Schwellenübergang ist unbekannt. Ein Vergleich widersprüchlicher FAO-Quellen wurde hier nicht als Mittelwert zusammengefasst.
+
+  Taxonomie: Die FAO-Tabelle bezeichnet Tomate als Lycopersicon lycopersicum (Synonym von Solanum lycopersicum). Beta vulgaris in der Zeile 'Beet, red' gilt für Rote Bete, NICHT für Mangold, obwohl beide unter B. vulgaris subsp. vulgaris zusammengefasst werden können. Für Cucumis melo ist nur die Reticulatus Group erfasst. Für Cucurbita pepo werden Patisson und Zucchini mit unterschiedlichen Schwellen/Steigungen getrennt und nicht als allgemeine Artgrenze gemittelt. Für Grünkohl und Kohlrabi sind FAO-Klassen mit Sternchen geschätzt; quantitative Schwellen fehlen.
+
+  B / pH UND EINZELNÄHRSTOFFE: Allgemeine pH-Empfehlungen sind keine Schadenstoleranzen. Eindeutig belegte pH-Schadensgrenzen, Lösungstoxizitäten der angefragten Elemente und maximal tolerierbare NH4-N-Anteile konnten in den ausgewerteten direkt zugänglichen Quellen nicht präzise genug belegt werden; keine Werte erfunden.
+
+  C / WURZELZONE: Die 15/25/35-°C-Angaben für Salat sind Versuchsbehandlungen der Sorte Red Fire (15 und 35 °C verringerten Wurzelwachstum ggü. 25 °C; 35 °C auch Spross-Trockenmasse), keine exakt bestimmten letalen Grenzen oder universellen Schwellen. Der relative Feuchtebereich 50–70 % ist ein Cornell-Betriebssollbereich, kein nachgewiesenes Schadenstoleranzintervall. VPD-Grenzen sind offen.
+
+  D / REZEPT-PLAUSIBILITÄT: Die Cornell-Elementkonzentrationen und die Frontiers-Grundrezeptwerte für Römersalat/Endivie sind Einzelwerte zweier Rezepte, nicht obere sichere Grenzwerte oder allgemein gültige Nährstoffbereiche. Die Frontiers-Grundrezeptwerte gelten vor der experimentellen NaCl-Zugabe. Agronomische ppm wurden für verdünnte wässrige Nährlösungen als mg/L angegeben; die Originalangabe ppm bleibt dokumentiert. Der UKY-EC- und pH-Bereich sind Empfehlungen für Fruchtgemüse; der UNH-pH-Bereich eine Empfehlung für Hydroponik-Wasser; der Frontiers-pH-Bereich ein experimenteller Betriebspunktbereich für Nährlösung. Cornells 1150–1250 µS/cm ist ausdrücklich ein Aufschlag gegenüber der Quellwasser-EC und wurde deshalb nicht stillschweigend als absoluter EC-Wert eingetragen.
+
+  E / A-B-KONZENTRATE: Cornell trennt Calciumnitrat in Tank A von Phosphat und Sulfaten in Tank B, da hochkonzentrierte Salzlösungen unlösliche Ausfällungen bilden können. Das gemeinsame Auftreten in der fertig stark verdünnten Nährlösung ist erlaubt. Aus der Platzierung von Eisen-DTPA in Tank A wurde kein eigenständiger allgemeiner pH-Stabilitäts-Grenzwert abgeleitet.
+
+  F / AKOTEC: Die beiden direkt vergleichbaren Direct-Flow-30-Röhren-Ausführungen heißen mit Reflektor 'Weiser Power 3000' und ohne Reflektor 'Weiser Power 2400'. Es existiert in den belegten AKOTEC-Tabellen kein als 'Weiser Power 3000 ohne Reflektor' bezeichnetes 30-Röhren-Modell. Beide beziehen Wirkungsgrad- und Wärmeverlustkoeffizienten auf die Bruttofläche AG = 4.74 m², deshalb ist reference_area.kind = gross. Die Aperturfläche beträgt 4.33 m² (3000) bzw. 3.04 m² (2400); das vorgegebene equipment-Schema bietet für diese zweite Fläche kein eigenes Feld, daher hier dokumentiert. Die angegebenen Wärmekapazitäten 4.10 bzw. 4.06 kJ/(m²K) sind exakte Umrechnungen der Originalwerte 4 100 bzw. 4 060 J/(m²K), nicht gerundet. Sämtliche IAM-Stützstellen wurden aus den gedruckten Tabellen übernommen; Kd ist separat. Solar-Keymark-Urkunden/Typenprüfnormen werden über die Datenblatt-Anlagen belegt.

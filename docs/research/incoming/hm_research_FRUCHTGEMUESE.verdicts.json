@@ -1,0 +1,1346 @@
+[
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 0,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 1,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 2,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 3,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 4,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 5,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 6,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 7,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 8,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 9,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 10,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_osu_ec",
+  "value_index": 11,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 12,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 13,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 14,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 15,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 16,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 17,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 18,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 19,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 20,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 21,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 22,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 23,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 24,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 25,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 26,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 27,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 28,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 29,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 30,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 32,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 33,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 34,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_uf_tomato",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "matches Table 1 stage 1 / stage 5 final delivered solution"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 38,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 39,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 41,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 42,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 43,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 44,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 45,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 46,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 47,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 48,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 49,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 50,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 51,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 52,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 53,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 54,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 55,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 56,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 57,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 58,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 59,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 60,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 61,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 62,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 63,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 64,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 65,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 66,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 67,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 68,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 69,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 70,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_uf_pepper",
+  "value_index": 71,
+  "verdict": "verified",
+  "note": "matches Table 1 (shade house, composted pine bark media; Spalte1=transplant to first flower, 2=after first flower)"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 72,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 73,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 74,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 75,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 76,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 77,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 78,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 79,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 80,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 81,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 82,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 83,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 84,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 85,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 86,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 87,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 88,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 89,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 90,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 91,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 92,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 93,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 94,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 95,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 96,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 97,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 98,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 99,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 100,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 101,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 102,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 103,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 104,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 105,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 106,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_intech_nft_2017",
+  "value_index": 107,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 108,
+  "verdict": "verified",
+  "note": "general EC/pH sentence, no stage/system given"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 109,
+  "verdict": "verified",
+  "note": "general EC/pH sentence, no stage/system given"
+ },
+ {
+  "source_id": "fg_src_aces_tomato",
+  "value_index": 110,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 111,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 112,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 113,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 114,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 115,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 116,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 117,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 118,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 119,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 120,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 121,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 122,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 123,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_iowa_germination",
+  "value_index": 124,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_lwg_seedlings",
+  "value_index": 125,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_lwg_seedlings",
+  "value_index": 126,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_lwg_seedlings",
+  "value_index": 127,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 128,
+  "verdict": "verified",
+  "note": "optimum for seedless varieties"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 129,
+  "verdict": "verified",
+  "note": "seeded varieties germinate well at 70-75F (not labelled optimum)"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 130,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 131,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 132,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 133,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 134,
+  "verdict": "verified",
+  "note": "minimum of 14 h light"
+ },
+ {
+  "source_id": "fg_src_uaf_cucumber",
+  "value_index": 135,
+  "verdict": "verified",
+  "note": "one or two plants per container (5-8 gal), not per slot strictly"
+ },
+ {
+  "source_id": "fg_src_chinense_2020",
+  "value_index": 136,
+  "verdict": "unreachable",
+  "note": "scielo.cl returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_chinense_2020",
+  "value_index": 137,
+  "verdict": "unreachable",
+  "note": "scielo.cl returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_chinense_2020",
+  "value_index": 138,
+  "verdict": "unreachable",
+  "note": "scielo.cl returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_chinense_2020",
+  "value_index": 139,
+  "verdict": "unreachable",
+  "note": "scielo.cl returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_chinense_2020",
+  "value_index": 140,
+  "verdict": "unreachable",
+  "note": "scielo.cl returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_chinense_2020",
+  "value_index": 141,
+  "verdict": "unreachable",
+  "note": "scielo.cl returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_strawberry_media_2023",
+  "value_index": 142,
+  "verdict": "unreachable",
+  "note": "springer redirected to idp auth cookie endpoint; not followed"
+ },
+ {
+  "source_id": "fg_src_strawberry_media_2023",
+  "value_index": 143,
+  "verdict": "unreachable",
+  "note": "springer redirected to idp auth cookie endpoint; not followed"
+ },
+ {
+  "source_id": "fg_src_strawberry_media_2023",
+  "value_index": 144,
+  "verdict": "unreachable",
+  "note": "springer redirected to idp auth cookie endpoint; not followed"
+ },
+ {
+  "source_id": "fg_src_strawberry_media_2023",
+  "value_index": 145,
+  "verdict": "unreachable",
+  "note": "springer redirected to idp auth cookie endpoint; not followed"
+ },
+ {
+  "source_id": "fg_src_vesca_2011",
+  "value_index": 146,
+  "verdict": "unreachable",
+  "note": "iris.unina.it returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_vesca_2011",
+  "value_index": 147,
+  "verdict": "unreachable",
+  "note": "iris.unina.it returned 403; not retried"
+ },
+ {
+  "source_id": "fg_src_vt_dli",
+  "value_index": 148,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_vt_dli",
+  "value_index": 149,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 150,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 151,
+  "verdict": "mismatch",
+  "note": "page says \"DLI 30 or greater\" with no unit stated; value is a lower bound, not exactly 30 mol/m2/d"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 152,
+  "verdict": "verified",
+  "note": "as little as 7 weeks from seeding (earliest)"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 153,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 154,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 155,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_aces_cucumber",
+  "value_index": 156,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 157,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 158,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 159,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 160,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 161,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 162,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 163,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 164,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 165,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 166,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_resh_home",
+  "value_index": 167,
+  "verdict": "unreachable",
+  "note": "purdue PDF URL returned 404"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 168,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 169,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 170,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 171,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 172,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 173,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 174,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 175,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_purdue_strawberry",
+  "value_index": 176,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_illinois_strawberry",
+  "value_index": 177,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_illinois_strawberry",
+  "value_index": 178,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_illinois_strawberry",
+  "value_index": 179,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_illinois_strawberry",
+  "value_index": 180,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_illinois_strawberry",
+  "value_index": 181,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzfe_tomato",
+  "value_index": 182,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzfe_tomato",
+  "value_index": 183,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzfe_tomato",
+  "value_index": 184,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzl_strawberry",
+  "value_index": 185,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzl_strawberry",
+  "value_index": 186,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzl_strawberry",
+  "value_index": 187,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzl_strawberry",
+  "value_index": 188,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzl_strawberry",
+  "value_index": 189,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzl_strawberry",
+  "value_index": 190,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzfe_cucumber",
+  "value_index": 191,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzfe_cucumber",
+  "value_index": 192,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_bzfe_cucumber",
+  "value_index": 193,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_thuenen_2025",
+  "value_index": 194,
+  "verdict": "unreachable",
+  "note": "too many redirects; not retried"
+ },
+ {
+  "source_id": "fg_src_thuenen_2025",
+  "value_index": 195,
+  "verdict": "unreachable",
+  "note": "too many redirects; not retried"
+ },
+ {
+  "source_id": "fg_src_thuenen_2025",
+  "value_index": 196,
+  "verdict": "unreachable",
+  "note": "too many redirects; not retried"
+ },
+ {
+  "source_id": "fg_src_umn_beans",
+  "value_index": 197,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_beans",
+  "value_index": 198,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_beans",
+  "value_index": 199,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_beans",
+  "value_index": 200,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_beans",
+  "value_index": 201,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_midsummer",
+  "value_index": 202,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 203,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 204,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 205,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 206,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 207,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 208,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 209,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 210,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 211,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_peppers",
+  "value_index": 212,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_eggplant",
+  "value_index": 213,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_eggplant",
+  "value_index": 214,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_eggplant",
+  "value_index": 215,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_eggplant",
+  "value_index": 216,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_eggplant",
+  "value_index": 217,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_umn_eggplant",
+  "value_index": 218,
+  "verdict": "not_checked",
+  "note": "host excluded (okstate/umn)"
+ },
+ {
+  "source_id": "fg_src_frontiers_tomato_2014",
+  "value_index": 219,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_frontiers_tomato_2014",
+  "value_index": 220,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_frontiers_tomato_2014",
+  "value_index": 221,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_lwg_strawberry",
+  "value_index": 222,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ },
+ {
+  "source_id": "fg_src_hessen_eggplant",
+  "value_index": 223,
+  "verdict": "verified",
+  "note": "value found at stated place, crop/stage ok"
+ }
+]

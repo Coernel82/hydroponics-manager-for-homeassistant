@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "presets": [
+    {"id": "preset:tower", "name": "Tower", "layout": "ring", "orientation_model": "radial", "growing_system": "tower", "body_shape": "cylinder", "body_shape_origin": "developer_default"},
+    {"id": "preset:wall", "name": "Wall", "layout": "grid", "orientation_model": "planar", "sides": 2, "body_shape": "box", "body_shape_origin": "developer_default"},
+    {"id": "preset:bucket", "name": "Bucket", "layout": "single", "orientation_model": "none", "growing_system": "bucket", "body_shape": "box", "body_shape_origin": "developer_default"},
+    {"id": "preset:propagation_tray", "name": "Propagation tray", "layout": "grid", "orientation_model": "none"}
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "schema_version": 1,
+  "presets": [
+    {"id": "preset:season_main", "name": "Main season", "criteria": [{"kind": "manual"}], "setpoints": {}},
+    {"id": "preset:season_transition", "name": "Transition", "criteria": [{"kind": "manual"}], "setpoints": {}},
+    {"id": "preset:season_overwintering", "name": "Overwintering", "criteria": [{"kind": "manual"}], "setpoints": {}},
+    {"id": "preset:season_pause", "name": "Pause", "criteria": [{"kind": "manual"}], "setpoints": {}}
+  ]
+}

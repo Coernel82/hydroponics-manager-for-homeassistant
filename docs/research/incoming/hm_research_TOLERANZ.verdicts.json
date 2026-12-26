@@ -1,0 +1,384 @@
+[
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 0,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Bean, common: Seed yield, threshold (ECe) 1.0 dS/m, slope 19 % per dS/m, rating S; ec_threshold = 1.0 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 1,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Bean, common: Seed yield, threshold (ECe) 1.0 dS/m, slope 19 % per dS/m, rating S; ec_slope = 19 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 2,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Beet, red: Storage root, threshold (ECe) 4.0 dS/m, slope 9.0 % per dS/m, rating MT; ec_threshold = 4.0 confirmed; dS/m = mS/cm (factor 1); row printed as 'Beet, red ##' (footnote marker; yaml quote writes it ^{##}); footnote says sensitive during germination and emergence, ECe should not exceed 3 dS/m; red beet only, not chard"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 3,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Beet, red: Storage root, threshold (ECe) 4.0 dS/m, slope 9.0 % per dS/m, rating MT; ec_slope = 9.0 confirmed; dS/m = mS/cm (factor 1); row printed as 'Beet, red ##' (footnote marker; yaml quote writes it ^{##}); footnote says sensitive during germination and emergence, ECe should not exceed 3 dS/m; red beet only, not chard"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 4,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Celery: Petiole FW, threshold (ECe) 1.8 dS/m, slope 6.2 % per dS/m, rating MS; ec_threshold = 1.8 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 5,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Celery: Petiole FW, threshold (ECe) 1.8 dS/m, slope 6.2 % per dS/m, rating MS; ec_slope = 6.2 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 6,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Cucumber: Fruit yield, threshold (ECe) 2.5 dS/m, slope 13 % per dS/m, rating MS; ec_threshold = 2.5 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 7,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Cucumber: Fruit yield, threshold (ECe) 2.5 dS/m, slope 13 % per dS/m, rating MS; ec_slope = 13 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 8,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Eggplant: Fruit yield, threshold (ECe) 1.1 dS/m, slope 6.9 % per dS/m, rating MS; ec_threshold = 1.1 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 9,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Eggplant: Fruit yield, threshold (ECe) 1.1 dS/m, slope 6.9 % per dS/m, rating MS; ec_slope = 6.9 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 10,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Lettuce: Top FW, threshold (ECe) 1.3 dS/m, slope 13 % per dS/m, rating MS; ec_threshold = 1.3 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 11,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Lettuce: Top FW, threshold (ECe) 1.3 dS/m, slope 13 % per dS/m, rating MS; ec_slope = 13 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 12,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Muskmelon (Reticulatus Group): Fruit yield, threshold (ECe) 1.0 dS/m, slope 8.4 % per dS/m, rating MS; ec_threshold = 1.0 confirmed; dS/m = mS/cm (factor 1); Reticulatus Group only"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 13,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Muskmelon (Reticulatus Group): Fruit yield, threshold (ECe) 1.0 dS/m, slope 8.4 % per dS/m, rating MS; ec_slope = 8.4 confirmed; dS/m = mS/cm (factor 1); Reticulatus Group only"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 14,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Onion (bulb): Bulb yield, threshold (ECe) 1.2 dS/m, slope 16 % per dS/m, rating S; ec_threshold = 1.2 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 15,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Onion (bulb): Bulb yield, threshold (ECe) 1.2 dS/m, slope 16 % per dS/m, rating S; ec_slope = 16 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 16,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Pea: Seed FW, threshold (ECe) 3.4 dS/m, slope 10.6 % per dS/m, rating MS; ec_threshold = 3.4 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 17,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Pea: Seed FW, threshold (ECe) 3.4 dS/m, slope 10.6 % per dS/m, rating MS; ec_slope = 10.6 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 18,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Pepper (Capsicum annuum): Fruit yield, threshold (ECe) 1.5 dS/m, slope 14 % per dS/m, rating MS; ec_threshold = 1.5 confirmed; dS/m = mS/cm (factor 1); C. annuum only, not C. chinense"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 19,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Pepper (Capsicum annuum): Fruit yield, threshold (ECe) 1.5 dS/m, slope 14 % per dS/m, rating MS; ec_slope = 14 confirmed; dS/m = mS/cm (factor 1); C. annuum only, not C. chinense"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 20,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Radish: Storage root, threshold (ECe) 1.2 dS/m, slope 13 % per dS/m, rating MS; ec_threshold = 1.2 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 21,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Radish: Storage root, threshold (ECe) 1.2 dS/m, slope 13 % per dS/m, rating MS; ec_slope = 13 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 22,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Spinach: Top FW, threshold (ECe) 2.0 dS/m, slope 7.6 % per dS/m, rating MS; ec_threshold = 2.0 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 23,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Spinach: Top FW, threshold (ECe) 2.0 dS/m, slope 7.6 % per dS/m, rating MS; ec_slope = 7.6 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 24,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Squash, scallop: Fruit yield, threshold (ECe) 3.2 dS/m, slope 16 % per dS/m, rating MS; ec_threshold = 3.2 confirmed; dS/m = mS/cm (factor 1); scallop (patisson) only, not zucchini"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 25,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Squash, scallop: Fruit yield, threshold (ECe) 3.2 dS/m, slope 16 % per dS/m, rating MS; ec_slope = 16 confirmed; dS/m = mS/cm (factor 1); scallop (patisson) only, not zucchini"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 26,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Squash, zucchini: Fruit yield, threshold (ECe) 4.9 dS/m, slope 10.5 % per dS/m, rating MT; ec_threshold = 4.9 confirmed; dS/m = mS/cm (factor 1); zucchini row is separate from scallop"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 27,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Squash, zucchini: Fruit yield, threshold (ECe) 4.9 dS/m, slope 10.5 % per dS/m, rating MT; ec_slope = 10.5 confirmed; dS/m = mS/cm (factor 1); zucchini row is separate from scallop"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 28,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Strawberry: Fruit yield, threshold (ECe) 1.0 dS/m, slope 33 % per dS/m, rating S; ec_threshold = 1.0 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 29,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Strawberry: Fruit yield, threshold (ECe) 1.0 dS/m, slope 33 % per dS/m, rating S; ec_slope = 33 confirmed; dS/m = mS/cm (factor 1)"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 30,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Tomato: Fruit yield, threshold (ECe) 2.5 dS/m, slope 9.9 % per dS/m, rating MS; ec_threshold = 2.5 confirmed; dS/m = mS/cm (factor 1); FAO lists it as Lycopersicon lycopersicum [syn. L. esculentum] = Solanum lycopersicum; yaml quote is the row tail only (crop name omitted), matched to the tomato row"
+ },
+ {
+  "source_id": "tz_src_fao_idp61_annex1",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "soil extract (ECe), not solution EC; soil; observed field/pot yield-model data. Table A1.1 'Vegetables and fruit crops' row Tomato: Fruit yield, threshold (ECe) 2.5 dS/m, slope 9.9 % per dS/m, rating MS; ec_slope = 9.9 confirmed; dS/m = mS/cm (factor 1); FAO lists it as Lycopersicon lycopersicum [syn. L. esculentum] = Solanum lycopersicum; yaml quote is the row tail only (crop name omitted), matched to the tomato row"
+ },
+ {
+  "source_id": "tz_src_lettuce_rzt_2023",
+  "value_index": 32,
+  "verdict": "not_checked",
+  "note": "host refused"
+ },
+ {
+  "source_id": "tz_src_lettuce_rzt_2023",
+  "value_index": 33,
+  "verdict": "not_checked",
+  "note": "host refused"
+ },
+ {
+  "source_id": "tz_src_lettuce_rzt_2023",
+  "value_index": 34,
+  "verdict": "not_checked",
+  "note": "host refused"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "experiment result, observed (not a general damage limit): Experiment 1 (romaine lettuce Lastra/Green Forest, autumn cycle), Fig. 2C; EF/EC3.5 gave reduced fresh yield (EC = 3.5 dS/m = 3.5 mS/cm, factor 1); quote found; paper says no significant yield differences among the other treatments (incl. floating at EC3.5); EF raised substrate salinity (seedlings raised in perlite trays); 3.5 is a tested level, not a threshold"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "optimum, not a limit: Cornell section 3.3 Set-points: 'Relative Humidity minimum 50 and no higher than70%' (printed without space before 70); management set-point for lettuce, not a damage limit"
+ },
+ {
+  "source_id": "tz_src_unh_home_hydroponics",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "optimum, not a limit: page text 'For home hydroponics a water pH between 5.5 and 7.0 is fine.' (practice recommendation for water)"
+ },
+ {
+  "source_id": "tz_src_uky_fruiting_2019",
+  "value_index": 38,
+  "verdict": "verified",
+  "note": "optimum, not a limit: 'Nutrient solution pH for fruiting crops is usually delivered in a range (often 5.5 to 6.0 pH)'; practice range, not a damage limit"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 39,
+  "verdict": "verified",
+  "note": "experiment setting: pH maintained 5.5-6.5 with 1M HCl in the romaine lettuce / C. endivia experiments (Materials and Methods); not a recommendation or limit"
+ },
+ {
+  "source_id": "tz_src_uky_fruiting_2019",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "optimum, not a limit: 'Most fruiting crops are grown during much of the season with EC levels of 2.0 to 3.0 milli-Siemens (mS, ... equivalent to mmhos) per centimeter'; mS/cm unchanged; usual practice range for fruiting crops"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 41,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): N 8.9 mmol/L (125 ppm) in source; recomputed 125 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 42,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): P 1.0 mmol/L (31 ppm) in source; recomputed 31 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 43,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): K 5.5 mmol/L (215 ppm) in source; recomputed 215 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 44,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Ca 2.1 mmol/L (84 ppm) in source; recomputed 84.2 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 45,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Mg 1.0 mmol/L (24 ppm) in source; recomputed 24.3 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 46,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): S 1.1 mmol/L (35 ppm) in source; recomputed 35.3 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 47,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Fe 16.8 umol/L (0.94 ppm) in source; recomputed 0.938 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 48,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Mn 2.5 umol/L (0.14 ppm) in source; recomputed 0.137 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 49,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Zn 2.0 umol/L (0.13 ppm) in source; recomputed 0.131 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 50,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): B 15.0 umol/L (0.16 ppm) in source; recomputed 0.162 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 51,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Cu 0.4 umol/L (0.03 ppm) in source; recomputed 0.0254 mg/L from molar mass, ppm = mg/L in dilute water; source rounds 0.025 to 0.03"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "value_index": 52,
+  "verdict": "verified",
+  "note": "optimum, not a limit (recipe concentration, Appendix 'Final Fertilizer Solution Concentrations'): Mo 0.3 umol/L (0.03 ppm) in source; recomputed 0.0288 mg/L from molar mass, ppm = mg/L in dilute water"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 53,
+  "verdict": "verified",
+  "note": "experiment setting: basic nutrient solution of the romaine lettuce / C. endivia experiments (NO3:NH4 4:1, before the NaCl/EC treatments), N 140 mg/L (10 mM) as printed in Materials and Methods; mg/L unit unchanged; not a target or limit"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 54,
+  "verdict": "verified",
+  "note": "experiment setting: basic nutrient solution of the romaine lettuce / C. endivia experiments (NO3:NH4 4:1, before the NaCl/EC treatments), P 50 mg/L (1.6 mM) as printed in Materials and Methods; mg/L unit unchanged; not a target or limit"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 55,
+  "verdict": "verified",
+  "note": "experiment setting: basic nutrient solution of the romaine lettuce / C. endivia experiments (NO3:NH4 4:1, before the NaCl/EC treatments), K 200 mg/L (5.1 mM) as printed in Materials and Methods; mg/L unit unchanged; not a target or limit"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 56,
+  "verdict": "verified",
+  "note": "experiment setting: basic nutrient solution of the romaine lettuce / C. endivia experiments (NO3:NH4 4:1, before the NaCl/EC treatments), Ca 100 mg/L (2.5 mM) as printed in Materials and Methods; mg/L unit unchanged; not a target or limit"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 57,
+  "verdict": "verified",
+  "note": "experiment setting: basic nutrient solution of the romaine lettuce / C. endivia experiments (NO3:NH4 4:1, before the NaCl/EC treatments), Mg 38.4 mg/L (1.6 mM) as printed in Materials and Methods; mg/L unit unchanged; not a target or limit"
+ },
+ {
+  "source_id": "tz_src_frontiers_baby_leaf_2021",
+  "value_index": 58,
+  "verdict": "verified",
+  "note": "experiment setting: basic nutrient solution of the romaine lettuce / C. endivia experiments (NO3:NH4 4:1, before the NaCl/EC treatments), S 136 mg/L (4.2 mM) as printed in Materials and Methods; mg/L unit unchanged; not a target or limit"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "kind": "rule",
+  "index": 0,
+  "verdict": "verified",
+  "note": "Appendix 'Stock Solutions': Stock A has calcium nitrate (plus KNO3, NH4NO3, Fe-DTPA), Stock B has monopotassium phosphate (plus KNO3, K2SO4, MgSO4, micro salts); source says the two stocks 'will be added separately to RO water'. Quote in yaml is not verbatim: it joins two sentences and omits the word 'separate' ('Two separate stock solutions are prepared to prevent certain chemical reactions'), meaning unchanged. Source does not name Ca-phosphate as the reacting pair (says only 'certain chemical reactions'); the partition itself is as stated"
+ },
+ {
+  "source_id": "tz_src_cornell_lettuce_2013",
+  "kind": "rule",
+  "index": 1,
+  "verdict": "verified",
+  "note": "quote verbatim ('The precipitates will not form if mixed one after another with a large volume of RO water.'); Appendix 'Stock Solutions': Stock A has calcium nitrate, Stock B has potassium sulfate and magnesium sulfate (and sulfate micro salts); source does not name the reacting pair, only 'certain chemical reactions' forming precipitates"
+ },
+ {
+  "source_id": "tz_src_akotec_keymark_reflector",
+  "kind": "equipment",
+  "index": 0,
+  "verdict": "verified",
+  "note": "Licence 011-7S471 R, annex dated 2021-06-24 (ISFH CalTeC): Weiser Power 3000 gross area AG 4.74 m2, aperture 4.33 m2; parameters 'related to AG' so reference area kind gross confirmed; eta0 0.583, a1 1.08 W/m2K, a2 0.004 W/m2K2, Kd 0.93 confirmed; heat capacity 4 100 J/m2K (a5 column) = 4.1 kJ/m2K confirmed; IAM (position-checked per angle column) transversal 10-90 deg 1.02 1.05 1.05 1.04 1.05 1.05 0.87 0.43 0.00 and longitudinal 1.00 0.99 0.98 0.95 0.91 0.84 0.69 0.34 0.00 all match the yaml. Not in the source: the words 'reflector'/'Reflektor' and the suffix 'df' (document names only 'Weiser Power 3000'); variant 'mit Reflektor' and product 'df' are therefore not confirmed by this document. Parameters measured on the 3000 (report 16-19/K1). Quote 'Test results 0.583 1.08 0.004 4 100 0.93' is the values of the Test results row, which the PDF text splits across lines"
+ },
+ {
+  "source_id": "tz_src_akotec_keymark_plain",
+  "kind": "equipment",
+  "index": 1,
+  "verdict": "verified",
+  "note": "Licence 011-7S2994 R, annex dated 2021-06-24 (ISFH CalTeC): Weiser Power 2400 gross area AG 4.74 m2, aperture 3.04 m2; parameters 'related to AG' so kind gross confirmed; eta0 0.495 (CDR section shows rounded 0.49), a1 0.80, a2 0.007, Kd 0.88 confirmed; heat capacity 4 060 J/m2K = 4.06 kJ/m2K confirmed; IAM (position-checked per angle column) transversal 10-90 deg 1.01 1.02 1.03 1.04 1.07 1.08 0.83 0.42 0.00 and longitudinal 1.00 0.99 0.98 0.96 0.93 0.87 0.75 0.38 0.00 all match the yaml. Not in the source: the words 'reflector'/'Reflektor' and the suffix 'df'; variant 'ohne Reflektor' and product 'df' not confirmed by this document (it names only 'Weiser Power 2400'). Parameters measured on the 2400 (report 016-20/KT1). Quote is the Test results row values, split across lines in the PDF text"
+ }
+]

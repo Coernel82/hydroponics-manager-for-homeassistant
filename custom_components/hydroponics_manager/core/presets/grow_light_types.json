@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "presets": [
+    {
+      "id": "preset:grow_light_generic",
+      "name": "Generic grow light",
+      "manufacturer": "",
+      "model": "",
+      "power_w": null,
+      "ppf_umol_s": null,
+      "efficiency_umol_j": null,
+      "beam_angle_deg": null,
+      "spectrum_preset": null,
+      "spectrum_shares": null,
+      "source": null
+    }
+  ]
+}

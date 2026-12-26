@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "registry_version": "offline-11",
+  "datasets": [
+    {
+      "id": "tz_eq_weiser_power_3000_df_reflector",
+      "product": "AKOTEC Weiser Power 3000 df",
+      "variant": "mit Reflektor",
+      "certificate": "Solar Keymark 011-7S471 R",
+      "name_in_document": "Weiser Power 3000",
+      "variant_in_document": false,
+      "reference_area_m2": 4.74,
+      "reference_area_kind": "gross",
+      "aperture_area_m2": 4.33,
+      "eta0": 0.583,
+      "a1": 1.08,
+      "a2": 0.004,
+      "heat_capacity_kj_per_m2k": 4.1,
+      "iam_transversal": [
+        {
+          "angle_deg": 10,
+          "value": 1.02
+        },
+        {
+          "angle_deg": 20,
+          "value": 1.05
+        },
+        {
+          "angle_deg": 30,
+          "value": 1.05
+        },
+        {
+          "angle_deg": 40,
+          "value": 1.04
+        },
+        {
+          "angle_deg": 50,
+          "value": 1.05
+        },
+        {
+          "angle_deg": 60,
+          "value": 1.05
+        },
+        {
+          "angle_deg": 70,
+          "value": 0.87
+        },
+        {
+          "angle_deg": 80,
+          "value": 0.43
+        },
+        {
+          "angle_deg": 90,
+          "value": 0.0
+        }
+      ],
+      "iam_longitudinal": [
+        {
+          "angle_deg": 10,
+          "value": 1.0
+        },
+        {
+          "angle_deg": 20,
+          "value": 0.99
+        },
+        {
+          "angle_deg": 30,
+          "value": 0.98
+        },
+        {
+          "angle_deg": 40,
+          "value": 0.95
+        },
+        {
+          "angle_deg": 50,
+          "value": 0.91
+        },
+        {
+          "angle_deg": 60,
+          "value": 0.84
+        },
+        {
+          "angle_deg": 70,
+          "value": 0.69
+        },
+        {
+          "angle_deg": 80,
+          "value": 0.34
+        },
+        {
+          "angle_deg": 90,
+          "value": 0.0
+        }
+      ],
+      "iam_diffuse": 0.93,
+      "source": {
+        "id": "tz_src_akotec_keymark_reflector",
+        "title": "Annex to Solar Keymark Certificate 011-7S471 R: Weiser Power 3000",
+        "publisher": "AKOTEC / DIN CERTCO / ISFH CalTeC",
+        "year": 2021,
+        "url": "https://akotec.eu/wp-content/uploads/AKOTEC-Solar-Keymark-Datenblatt-Weiser-Power-1000-1500-2000-3000.pdf",
+        "licence_note": "not stated",
+        "accessed": "2026-11-04"
+      },
+      "where": "Annex to Solar Keymark Certificate, Seite 1, Collector name / Performance parameters (related to AG) / Incidence angle modifier; Seite 2 Aperture area",
+      "quote": "Test results 0.583 1.08 0.004 4 100 0.93",
+      "verification": {
+        "verdict": "verified",
+        "note": "Licence 011-7S471 R, annex dated 2021-06-24 (ISFH CalTeC): Weiser Power 3000 gross area AG 4.74 m2, aperture 4.33 m2; parameters 'related to AG' so reference area kind gross confirmed; eta0 0.583, a1 1.08 W/m2K, a2 0.004 W/m2K2, Kd 0.93 confirmed; heat capacity 4 100 J/m2K (a5 column) = 4.1 kJ/m2K confirmed; IAM (position-checked per angle column) transversal 10-90 deg 1.02 1.05 1.05 1.04 1.05 1.05 0.87 0.43 0.00 and longitudinal 1.00 0.99 0.98 0.95 0.91 0.84 0.69 0.34 0.00 all match the yaml. Not in the source: the words 'reflector'/'Reflektor' and the suffix 'df' (document names only 'Weiser Power 3000'); variant 'mit Reflektor' and product 'df' are therefore not confirmed by this document. Parameters measured on the 3000 (report 16-19/K1). Quote 'Test results 0.583 1.08 0.004 4 100 0.93' is the values of the Test results row, which the PDF text splits across lines",
+        "checked_on": "2026-11-04"
+      }
+    },
+    {
+      "id": "tz_eq_weiser_power_2400_df_no_reflector",
+      "product": "AKOTEC Weiser Power 2400 df",
+      "variant": "ohne Reflektor",
+      "certificate": "Solar Keymark 011-7S2994 R",
+      "name_in_document": "Weiser Power 2400",
+      "variant_in_document": false,
+      "reference_area_m2": 4.74,
+      "reference_area_kind": "gross",
+      "aperture_area_m2": 3.04,
+      "eta0": 0.495,
+      "a1": 0.8,
+      "a2": 0.007,
+      "heat_capacity_kj_per_m2k": 4.06,
+      "iam_transversal": [
+        {
+          "angle_deg": 10,
+          "value": 1.01
+        },
+        {
+          "angle_deg": 20,
+          "value": 1.02
+        },
+        {
+          "angle_deg": 30,
+          "value": 1.03
+        },
+        {
+          "angle_deg": 40,
+          "value": 1.04
+        },
+        {
+          "angle_deg": 50,
+          "value": 1.07
+        },
+        {
+          "angle_deg": 60,
+          "value": 1.08
+        },
+        {
+          "angle_deg": 70,
+          "value": 0.83
+        },
+        {
+          "angle_deg": 80,
+          "value": 0.42
+        },
+        {
+          "angle_deg": 90,
+          "value": 0.0
+        }
+      ],
+      "iam_longitudinal": [
+        {
+          "angle_deg": 10,
+          "value": 1.0
+        },
+        {
+          "angle_deg": 20,
+          "value": 0.99
+        },
+        {
+          "angle_deg": 30,
+          "value": 0.98
+        },
+        {
+          "angle_deg": 40,
+          "value": 0.96
+        },
+        {
+          "angle_deg": 50,
+          "value": 0.93
+        },
+        {
+          "angle_deg": 60,
+          "value": 0.87
+        },
+        {
+          "angle_deg": 70,
+          "value": 0.75
+        },
+        {
+          "angle_deg": 80,
+          "value": 0.38
+        },
+        {
+          "angle_deg": 90,
+          "value": 0.0
+        }
+      ],
+      "iam_diffuse": 0.88,
+      "source": {
+        "id": "tz_src_akotec_keymark_plain",
+        "title": "Annex to Solar Keymark Certificate 011-7S2994 R: Weiser Power 2400",
+        "publisher": "AKOTEC / DIN CERTCO / ISFH CalTeC",
+        "year": 2021,
+        "url": "https://akotec.eu/wp-content/uploads/akotec-solar_keymark_datenblatt_weiser_power_800_1200_1600_2400.pdf",
+        "licence_note": "not stated",
+        "accessed": "2026-11-04"
+      },
+      "where": "Annex to Solar Keymark Certificate, Seite 1, Collector name / Performance parameters (related to AG) / Incidence angle modifier; Seite 2 Aperture area",
+      "quote": "Test results 0.495 0.80 0.007 4 060 0.88",
+      "verification": {
+        "verdict": "verified",
+        "note": "Licence 011-7S2994 R, annex dated 2021-06-24 (ISFH CalTeC): Weiser Power 2400 gross area AG 4.74 m2, aperture 3.04 m2; parameters 'related to AG' so kind gross confirmed; eta0 0.495 (CDR section shows rounded 0.49), a1 0.80, a2 0.007, Kd 0.88 confirmed; heat capacity 4 060 J/m2K = 4.06 kJ/m2K confirmed; IAM (position-checked per angle column) transversal 10-90 deg 1.01 1.02 1.03 1.04 1.07 1.08 0.83 0.42 0.00 and longitudinal 1.00 0.99 0.98 0.96 0.93 0.87 0.75 0.38 0.00 all match the yaml. Not in the source: the words 'reflector'/'Reflektor' and the suffix 'df'; variant 'ohne Reflektor' and product 'df' not confirmed by this document (it names only 'Weiser Power 2400'). Parameters measured on the 2400 (report 016-20/KT1). Quote is the Test results row values, split across lines in the PDF text",
+        "checked_on": "2026-11-04"
+      }
+    }
+  ]
+}

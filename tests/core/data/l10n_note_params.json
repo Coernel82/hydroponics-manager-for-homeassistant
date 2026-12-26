@@ -1,0 +1,268 @@
+{
+ "aggregate": [
+  "days_matching",
+  "max",
+  "mean",
+  "min"
+ ],
+ "anion": [
+  "phosphate",
+  "sulfate"
+ ],
+ "basis": [
+  "developer default",
+  "harvest_months",
+  "heated",
+  "registry",
+  "unknown"
+ ],
+ "cause": [
+  "no outside temperatures",
+  "no plan",
+  "the light is dimmable but the plan sets no dim_percent"
+ ],
+ "demand_source": [
+  "measurement"
+ ],
+ "developer_default": [
+  "developer default"
+ ],
+ "dimension": [
+  "temperature"
+ ],
+ "element": [
+  "ec",
+  "nutrient_b",
+  "nutrient_ca",
+  "nutrient_cu",
+  "nutrient_fe",
+  "nutrient_k",
+  "nutrient_mg",
+  "nutrient_mn",
+  "nutrient_mo",
+  "nutrient_n",
+  "nutrient_no3_n",
+  "nutrient_p",
+  "nutrient_s",
+  "nutrient_zn",
+  "ph"
+ ],
+ "elements": [
+  "nutrient_k",
+  "nutrient_n"
+ ],
+ "evidence": [
+  "study",
+  "textbook",
+  "university_extension",
+  "unset"
+ ],
+ "faces": [
+  "roof_0"
+ ],
+ "field": [
+  "body_diameter_m",
+  "body_height_m",
+  "care_interval.harvest",
+  "climate.air_temperature_min",
+  "dark_phase_hours",
+  "expected_yield_per_plant",
+  "harvest_begin_day",
+  "harvest_duration_days",
+  "phases",
+  "piece_weight",
+  "plants_per_slot.bucket",
+  "productive_years",
+  "regrowth_interval_days",
+  "succession_interval_days",
+  "total_growth_days"
+ ],
+ "hold_prov": [
+  "developer_default",
+  "user_override"
+ ],
+ "how": [
+  "all",
+  "any"
+ ],
+ "item": [
+  "floor",
+  "infiltration_class",
+  "roof_0",
+  "roof_2",
+  "wall_0",
+  "wall_1",
+  "wall_2",
+  "wall_3"
+ ],
+ "key": [
+  "dew_condensation_high",
+  "dew_condensation_watch",
+  "dew_margin_watch",
+  "harvest",
+  "max_hold_minutes",
+  "pollination",
+  "rh_high_high",
+  "rh_high_watch",
+  "rh_high_watch.night_only",
+  "rh_high_watch.severity",
+  "solution_temp_high.night_only"
+ ],
+ "kind": [
+  "dli_target",
+  "phase",
+  "recommendation",
+  "state",
+  "trial"
+ ],
+ "kinds": [
+  "contradictory",
+  "microgreens",
+  "soil"
+ ],
+ "label": [
+  "rule of thumb"
+ ],
+ "layers": [
+  "floor_impact"
+ ],
+ "method": [
+  "soil"
+ ],
+ "missing": [
+  "air_temperature_min of an active or planned crop",
+  "dli_target",
+  "end",
+  "first harvest and end",
+  "forecast_min_temperature",
+  "greenhouse ridge_height",
+  "mount_height_m",
+  "ppf",
+  "sensor assignment for outdoor_temperature",
+  "the zone has no grow lights",
+  "tilt_deg"
+ ],
+ "offset_prov": [
+  "developer_default",
+  "user_override"
+ ],
+ "origin": [
+  "I_evaluation_yield.cost_per_kg",
+  "K_shading",
+  "L_heat_energy.season_recommendation",
+  "M_feedback_trust.community_statistics",
+  "M_feedback_trust.preview_report",
+  "M_feedback_trust.submit_report",
+  "M_feedback_trust.trust_path",
+  "irradiance_forecast",
+  "lock_switch",
+  "notifier",
+  "release_signature",
+  "shading",
+  "simulation.run_scenario",
+  "simulation.simulate_actuator",
+  "sun_position",
+  "time_series_sink",
+  "time_series_source"
+ ],
+ "phase": [
+  "flowering",
+  "propagation",
+  "to_harvest",
+  "vegetative"
+ ],
+ "provenance": [
+  "developer default",
+  "user"
+ ],
+ "quantity": [
+  "air_humidity",
+  "air_temperature",
+  "collector_temperature",
+  "dli",
+  "ec",
+  "outdoor_temperature",
+  "par",
+  "ph",
+  "solution_temperature"
+ ],
+ "reason": [
+  "floor_not_set",
+  "frost:0",
+  "frost_tolerance_min -12.2 to -9.4 degC",
+  "frost_tolerance_min -13.3 to -11.1 degC",
+  "frost_tolerance_min -6.7 to -3.9 degC",
+  "frost_tolerance_min -7.8 to -3.9 degC",
+  "frost_tolerance_min -9.4 to -3.9 degC",
+  "hardy",
+  "moderate",
+  "not_set",
+  "u_unknown",
+  "u_value_missing"
+ ],
+ "role": [
+  "enter",
+  "exit"
+ ],
+ "rule": [
+  "ca_phosphate",
+  "ca_sulfate",
+  "dew_condensation_high",
+  "dew_condensation_watch",
+  "dew_margin_watch",
+  "rh_high_high",
+  "rh_high_watch",
+  "solution_temp_high",
+  "solution_temp_watch",
+  "vpd_high_watch",
+  "vpd_low_high",
+  "vpd_low_watch"
+ ],
+ "scope": [
+  "greenhouse",
+  "hydroponics"
+ ],
+ "signal": [
+  "dli_gap_before_lamps",
+  "dli_unfilled_gap",
+  "forecast_min_margin_k",
+  "forecast_min_temperature_c",
+  "outdoor_temperature_mean_c",
+  "planned_crop_count"
+ ],
+ "source_row": [
+  "above the leakiest row (old construction, poor maintenance: up to 4.0)",
+  "new construction: double plastic film"
+ ],
+ "stage": [
+  "flowering_fruiting",
+  "seedling",
+  "vegetative"
+ ],
+ "stages": [
+  "flowering_fruiting",
+  "vegetative"
+ ],
+ "state": [
+  "unavailable",
+  "unknown"
+ ],
+ "system": [
+  "dwc",
+  "nft",
+  "substrate",
+  "tower"
+ ],
+ "target_kind": [
+  "circuit",
+  "light_zone"
+ ],
+ "types": [
+  "day_neutral, everbearing",
+  "everbearing"
+ ],
+ "what": [
+  "air VPD (air temperature and humidity)",
+  "solution temperature"
+ ]
+}

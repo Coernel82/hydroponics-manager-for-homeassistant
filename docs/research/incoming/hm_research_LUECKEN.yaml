@@ -1,0 +1,5462 @@
+schema: "hm_research_v1"
+group: "LUECKEN"
+generated_on: "2026-11-04"
+sources:
+  - id: "lk_src_ncsu_frost"
+    title: "Season Extension: Introduction and Basic Principles"
+    publisher: "North Carolina State University Cooperative Extension"
+    year: null
+    kind: "extension"
+    url: "https://growingsmallfarms.ces.ncsu.edu/growingsmallfarms-seasonextension-intro/"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_0"
+    title: "EcoCrop data sheet — Lactuca sativa var. capitata"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1313"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_7"
+    title: "EcoCrop data sheet — Anethum graveolens"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2192"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_14"
+    title: "EcoCrop data sheet — Coriandrum sativum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=784"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_21"
+    title: "EcoCrop data sheet — Mentha piperita"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2099"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_22"
+    title: "EcoCrop data sheet — Mentha spicata var. crispa"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=7710"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_23"
+    title: "EcoCrop data sheet — Origanum majorana"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2368"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_24"
+    title: "EcoCrop data sheet — Origanum vulgare"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2369"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_25"
+    title: "EcoCrop data sheet — Petroselinum crispum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1661"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_31"
+    title: "EcoCrop data sheet — Spinacia oleracea"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1997"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_36"
+    title: "EcoCrop data sheet — Pisum sativum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1721"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_40"
+    title: "EcoCrop data sheet — Cichorium endivia"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=693"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_44"
+    title: "EcoCrop data sheet — Physalis peruviana"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1686"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_bean_frost"
+    title: "Spring Frost and Temperature Stress"
+    publisher: "Dry Bean Agronomy / Ontario agronomy guidance"
+    year: null
+    kind: "extension"
+    url: "https://drybeanagronomy.ca/spring-frost-and-temperature-stress/"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_lk_ooe_winter"
+    title: "Wintergemüse — Anbauhinweise für den kalten Folientunnel"
+    publisher: "Landwirtschaftskammer Oberösterreich"
+    year: null
+    kind: "extension"
+    url: "https://www.bio-austria.at/app/uploads/Wintergemuese-Folientunnel.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_mizuna_university"
+    title: "Mizuna and mibuna"
+    publisher: "Slovak University of Agriculture in Nitra"
+    year: null
+    kind: "university"
+    url: "https://hortiedu.uniag.sk/en/plant/mizuna-a-mibuna"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_rhs_pepper"
+    title: "How to grow sweet peppers"
+    publisher: "Royal Horticultural Society"
+    year: null
+    kind: "extension"
+    url: "https://www.rhs.org.uk/vegetables/peppers/grow-your-own"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_rhs_melon"
+    title: "How to grow melons"
+    publisher: "Royal Horticultural Society"
+    year: null
+    kind: "extension"
+    url: "https://www.rhs.org.uk/fruit/melons/grow-your-own?type=f"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_rhs_chilli"
+    title: "How to grow chilli peppers"
+    publisher: "Royal Horticultural Society"
+    year: null
+    kind: "extension"
+    url: "https://www.rhs.org.uk/vegetables/chilli-pepper/grow-your-own"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_lfl_peppermint"
+    title: "Kulturanleitung für Pfefferminze"
+    publisher: "Bayerische Landesanstalt für Landwirtschaft"
+    year: 2001
+    kind: "government"
+    url: "https://www.lfl.bayern.de/mam/cms07/publikationen/daten/merkblaetter/p_20062.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_peppermint_float"
+    title: "Improvement of the quality in hydroponically grown fresh aromatic herbs by inducing mild salinity stress is species-specific"
+    publisher: "Folia Horticulturae / Polish Society for Horticultural Science"
+    year: 2021
+    kind: "peer_reviewed"
+    url: "https://reference-global.com/article/10.2478/fhort-2021-0020?tab=article"
+    paywall: false
+    licence_note: "CC BY-NC-ND 3.0"
+    accessed: "2026-11-04"
+  - id: "lk_src_peppermint_ec"
+    title: "Influence of various electrical conductivity levels on the growth and essential oil content of peppermint (Menta\
+      \ piperita L.) grown in hydroponic"
+    publisher: "Acta Horticulturae / ISHS"
+    year: 2007
+    kind: "peer_reviewed"
+    url: "https://www.actahort.org/books/747/747_22.htm"
+    paywall: false
+    licence_note: "Abstract freely accessible; full-text licence not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_peppermint_led"
+    title: "Investigation of LED Light Qualities for Peppermint (Mentha x Piperita L.) Cultivation Focusing on Plant Quality\
+      \ and Consumer Safety Aspects"
+    publisher: "Frontiers in Food Science and Technology"
+    year: 2022
+    kind: "peer_reviewed"
+    url: "https://www.frontiersin.org/journals/food-science-and-technology/articles/10.3389/frfst.2022.852155/full"
+    paywall: false
+    licence_note: "CC BY 4.0"
+    accessed: "2026-11-04"
+  - id: "lk_src_iowa_germination"
+    title: "Germination Requirements for Annuals and Vegetables"
+    publisher: "Iowa State University Extension and Outreach"
+    year: 2023
+    kind: "extension"
+    url: "https://yardandgarden.extension.iastate.edu/how-to/germination-requirements-annuals-and-vegetables"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_usu_transplants"
+    title: "Grow Your Own Transplants At Home"
+    publisher: "Utah State University Extension"
+    year: null
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/grow-your-own-transplants-at-home"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_ncsu_herbs"
+    title: "Success with Container Production of Twelve Herb Species"
+    publisher: "North Carolina State University / University of Illinois"
+    year: null
+    kind: "university"
+    url: "https://hortscans.ces.ncsu.edu/uploads/s/u/success__51e416021b0cb.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_4"
+    title: "EcoCrop data sheet — Allium cepa"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=364"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_5"
+    title: "EcoCrop data sheet — Allium fistulosum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=365"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_6"
+    title: "EcoCrop data sheet — Allium schoenoprasum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=810"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_8"
+    title: "EcoCrop data sheet — Beta vulgaris var. cicla"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2474"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_12"
+    title: "EcoCrop data sheet — Capsicum annuum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=618"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_13"
+    title: "EcoCrop data sheet — Capsicum chinense"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=4178"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_15"
+    title: "EcoCrop data sheet — Cucumis sativus"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=817"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_18"
+    title: "EcoCrop data sheet — Fragaria vesca"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2301"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_26"
+    title: "EcoCrop data sheet — Phaseolus vulgaris"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1668"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_30"
+    title: "EcoCrop data sheet — Solanum melongena"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1965"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_34"
+    title: "EcoCrop data sheet — Cucurbita pepo"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=821"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_ph_47"
+    title: "EcoCrop data sheet — Brassica oleracea var. italica"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=556"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fibl_trials"
+    title: "Planung, Anlage und Auswertung von Versuchen im ökologischen Gemüsebau"
+    publisher: "Forschungsinstitut für biologischen Landbau"
+    year: null
+    kind: "book"
+    url: "https://www.fibl.org/fileadmin/documents/shop/1433-versuche-gemuesebau.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_lwg_eggplant"
+    title: "Aubergine (Solanum melongena), Merkblatt 2171"
+    publisher: "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    year: null
+    kind: "government"
+    url: "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2171_aubergine.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_lwg_seedlings"
+    title: "Jungpflanzen – selbst anziehen oder kaufen?"
+    publisher: "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    year: null
+    kind: "government"
+    url: "https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/248203/index.php"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_chard_low_k"
+    title: "Hydroponic Production of Reduced-Potassium Swiss Chard and Spinach: A Feasible Agronomic Approach to Tailoring\
+      \ Vegetables for Chronic Kidney Disease Patients"
+    publisher: "Agronomy / MDPI; PDF copy on Semantic Scholar"
+    year: 2019
+    kind: "peer_reviewed"
+    url: "https://pdfs.semanticscholar.org/bc82/8a89c85201ff7d3d2f22dcb2bd4b5ea070d4.pdf"
+    paywall: false
+    licence_note: "CC BY 4.0"
+    accessed: "2026-11-04"
+  - id: "lk_src_hohenheim_ec"
+    title: "Evaluation of a Low-Tech Approach to Mobilize Nutrients from Organic Residues for the Production of a Hydroponic\
+      \ Nutrient Solution"
+    publisher: "University of Hohenheim"
+    year: 2023
+    kind: "university"
+    url: "https://mwh.uni-hohenheim.de/fileadmin/einrichtungen/mwh/Masterthesis-Sebastian-Heintze_Matr.Nr_629973.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_lvg_endive"
+    title: "Eignung verschiedener Endivien-Sorten für den ökologischen Anbau im frostfreien Folienhaus im Herbst/Winter"
+    publisher: "LVG Heidelberg"
+    year: 2017
+    kind: "government"
+    url: "https://lvg.landwirtschaft-bw.de/site/pbs-bw-new/get/documents/MLR.LEL/PB5Documents/lvg/Versuchswesen/Gemuesebau/Versuchsberichte/2016_Versuchsbericht_Endivie.pdf?attachment=true"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_alabama_beans"
+    title: "Beans (Bush and Pole), ANR-2876"
+    publisher: "Alabama Cooperative Extension System"
+    year: 2022
+    kind: "extension"
+    url: "https://www.aces.edu/wp-content/uploads/2022/08/ANR-2876-B-GMGM-Cards_Beans_080422.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_cress_quedlinburg"
+    title: "Gartenkresse, Artikel 2923475"
+    publisher: "Quedlinburger Saatgut"
+    year: null
+    kind: "retailer"
+    url: "https://www.quedlinburger-saatgut.de/bio-saatgut/artikel/gartenkresse-2923475.html"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_cornell_water_spinach"
+    title: "Response of Water Spinach (Ipomoea Aquatica) Cultivars to Photoperiod and Daily Light Integral in Vertical Hydroponic\
+      \ Production"
+    publisher: "Cornell University"
+    year: 2025
+    kind: "university"
+    url: "https://ecommons.cornell.edu/bitstreams/ee91372a-aee7-4351-a870-6b864937fb4c/download"
+    paywall: false
+    licence_note: "CC BY-NC-ND 4.0"
+    accessed: "2026-11-04"
+  - id: "lk_src_cornell_physalis"
+    title: "Sustainable Goldenberry Production"
+    publisher: "Rutgers University / SARE"
+    year: 2021
+    kind: "university"
+    url: "https://projects.sare.org/media/pdf/S/u/s/Sustainable-Goldenberry-Physalis-peruviana-Production-12202021.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_radish_hefl"
+    title: "Root vegetable production under hybrid electrode fluorescent lamps (HEFL)"
+    publisher: "Acta Horticulturae / ISHS"
+    year: 2011
+    kind: "peer_reviewed"
+    url: "https://www.actahort.org/books/907/907_17.htm"
+    paywall: false
+    licence_note: "Abstract freely accessible; full-text licence not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_egro_microgreens"
+    title: "Do Microgreens Respond to Daily Light Integral and Carbon Dioxide Enrichment?"
+    publisher: "e-GRO / university extension"
+    year: 2024
+    kind: "extension"
+    url: "https://e-gro.org/pdf/e904.pdf"
+    paywall: false
+    licence_note: "Copyright 2024; reprint with permission from the authors"
+    accessed: "2026-11-04"
+  - id: "lk_src_usu_dill"
+    title: "Dill in the Garden"
+    publisher: "Utah State University Extension"
+    year: null
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/dill-in-the-garden"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_usu_coriander"
+    title: "Cilantro/Coriander in the Garden"
+    publisher: "Utah State University Extension"
+    year: null
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_bingenheim_feldsalat"
+    title: "Feldsalat – beliebt und gesund"
+    publisher: "Bingenheimer Saatgut"
+    year: 2023
+    kind: "manufacturer"
+    url: "https://blog.bingenheimersaatgut.de/feldsalat-beliebt-und-gesund"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_bluelab_ec"
+    title: "Conductivity (EC) & Nutrient Strength"
+    publisher: "Bluelab"
+    year: null
+    kind: "manufacturer"
+    url: "https://bluelab.com/pages/conductivity-ec-nutrient-strength"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_auburn_dutch_bucket"
+    title: "Evaluation of Escherichia coli and Coliforms in Aquaponic Water for Produce Irrigation"
+    publisher: "Auburn University"
+    year: 2020
+    kind: "university"
+    url: "https://etd.auburn.edu/bitstream/handle/10415/7289/Final%20Thesis.pdf?sequence=2"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_msu_herb_cuttings"
+    title: "Influence of Daily Light Integral, Light Quality, and Root-Zone Temperature on Young Plant Production"
+    publisher: "Michigan State University"
+    year: 2020
+    kind: "university"
+    url: "https://d.lib.msu.edu/etd/48792/OBJ/download"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_agris_herb_dli"
+    title: "Daily Light Integral Influences Rooting of Herbaceous Stem-tip Culinary Herb Cuttings"
+    publisher: "FAO AGRIS / Abstract von Kohler und Lopez in HortScience"
+    year: 2021
+    kind: "peer_reviewed"
+    url: "https://agris.fao.org/search/en/providers/122436/records/675acdb90ce2cede71d19e05"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_3"
+    title: "EcoCrop crop description — Fragaria × ananassa"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1112"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_6"
+    title: "EcoCrop crop description — Allium schoenoprasum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=810"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_7"
+    title: "EcoCrop crop description — Anethum graveolens"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2192"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_14"
+    title: "EcoCrop crop description — Coriandrum sativum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=784"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_18"
+    title: "EcoCrop crop description — Fragaria vesca"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2301"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_21"
+    title: "EcoCrop crop description — Mentha × piperita"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2099"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_22"
+    title: "EcoCrop crop description — Mentha spicata"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=7710"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_25"
+    title: "EcoCrop crop description — Petroselinum crispum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1661"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_28"
+    title: "EcoCrop crop description — Salvia officinalis"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=2412"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_30"
+    title: "EcoCrop crop description — Solanum melongena"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1965"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_36"
+    title: "EcoCrop crop description — Pisum sativum"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1721"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+  - id: "lk_src_fao_notes_40"
+    title: "EcoCrop crop description — Cichorium endivia"
+    publisher: "Food and Agriculture Organization of the United Nations"
+    year: null
+    kind: "government"
+    url: "https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=693"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-04"
+crops:
+  - scientific: "Lactuca sativa"
+    de: "Salat"
+    new: false
+    why_suitable: null
+  - scientific: "Ocimum basilicum"
+    de: "Basilikum"
+    new: false
+    why_suitable: null
+  - scientific: "Solanum lycopersicum"
+    de: "Tomate"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria × ananassa"
+    de: "Erdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Allium cepa"
+    de: "Zwiebel"
+    new: false
+    why_suitable: null
+  - scientific: "Allium fistulosum"
+    de: "Winterzwiebel"
+    new: false
+    why_suitable: null
+  - scientific: "Allium schoenoprasum"
+    de: "Schnittlauch"
+    new: false
+    why_suitable: null
+  - scientific: "Anethum graveolens"
+    de: "Dill"
+    new: false
+    why_suitable: null
+  - scientific: "Beta vulgaris subsp. vulgaris"
+    de: "Mangold"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica juncea"
+    de: "Brauner Senf"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. sabellica"
+    de: "Grünkohl"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa subsp. chinensis"
+    de: "Pak Choi"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum annuum"
+    de: "Paprika"
+    new: false
+    why_suitable: null
+  - scientific: "Capsicum chinense"
+    de: "Chili"
+    new: false
+    why_suitable: null
+  - scientific: "Coriandrum sativum"
+    de: "Koriander"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis sativus"
+    de: "Gurke"
+    new: false
+    why_suitable: null
+  - scientific: "Diplotaxis tenuifolia"
+    de: "Wilde Rauke"
+    new: false
+    why_suitable: null
+  - scientific: "Eruca vesicaria subsp. sativa"
+    de: "Rucola"
+    new: false
+    why_suitable: null
+  - scientific: "Fragaria vesca"
+    de: "Walderdbeere"
+    new: false
+    why_suitable: null
+  - scientific: "Lepidium sativum"
+    de: "Gartenkresse"
+    new: false
+    why_suitable: null
+  - scientific: "Melissa officinalis"
+    de: "Zitronenmelisse"
+    new: false
+    why_suitable: null
+  - scientific: "Mentha × piperita"
+    de: "Pfefferminze"
+    new: false
+    why_suitable: null
+  - scientific: "Mentha spicata"
+    de: "Grüne Minze"
+    new: false
+    why_suitable: null
+  - scientific: "Origanum majorana"
+    de: "Majoran"
+    new: false
+    why_suitable: null
+  - scientific: "Origanum vulgare"
+    de: "Oregano"
+    new: false
+    why_suitable: null
+  - scientific: "Petroselinum crispum"
+    de: "Petersilie"
+    new: false
+    why_suitable: null
+  - scientific: "Phaseolus vulgaris"
+    de: "Bohne"
+    new: false
+    why_suitable: null
+  - scientific: "Raphanus sativus"
+    de: "Rettich/Radieschen"
+    new: false
+    why_suitable: null
+  - scientific: "Salvia officinalis"
+    de: "Salbei"
+    new: false
+    why_suitable: null
+  - scientific: "Salvia rosmarinus"
+    de: "Rosmarin"
+    new: false
+    why_suitable: null
+  - scientific: "Solanum melongena"
+    de: "Aubergine"
+    new: false
+    why_suitable: null
+  - scientific: "Spinacia oleracea"
+    de: "Spinat"
+    new: false
+    why_suitable: null
+  - scientific: "Thymus vulgaris"
+    de: "Thymian"
+    new: false
+    why_suitable: null
+  - scientific: "Valerianella locusta"
+    de: "Feldsalat"
+    new: false
+    why_suitable: null
+  - scientific: "Cucurbita pepo"
+    de: "Zucchini"
+    new: false
+    why_suitable: null
+  - scientific: "Cucumis melo"
+    de: "Melone"
+    new: false
+    why_suitable: null
+  - scientific: "Pisum sativum"
+    de: "Erbse"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. gongylodes"
+    de: "Kohlrabi"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa var. nipposinica"
+    de: "Mizuna"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa subsp. narinosa"
+    de: "Tatsoi"
+    new: false
+    why_suitable: null
+  - scientific: "Cichorium endivia"
+    de: "Endivie"
+    new: false
+    why_suitable: null
+  - scientific: "Apium graveolens var. dulce"
+    de: "Stangensellerie"
+    new: false
+    why_suitable: null
+  - scientific: "Anthriscus cerefolium"
+    de: "Kerbel"
+    new: false
+    why_suitable: null
+  - scientific: "Nasturtium officinale"
+    de: "Brunnenkresse"
+    new: false
+    why_suitable: null
+  - scientific: "Physalis peruviana"
+    de: "Physalis"
+    new: false
+    why_suitable: null
+  - scientific: "Zingiber officinale"
+    de: "Ingwer"
+    new: false
+    why_suitable: null
+  - scientific: "Ipomoea aquatica"
+    de: "Wasserspinat"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. italica"
+    de: "Brokkoli"
+    new: false
+    why_suitable: null
+values:
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: "frost_tolerance_min"
+    min: -6.666667
+    max: -3.888889
+    unit: "°C"
+    original:
+      min: 20
+      max: 25
+      unit: "°F"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_ncsu_frost"
+    where: "Hardiness / Threshold Damage Temperatures for Common Crops"
+    quote: "Lettuce (20-25° F)"
+    confidence: "medium"
+    comment: "Vollständig abgehärtete Pflanzen. Sortenabhängiger Bereich der Schwelle, unter der laut Quelle üblicherweise\
+      \ Schäden auftreten. Erfahrungswerte von Doug Jones, Dauer fehlt. °C = (°F − 32) × 5/9, auf 6 Nachkommastellen gerundet."
+  - crop: "Spinacia oleracea"
+    variety: null
+    quantity: "frost_tolerance_min"
+    min: -13.333333
+    max: -11.111111
+    unit: "°C"
+    original:
+      min: 8
+      max: 12
+      unit: "°F"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_ncsu_frost"
+    where: "Hardiness / Threshold Damage Temperatures for Common Crops"
+    quote: "Spinach (8-12°)"
+    confidence: "medium"
+    comment: "Vollständig abgehärtete Pflanzen. Sortenabhängiger Bereich der Schwelle, unter der laut Quelle üblicherweise\
+      \ Schäden auftreten. Erfahrungswerte von Doug Jones, Dauer fehlt. °C = (°F − 32) × 5/9, auf 6 Nachkommastellen gerundet."
+  - crop: "Brassica oleracea var. sabellica"
+    variety: null
+    quantity: "frost_tolerance_min"
+    min: -12.222222
+    max: -9.444444
+    unit: "°C"
+    original:
+      min: 10
+      max: 15
+      unit: "°F"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_ncsu_frost"
+    where: "Hardiness / Threshold Damage Temperatures for Common Crops"
+    quote: "Kale (10-15° F)"
+    confidence: "medium"
+    comment: "Vollständig abgehärtete Pflanzen. Sortenabhängiger Bereich der Schwelle, unter der laut Quelle üblicherweise\
+      \ Schäden auftreten. Erfahrungswerte von Doug Jones, Dauer fehlt. °C = (°F − 32) × 5/9, auf 6 Nachkommastellen gerundet."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: null
+    quantity: "frost_tolerance_min"
+    min: -9.444444
+    max: -3.888889
+    unit: "°C"
+    original:
+      min: 15
+      max: 25
+      unit: "°F"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_ncsu_frost"
+    where: "Hardiness / Threshold Damage Temperatures for Common Crops"
+    quote: "Beets, Chard (15-25° F)"
+    confidence: "medium"
+    comment: "Vollständig abgehärtete Pflanzen. Sortenabhängiger Bereich der Schwelle, unter der laut Quelle üblicherweise\
+      \ Schäden auftreten. Erfahrungswerte von Doug Jones, Dauer fehlt. °C = (°F − 32) × 5/9, auf 6 Nachkommastellen gerundet."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "frost_tolerance_min"
+    min: -7.777778
+    max: -3.888889
+    unit: "°C"
+    original:
+      min: 18
+      max: 25
+      unit: "°F"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_ncsu_frost"
+    where: "Hardiness / Threshold Damage Temperatures for Common Crops"
+    quote: "Peas (18-25° F, blossoms 30° F)"
+    confidence: "medium"
+    comment: "Vollständig abgehärtete Pflanzen. Sortenabhängiger Bereich der Schwelle, unter der laut Quelle üblicherweise\
+      \ Schäden auftreten. Erfahrungswerte von Doug Jones, Dauer fehlt. °C = (°F − 32) × 5/9, auf 6 Nachkommastellen gerundet."
+  - crop: "Lactuca sativa"
+    variety: "var. capitata"
+    quantity: "frost_kill_temperature"
+    min: -1
+    max: -1
+    unit: "°C"
+    original:
+      min: -1
+      max: -1
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_0"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -1"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Lactuca sativa"
+    variety: "var. capitata"
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_0"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -2
+    max: -2
+    unit: "°C"
+    original:
+      min: -2
+      max: -2
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_7"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -2"
+    confidence: "low"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_7"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "low"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -10
+    max: -10
+    unit: "°C"
+    original:
+      min: -10
+      max: -10
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_14"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -10"
+    confidence: "low"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_14"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "low"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -8
+    max: -8
+    unit: "°C"
+    original:
+      min: -8
+      max: -8
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_21"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -8"
+    confidence: "low"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_21"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "low"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Mentha spicata"
+    variety: "var. crispa"
+    quantity: "frost_kill_temperature"
+    min: -8
+    max: -8
+    unit: "°C"
+    original:
+      min: -8
+      max: -8
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_22"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -8"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Mentha spicata"
+    variety: "var. crispa"
+    quantity: "frost_kill_temperature"
+    min: -1
+    max: -1
+    unit: "°C"
+    original:
+      min: -1
+      max: -1
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_22"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | -1"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Origanum majorana"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -2
+    max: -2
+    unit: "°C"
+    original:
+      min: -2
+      max: -2
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_23"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -2"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Origanum majorana"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_23"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Origanum vulgare"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -5
+    max: -5
+    unit: "°C"
+    original:
+      min: -5
+      max: -5
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_24"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -5"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Origanum vulgare"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_24"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -5
+    max: -5
+    unit: "°C"
+    original:
+      min: -5
+      max: -5
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_25"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -5"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_25"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Spinacia oleracea"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -7
+    max: -7
+    unit: "°C"
+    original:
+      min: -7
+      max: -7
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_31"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -7"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Spinacia oleracea"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_31"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -2
+    max: -2
+    unit: "°C"
+    original:
+      min: -2
+      max: -2
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_36"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -2"
+    confidence: "low"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: 0
+    max: 0
+    unit: "°C"
+    original:
+      min: 0
+      max: 0
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_36"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | 0"
+    confidence: "low"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten. Die ergänzende FAO-Kulturbeschreibung\
+      \ nennt Frosttoleranz statt Letalität; Datenbankinterner Bedeutungswiderspruch. Nicht als automatischen Alarmgrenzwert\
+      \ verwenden."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -5
+    max: -5
+    unit: "°C"
+    original:
+      min: -5
+      max: -5
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_40"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -5"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -1
+    max: -1
+    unit: "°C"
+    original:
+      min: -1
+      max: -1
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_40"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | -1"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Physalis peruviana"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -2
+    max: -2
+    unit: "°C"
+    original:
+      min: -2
+      max: -2
+      unit: "°C"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_44"
+    where: "Ecology, Killing temp. during rest"
+    quote: "Killing temp. during rest  | -2"
+    confidence: "medium"
+    comment: "Ruhephase, nicht mit etabliertem aktivem Bestand gleichzusetzen. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Physalis peruviana"
+    variety: null
+    quantity: "frost_kill_temperature"
+    min: -1
+    max: -1
+    unit: "°C"
+    original:
+      min: -1
+      max: -1
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_44"
+    where: "Ecology, Killing temp. early growth"
+    quote: "Killing temp. early growth  | -1"
+    confidence: "medium"
+    comment: "Frühe Wachstumsphase, im Schema als seedling abgebildet. Sekundärdatenbank ohne Versuchsdauer, Abhärtungsprotokoll\
+      \ oder Luft-/Gewebetemperatur-Abgrenzung. Konflikte mit anderen Quellen bleiben erhalten."
+  - crop: "Phaseolus vulgaris"
+    variety: "Pinto- und weiße Bohnen"
+    quantity: "frost_kill_temperature"
+    min: -3.5
+    max: -3.25
+    unit: "°C"
+    original:
+      min: -3.25
+      max: -3.5
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_bean_frost"
+    where: "Spring Frost and Temperature Stress, Absatz zum Frostversuch"
+    quote: "At -3.25 to -3.50° C"
+    confidence: "medium"
+    comment: "50 % der Jungpflanzen starben im Klimakammerversuch. Dauer und Abhärtung auf dieser Seite nicht angegeben. Bereich\
+      \ nur numerisch aufsteigend sortiert."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "plant_out_night_min"
+    min: 12
+    max: 12
+    unit: "°C"
+    original:
+      min: 12
+      max: 12
+      unit: "°C"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "lk_src_rhs_pepper"
+    where: "Planting, Growing outdoors"
+    quote: "above 12°C"
+    confidence: "high"
+    comment: "Nächte zuverlässig über diesem Grenzwert, nach Abhärtung. Wert ist eine strikte Untergrenze."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "heat_stress_max"
+    min: 30
+    max: 30
+    unit: "°C"
+    original:
+      min: 30
+      max: 30
+      unit: "°C"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "greenhouse"
+    source: "lk_src_rhs_pepper"
+    where: "In the greenhouse"
+    quote: "over 30°C"
+    confidence: "high"
+    comment: "Oberhalb dieses Werts kann der Fruchtansatz abnehmen, keine Letalgrenze."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "plant_out_night_min"
+    min: 12
+    max: 15
+    unit: "°C"
+    original:
+      min: 12
+      max: 15
+      unit: "°C"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "lk_src_rhs_melon"
+    where: "Planting outdoors"
+    quote: "12–15°C"
+    confidence: "high"
+    comment: "Quelle nennt einen Bereich für die Mindest-Nachttemperatur nach sorgfältiger Abhärtung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "ec"
+    min: 1.4
+    max: 1.4
+    unit: "mS/cm"
+    original:
+      min: 1.4
+      max: 1.4
+      unit: "dS/m"
+    basis: "total"
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "lk_src_peppermint_ec"
+    where: "Abstract, concluding sentence"
+    quote: "1.4 dS m^{-1}"
+    confidence: "medium"
+    comment: "Bestes Frischgewicht unter den getesteten EC-Stufen, Ernte zur Blüte. 1 dS/m = 1 mS/cm."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "ec"
+    min: 3.5
+    max: 3.5
+    unit: "mS/cm"
+    original:
+      min: 3.5
+      max: 3.5
+      unit: "mS/cm"
+    basis: "total"
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Results, EC and pH of NS, control at start"
+    quote: "control (3.5 mS · cm^{−1})"
+    confidence: "high"
+    comment: "Versuchsbedingung der ungesalzenen Kontrolle. Keine nachgewiesene optimale Konzentration. Im Verlauf bis 5.8\
+      \ mS/cm angestiegen."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "ec"
+    min: 5.8
+    max: 5.8
+    unit: "mS/cm"
+    original:
+      min: 5.8
+      max: 5.8
+      unit: "mS/cm"
+    basis: "total"
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Results, EC and pH of NS, control at harvest"
+    quote: "5.8 mS · cm^{−1}"
+    confidence: "high"
+    comment: "Gemessener EC der Kontrolle zur Ernte durch Anreicherung. Kein empfohlener Sollwert."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "ph"
+    min: 7.1
+    max: 7.2
+    unit: "1"
+    original:
+      min: 7.1
+      max: 7.2
+      unit: "1"
+    basis: "nutrient_solution"
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Results, EC and pH of NS, start of cultivation"
+    quote: "7.1–7.2"
+    confidence: "high"
+    comment: "Gemessener Anfangsbereich aller Versuchsvarianten, kein geprüftes Optimum."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "ph"
+    min: 6.6
+    max: 6.6
+    unit: "1"
+    original:
+      min: 6.6
+      max: 6.6
+      unit: "1"
+    basis: "nutrient_solution"
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Results, EC and pH of NS, minimum before harvest"
+    quote: "lowest value of 6.6"
+    confidence: "high"
+    comment: "Gemessener Tiefstwert vor Ernte, kein allgemeiner Sollwert."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_NO3_N"
+    min: 210
+    max: 210
+    unit: "mg/L"
+    original:
+      min: 210
+      max: 210
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, NO3_N"
+    quote: "210"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_NH4_N"
+    min: 14
+    max: 14
+    unit: "mg/L"
+    original:
+      min: 14
+      max: 14
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, NH4_N"
+    quote: "14"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_K"
+    min: 391
+    max: 391
+    unit: "mg/L"
+    original:
+      min: 391
+      max: 391
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, K"
+    quote: "391"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_P"
+    min: 62
+    max: 62
+    unit: "mg/L"
+    original:
+      min: 62
+      max: 62
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, P"
+    quote: "62"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 49
+    max: 49
+    unit: "mg/L"
+    original:
+      min: 49
+      max: 49
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, Mg"
+    quote: "49"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 385
+    max: 385
+    unit: "mg/L"
+    original:
+      min: 385
+      max: 385
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, Ca"
+    quote: "385"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_S"
+    min: 232
+    max: 232
+    unit: "mg/L"
+    original:
+      min: 232
+      max: 232
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, macronutrients, S"
+    quote: "232"
+    confidence: "high"
+    comment: "Elementkonzentration der Versuchsnährlösung. NO3-N und NH4-N sind als N angegeben."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 1.15
+    max: 1.15
+    unit: "mg/L"
+    original:
+      min: 1150
+      max: 1150
+      unit: "µg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, micronutrients, Fe"
+    quote: "1150"
+    confidence: "medium"
+    comment: "µg/L ÷ 1000. Elementkonzentration der Versuchsnährlösung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.399
+    max: 0.399
+    unit: "mg/L"
+    original:
+      min: 399
+      max: 399
+      unit: "µg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, micronutrients, Mn"
+    quote: "399"
+    confidence: "medium"
+    comment: "µg/L ÷ 1000. Elementkonzentration der Versuchsnährlösung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.15
+    max: 0.15
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "µg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, micronutrients, Zn"
+    quote: "150"
+    confidence: "medium"
+    comment: "µg/L ÷ 1000. Elementkonzentration der Versuchsnährlösung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.15
+    max: 0.15
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "µg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, micronutrients, Cu"
+    quote: "150"
+    confidence: "medium"
+    comment: "µg/L ÷ 1000. Elementkonzentration der Versuchsnährlösung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.5
+    max: 0.5
+    unit: "mg/L"
+    original:
+      min: 500
+      max: 500
+      unit: "µg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, micronutrients, B"
+    quote: "500"
+    confidence: "medium"
+    comment: "µg/L ÷ 1000. Elementkonzentration der Versuchsnährlösung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.048
+    max: 0.048
+    unit: "mg/L"
+    original:
+      min: 48
+      max: 48
+      unit: "µg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 1, micronutrients, Mo"
+    quote: "48"
+    confidence: "medium"
+    comment: "µg/L ÷ 1000. Elementkonzentration der Versuchsnährlösung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "humidity"
+    min: 49.3
+    max: 71.4
+    unit: "% rF"
+    original:
+      min: 49.3
+      max: 71.4
+      unit: "% rF"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Materials and Methods, Hydroponic system"
+    quote: "49.3% and 71.4%"
+    confidence: "high"
+    comment: "Spanne der mittleren relativen Luftfeuchtigkeit im Versuch. Keine experimentell ermittelte Optimalspanne."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 230
+    max: 230
+    unit: "Pflanzen/m²"
+    original:
+      min: 230
+      max: 230
+      unit: "Pflanzen/m²"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_peppermint_float"
+    where: "Plant material and treatments"
+    quote: "230 plants per square metre"
+    confidence: "high"
+    comment: "Dichte auf Styropor-Anzuchtplatten mit Torfsubstrat. Kein allgemeiner Abstand für ausgewachsene Minze."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "propagation_duration"
+    min: 21
+    max: 21
+    unit: "Tage"
+    original:
+      min: 3
+      max: 3
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_peppermint_float"
+    where: "Plant material and treatments, rooting"
+    quote: "3 weeks"
+    confidence: "medium"
+    comment: "Bewurzelungsphase auf Anzuchtplatten, ×7."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 24
+    max: 24
+    unit: "Tage"
+    original:
+      min: 24
+      max: 24
+      unit: "Tage"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Materials and Methods, harvest"
+    quote: "24 days"
+    confidence: "high"
+    comment: "Widerspruch innerhalb der Quelle. Methoden nennen 24 Tage, Abstract 25 Tage. Beginn mit dem Umsetzen in die\
+      \ Becken nach Bewurzelung und Rückschnitt."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 25
+    max: 25
+    unit: "Tage"
+    original:
+      min: 25
+      max: 25
+      unit: "Tage"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Abstract"
+    quote: "25 days"
+    confidence: "high"
+    comment: "Widerspruch innerhalb der Quelle. Methoden nennen 24 Tage, Abstract 25 Tage. Beginn mit dem Umsetzen in die\
+      \ Becken nach Bewurzelung und Rückschnitt."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "yield_per_plant"
+    min: 0.0102
+    max: 0.0102
+    unit: "kg"
+    original:
+      min: 10.2
+      max: 10.2
+      unit: "g"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 2, Peppermint, 0 mmol/L NaCl, Fresh weight (g)"
+    quote: "10.2"
+    confidence: "medium"
+    comment: "Publizierter Mittelwert der Frischmasse, ungesalzene Kontrolle. g ÷1000, kein selbst gebildeter Mittelwert."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plant_height"
+    min: 0.2283
+    max: 0.2283
+    unit: "m"
+    original:
+      min: 22.83
+      max: 22.83
+      unit: "cm"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_peppermint_float"
+    where: "Table 2, Peppermint, 0 mmol/L NaCl, Plant height (cm)"
+    quote: "22.83"
+    confidence: "medium"
+    comment: "Publizierter Mittelwert der Kontrolle, cm ÷100."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plant_height"
+    min: 0.3
+    max: 0.9
+    unit: "m"
+    original:
+      min: 30
+      max: 90
+      unit: "cm"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Botanik"
+    quote: "30 bis 90 cm"
+    confidence: "medium"
+    comment: "Artbeschreibung, cm ÷100."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "propagation_duration"
+    min: 28
+    max: 28
+    unit: "Tage"
+    original:
+      min: 4
+      max: 4
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, Pflanzung"
+    quote: "vier Wochen"
+    confidence: "medium"
+    comment: "Ungefähr ab Stecklingsschnitt bis Auspflanzen, ×7."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "root_zone_temperature_optimum"
+    min: 20
+    max: 20
+    unit: "°C"
+    original:
+      min: 20
+      max: 20
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, Bodenheizung"
+    quote: "20° Celsius"
+    confidence: "high"
+    comment: "Empfohlene Bodenheizung während der Bewurzelung."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 16
+    max: 16
+    unit: "°C"
+    original:
+      min: 16
+      max: 16
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, nach Bewurzelung"
+    quote: "16° Celsius"
+    confidence: "high"
+    comment: "Anzuchttemperatur nach Bewurzelung, Tag und Nacht. Kein Optimum ausgewachsener Bestände."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 16
+    max: 16
+    unit: "°C"
+    original:
+      min: 16
+      max: 16
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, nach Bewurzelung"
+    quote: "16° Celsius"
+    confidence: "high"
+    comment: "Anzuchttemperatur nach Bewurzelung, Tag und Nacht. Kein Optimum ausgewachsener Bestände."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.2
+    max: 0.25
+    unit: "m"
+    original:
+      min: 20
+      max: 25
+      unit: "cm"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, Abstand in der Reihe"
+    quote: "20 cm und 25 cm"
+    confidence: "medium"
+    comment: "Innerhalb der Reihe. Reihenabstand gesondert in zweitem Datensatz."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.625
+    max: 0.75
+    unit: "m"
+    original:
+      min: 62.5
+      max: 75
+      unit: "cm"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, Reihenabstand"
+    quote: "62,5 cm bis 75 cm"
+    confidence: "medium"
+    comment: "Reihenabstand, kein Bereich des Einzelpflanzenabstands."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 5.3
+    max: 8.0
+    unit: "Pflanzen/m²"
+    original:
+      min: 53000
+      max: 80000
+      unit: "Pflanzen/ha"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Stecklingsvermehrung, Pflanzdichte"
+    quote: "53.000 – 80.000"
+    confidence: "medium"
+    comment: "Pflanzen/ha ÷10000."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "productive_years"
+    min: 1
+    max: 3
+    unit: "Jahre"
+    original:
+      min: 1
+      max: 3
+      unit: "Jahre"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Fruchtfolge"
+    quote: "ein- bis dreijährig"
+    confidence: "high"
+    comment: "Wirtschaftliche Standdauer im Feldbau."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 7
+    max: 9
+    unit: "Monat"
+    original:
+      min: 7
+      max: 9
+      unit: "Monat"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Ernte, Pflanzjahr"
+    quote: "zweiten Julihälfte und im September"
+    confidence: "high"
+    comment: "Schnittmonate Juli und September. Intervallgrenzen bilden keine durchgehende monatliche Ernte ab."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 6
+    max: 9
+    unit: "Monat"
+    original:
+      min: 6
+      max: 9
+      unit: "Monat"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Ernte, zweites Standjahr"
+    quote: "Ende Juni, Mitte August und Ende September"
+    confidence: "high"
+    comment: "Schnittmonate Juni, August und September. Kein kontinuierliches Erntefenster."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "yield_per_area"
+    min: 1.35
+    max: 2.3
+    unit: "kg/m²"
+    original:
+      min: 135
+      max: 230
+      unit: "dt/ha"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Tabelle 2, Gesamtertrag, frisches Kraut, Pflanzjahr"
+    quote: "135-230"
+    confidence: "medium"
+    comment: "frisches Kraut, Pflanzjahr. Berichtete Spanne aus Feldversuchen, Jahresgesamtertrag. dt/ha ×0.01."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "yield_per_area"
+    min: 5.75
+    max: 7.25
+    unit: "kg/m²"
+    original:
+      min: 575
+      max: 725
+      unit: "dt/ha"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Tabelle 2, Gesamtertrag, frisches Kraut, Folgejahr"
+    quote: "575-725"
+    confidence: "medium"
+    comment: "frisches Kraut, Folgejahr. Berichtete Spanne aus Feldversuchen, Jahresgesamtertrag. dt/ha ×0.01."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "yield_per_area"
+    min: 0.75
+    max: 1.2
+    unit: "kg/m²"
+    original:
+      min: 75
+      max: 120
+      unit: "dt/ha"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Tabelle 2, Gesamtertrag, frische Blätter, Pflanzjahr"
+    quote: "75-120"
+    confidence: "medium"
+    comment: "frische Blätter, Pflanzjahr. Berichtete Spanne aus Feldversuchen, Jahresgesamtertrag. dt/ha ×0.01."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "yield_per_area"
+    min: 2.3
+    max: 2.8
+    unit: "kg/m²"
+    original:
+      min: 230
+      max: 280
+      unit: "dt/ha"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_lfl_peppermint"
+    where: "Tabelle 2, Gesamtertrag, frische Blätter, Folgejahr"
+    quote: "230-280"
+    confidence: "medium"
+    comment: "frische Blätter, Folgejahr. Berichtete Spanne aus Feldversuchen, Jahresgesamtertrag. dt/ha ×0.01."
+  - crop: "Mentha × piperita"
+    variety: "Multimentha"
+    quantity: "dli"
+    min: 12.6
+    max: 12.6
+    unit: "mol/m²/d"
+    original:
+      min: 12.6
+      max: 12.6
+      unit: "mol m² (DLI)"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_peppermint_led"
+    where: "Section 2.2, natural-light propagation at JKI"
+    quote: "12.6"
+    confidence: "medium"
+    comment: "Als DLI bezeichnete natürliche Lichtmenge während der Anzucht. Einheit im Fließtext fehlerhaft gesetzt. Interpretation\
+      \ als mol/m²/d anhand der DLI-Bezeichnung, keine Umrechnung aus PFD."
+  - crop: "Mentha × piperita"
+    variety: "Multimentha"
+    quantity: "photoperiod"
+    min: 16
+    max: 16
+    unit: "h"
+    original:
+      min: 16
+      max: 16
+      unit: "h"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "lk_src_peppermint_led"
+    where: "Section 2.4, growth-room LED experiment"
+    quote: "16 h"
+    confidence: "high"
+    comment: "Versuchsphotoperiode, Kunstlicht ohne Tageslicht."
+  - crop: "Mentha × piperita"
+    variety: "Multimentha"
+    quantity: "dark_period"
+    min: 8
+    max: 8
+    unit: "h"
+    original:
+      min: 16
+      max: 16
+      unit: "h Licht/Tag"
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "lk_src_peppermint_led"
+    where: "Section 2.4, growth-room LED experiment"
+    quote: "16 h"
+    confidence: "medium"
+    comment: "Berechnet als 24 −16 h, natürliche Einstrahlung ausgeschlossen. Keine gemessene Optimal-Dunkelphase."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "germination_days"
+    min: 4
+    max: 20
+    unit: "Tage"
+    original:
+      min: 4
+      max: 20
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Germination Requirements, row Onion"
+    quote: "4-20"
+    confidence: "high"
+    comment: "Keimdauer unter den in derselben Tabellenzeile genannten Bedingungen."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 14
+    unit: "Tage"
+    original:
+      min: 7
+      max: 14
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Germination Requirements, row Dill"
+    quote: "7-14"
+    confidence: "high"
+    comment: "Keimdauer unter den in derselben Tabellenzeile genannten Bedingungen."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "germination_days"
+    min: 20
+    max: 25
+    unit: "Tage"
+    original:
+      min: 20
+      max: 25
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Germination Requirements, row Parsley"
+    quote: "20-25"
+    confidence: "high"
+    comment: "Keimdauer unter den in derselben Tabellenzeile genannten Bedingungen."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_days"
+    min: 4
+    max: 7
+    unit: "Tage"
+    original:
+      min: 4
+      max: 7
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Germination Requirements, row Kohlrabi"
+    quote: "4-7"
+    confidence: "high"
+    comment: "Keimdauer unter den in derselben Tabellenzeile genannten Bedingungen."
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 14
+    unit: "Tage"
+    original:
+      min: 7
+      max: 14
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Germination Requirements, row Lettuce"
+    quote: "7-14"
+    confidence: "high"
+    comment: "Keimdauer unter den in derselben Tabellenzeile genannten Bedingungen."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "propagation_duration"
+    min: 56
+    max: 70
+    unit: "Tage"
+    original:
+      min: 8
+      max: 10
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Weeks Sowing to Planting, row Onion"
+    quote: "8-10"
+    confidence: "medium"
+    comment: "Aussaat bis Auspflanzen, ×7."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "propagation_duration"
+    min: 35
+    max: 42
+    unit: "Tage"
+    original:
+      min: 5
+      max: 6
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Weeks Sowing to Planting, row Dill"
+    quote: "5-6"
+    confidence: "medium"
+    comment: "Aussaat bis Auspflanzen, ×7."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 42
+    max: 56
+    unit: "Tage"
+    original:
+      min: 6
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Weeks Sowing to Planting, row Parsley"
+    quote: "6-8"
+    confidence: "medium"
+    comment: "Aussaat bis Auspflanzen, ×7."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 18.333333
+    max: 21.111111
+    unit: "°C"
+    original:
+      min: 65
+      max: 70
+      unit: "°F"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_iowa_germination"
+    where: "Germination Temperature (°F), Kohlrabi"
+    quote: "65-70"
+    confidence: "medium"
+    comment: "Ideale Keim-Lufttemperatur laut Tabellenkopf, °C auf 6 Nachkommastellen gerundet."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 10
+    unit: "Tage"
+    original:
+      min: 7
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_usu_transplants"
+    where: "Table, Time from seeding to germination, Onion"
+    quote: "7-10"
+    confidence: "high"
+    comment: null
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: "germination_days"
+    min: 6
+    max: 8
+    unit: "Tage"
+    original:
+      min: 6
+      max: 8
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_usu_transplants"
+    where: "Table, Time from seeding to germination, Lettuce"
+    quote: "6-8"
+    confidence: "high"
+    comment: null
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 7
+    unit: "Tage"
+    original:
+      min: 7
+      max: 7
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Koriander, Germination information"
+    quote: "7 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 70°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Allium schoenoprasum"
+    variety: null
+    quantity: "germination_days"
+    min: 10
+    max: 10
+    unit: "Tage"
+    original:
+      min: 10
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Schnittlauch, Germination information"
+    quote: "10 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 70°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Allium schoenoprasum"
+    variety: null
+    quantity: "germination_days"
+    min: 4
+    max: 4
+    unit: "Tage"
+    original:
+      min: 4
+      max: 4
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Schnittlauch, Germination information"
+    quote: "4 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 75–80°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Origanum vulgare"
+    variety: null
+    quantity: "germination_days"
+    min: 10
+    max: 10
+    unit: "Tage"
+    original:
+      min: 10
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Oregano, Germination information"
+    quote: "10 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 70°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Origanum vulgare"
+    variety: null
+    quantity: "germination_days"
+    min: 5
+    max: 5
+    unit: "Tage"
+    original:
+      min: 5
+      max: 5
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Oregano, Germination information"
+    quote: "5 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 75–80°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "germination_days"
+    min: 14
+    max: 14
+    unit: "Tage"
+    original:
+      min: 14
+      max: 14
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Petersilie, Germination information"
+    quote: "14 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 70°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Salvia officinalis"
+    variety: null
+    quantity: "germination_days"
+    min: 10
+    max: 10
+    unit: "Tage"
+    original:
+      min: 10
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Salbei, Germination information"
+    quote: "10 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 70°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Thymus vulgaris"
+    variety: null
+    quantity: "germination_days"
+    min: 6
+    max: 6
+    unit: "Tage"
+    original:
+      min: 6
+      max: 6
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Thymian, Germination information"
+    quote: "6 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 70°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Thymus vulgaris"
+    variety: null
+    quantity: "germination_days"
+    min: 4
+    max: 4
+    unit: "Tage"
+    original:
+      min: 4
+      max: 4
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Thymian, Germination information"
+    quote: "4 days"
+    confidence: "medium"
+    comment: "Topfkräuter-Anzucht bei 75–80°F. Artspezifische Zuordnung über den üblichen Kulturkräuternamen der Tabelle."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "germination_days"
+    min: 8
+    max: 10
+    unit: "Tage"
+    original:
+      min: 8
+      max: 10
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, PARSLEY, Germination information"
+    quote: "8 - 10 days"
+    confidence: "medium"
+    comment: "Bei 75–80°F."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 14
+    max: 21
+    unit: "Tage"
+    original:
+      min: 2
+      max: 3
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Koriander, Sowing to transplant (wks)"
+    quote: "2 to 3"
+    confidence: "medium"
+    comment: "Topfkräuter-Produktion, ×7."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 21
+    max: 28
+    unit: "Tage"
+    original:
+      min: 3
+      max: 4
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Petersilie, Sowing to transplant (wks)"
+    quote: "3 to 4"
+    confidence: "medium"
+    comment: "Topfkräuter-Produktion, ×7."
+  - crop: "Thymus vulgaris"
+    variety: null
+    quantity: "propagation_duration"
+    min: 21
+    max: 28
+    unit: "Tage"
+    original:
+      min: 3
+      max: 4
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Thymian, Sowing to transplant (wks)"
+    quote: "3 to 4"
+    confidence: "medium"
+    comment: "Topfkräuter-Produktion, ×7."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 4
+    max: 4
+    unit: "Samen/Zelle"
+    original:
+      min: 4
+      max: 4
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Koriander, Number of seeds per cell"
+    quote: "4 per cell"
+    confidence: "medium"
+    comment: "Empfehlung für Platten mit 72–125 Zellen. Kein Beleg für Pflanzen je Turmplatz."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 2
+    max: 2
+    unit: "Samen/Zelle"
+    original:
+      min: 2
+      max: 2
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Koriander, Number of seeds per cell"
+    quote: "2 per cell"
+    confidence: "medium"
+    comment: "Empfehlung für Platten mit 288–512 Zellen. Kein Beleg für Pflanzen je Turmplatz."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 4
+    max: 4
+    unit: "Samen/Zelle"
+    original:
+      min: 4
+      max: 4
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Petersilie, Number of seeds per cell"
+    quote: "4 per cell"
+    confidence: "medium"
+    comment: "Empfehlung für Platten mit 72–125 Zellen. Kein Beleg für Pflanzen je Turmplatz."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 2
+    max: 2
+    unit: "Samen/Zelle"
+    original:
+      min: 2
+      max: 2
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Petersilie, Number of seeds per cell"
+    quote: "2 per cell"
+    confidence: "medium"
+    comment: "Empfehlung für Platten mit 288–512 Zellen. Kein Beleg für Pflanzen je Turmplatz."
+  - crop: "Thymus vulgaris"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 8
+    max: 8
+    unit: "Samen/Zelle"
+    original:
+      min: 8
+      max: 8
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Thymian, Number of seeds per cell"
+    quote: "8 per cell"
+    confidence: "medium"
+    comment: "Empfehlung für Platten mit 72–125 Zellen. Kein Beleg für Pflanzen je Turmplatz."
+  - crop: "Thymus vulgaris"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 4
+    max: 4
+    unit: "Samen/Zelle"
+    original:
+      min: 4
+      max: 4
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_ncsu_herbs"
+    where: "Table 1, Thymian, Number of seeds per cell"
+    quote: "4 per cell"
+    confidence: "medium"
+    comment: "Empfehlung für Platten mit 288–512 Zellen. Kein Beleg für Pflanzen je Turmplatz."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 7.0
+    unit: "1"
+    original:
+      min: 6.0
+      max: 7.0
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_4"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6  | 7"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Allium fistulosum"
+    variety: null
+    quantity: "ph"
+    min: 6.6
+    max: 7.4
+    unit: "1"
+    original:
+      min: 6.6
+      max: 7.4
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_5"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6.6  | 7.4"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Allium schoenoprasum"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 6.6
+    unit: "1"
+    original:
+      min: 6.0
+      max: 6.6
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_6"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6  | 6.6"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 6.5
+    unit: "1"
+    original:
+      min: 6.0
+      max: 6.5
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_8"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6  | 6.5"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.8
+    unit: "1"
+    original:
+      min: 5.5
+      max: 6.8
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_12"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 5.5  | 6.8"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Capsicum chinense"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 6.5
+    unit: "1"
+    original:
+      min: 6.0
+      max: 6.5
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_13"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6  | 6.5"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 7.5
+    unit: "1"
+    original:
+      min: 6.0
+      max: 7.5
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_15"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6  | 7.5"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Fragaria vesca"
+    variety: null
+    quantity: "ph"
+    min: 5.0
+    max: 6.0
+    unit: "1"
+    original:
+      min: 5.0
+      max: 6.0
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_18"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 5  | 6"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 7.5
+    unit: "1"
+    original:
+      min: 5.5
+      max: 7.5
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_26"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 5.5  | 7.5"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.8
+    unit: "1"
+    original:
+      min: 5.5
+      max: 6.8
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_30"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 5.5  | 6.8"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.8
+    unit: "1"
+    original:
+      min: 5.5
+      max: 6.8
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_34"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 5.5  | 6.8"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 6.8
+    unit: "1"
+    original:
+      min: 6.0
+      max: 6.8
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fao_ph_47"
+    where: "Ecology, Soil PH, Optimal Min/Max"
+    quote: "Soil PH  | 6  | 6.8"
+    confidence: "medium"
+    comment: "Boden-pH. Hydroponischer Nährlösungs-pH bleibt eine Lücke."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 3
+    max: 7
+    unit: "Samen/Zelle"
+    original:
+      min: 3
+      max: 7
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.5.2, gedruckte S.174"
+    quote: "3 - 7 Korn"
+    confidence: "high"
+    comment: "Je Erdpresstopf oder Speedy, Pflanzenzahlen je Hydroponik-Platz bleiben offen."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 3
+    max: 4
+    unit: "Samen/Zelle"
+    original:
+      min: 3
+      max: 4
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.5.3 Bundzwiebel, gedruckte S.182"
+    quote: "3 - 4"
+    confidence: "high"
+    comment: "Bundzwiebel-Kultur, Quelle umfasst A. cepa und A. fistulosum sowie Kreuzungen."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "ph"
+    min: 6.5
+    max: 7.5
+    unit: "1"
+    original:
+      min: 6.5
+      max: 7.5
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.5.3, Vorbedingungen, gedruckte S.181"
+    quote: "6,5 und 7,5"
+    confidence: "high"
+    comment: "Boden-pH für Bundzwiebel-Kultur. Nährlösungs-pH weiter offen."
+  - crop: "Allium fistulosum"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 3
+    max: 4
+    unit: "Samen/Zelle"
+    original:
+      min: 3
+      max: 4
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.5.3 Bundzwiebel, gedruckte S.182"
+    quote: "3 - 4"
+    confidence: "high"
+    comment: "Bundzwiebel-Kultur, Quelle umfasst A. cepa und A. fistulosum sowie Kreuzungen."
+  - crop: "Allium fistulosum"
+    variety: null
+    quantity: "ph"
+    min: 6.5
+    max: 7.5
+    unit: "1"
+    original:
+      min: 6.5
+      max: 7.5
+      unit: "1"
+    basis: "soil"
+    stage: "whole_crop"
+    system: "soil"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.5.3, Vorbedingungen, gedruckte S.181"
+    quote: "6,5 und 7,5"
+    confidence: "high"
+    comment: "Boden-pH für Bundzwiebel-Kultur. Nährlösungs-pH weiter offen."
+  - crop: "Allium cepa"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 2
+    max: 5
+    unit: "Samen/Zelle"
+    original:
+      min: 2
+      max: 5
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lk_ooe_winter"
+    where: "Bundzwiebel, Aussaat"
+    quote: "2-5 Samenkörner/Erdpresstopf"
+    confidence: "high"
+    comment: "A. cepa und A. fistulosum in der Quelle ausdrücklich aufgeführt."
+  - crop: "Allium fistulosum"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 2
+    max: 5
+    unit: "Samen/Zelle"
+    original:
+      min: 2
+      max: 5
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lk_ooe_winter"
+    where: "Bundzwiebel, Aussaat"
+    quote: "2-5 Samenkörner/Erdpresstopf"
+    confidence: "high"
+    comment: "A. cepa und A. fistulosum in der Quelle ausdrücklich aufgeführt."
+  - crop: "Allium fistulosum"
+    variety: "Parade / Spring Slim"
+    quantity: "seeds_per_cell"
+    min: 15
+    max: 15
+    unit: "Samen/Zelle"
+    original:
+      min: 15
+      max: 15
+      unit: "Samen/Zelle"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lk_ooe_winter"
+    where: "Schnittzwiebel, Aussaat"
+    quote: "15 Samenkörner/Erdpresstopf"
+    confidence: "high"
+    comment: "Anbau als Schnittzwiebel, von Bundzwiebel zu unterscheiden."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.2
+    max: 0.2
+    unit: "m"
+    original:
+      min: 20
+      max: 20
+      unit: "cm"
+    basis: null
+    stage: "planting_out"
+    system: "greenhouse"
+    source: "lk_src_lk_ooe_winter"
+    where: "Mangold, Abstand in der Reihe"
+    quote: "20 cm"
+    confidence: "medium"
+    comment: "Bodengebundener kalter Folientunnel, Abstand in der Reihe. cm ÷100."
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.12
+    max: 0.12
+    unit: "m"
+    original:
+      min: 12
+      max: 12
+      unit: "cm"
+    basis: null
+    stage: "planting_out"
+    system: "greenhouse"
+    source: "lk_src_lk_ooe_winter"
+    where: "Petersilie, Abstand in der Reihe"
+    quote: "12 cm"
+    confidence: "medium"
+    comment: "Bodengebundener kalter Folientunnel, Abstand in der Reihe. cm ÷100."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_days"
+    min: 6
+    max: 12
+    unit: "Tage"
+    original:
+      min: 6
+      max: 12
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.1.5, Tabelle Keimdauer, gedruckte S.55"
+    quote: "6 - 12"
+    confidence: "high"
+    comment: "Keimung bei 16–20 °C tags und 14 °C nachts."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "propagation_duration"
+    min: 28
+    max: 56
+    unit: "Tage"
+    original:
+      min: 4
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.1.5, gedruckte S.56"
+    quote: "4 - 8 Wochen"
+    confidence: "medium"
+    comment: "Jahreszeitabhängige Jungpflanzenanzucht, ×7."
+  - crop: "Valerianella locusta"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 400
+    max: 600
+    unit: "Pflanzen/m²"
+    original:
+      min: 400
+      max: 600
+      unit: "Pflanzen/m²"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.2.2, Versuchsanlage, gedruckte S.73"
+    quote: "400 - 600"
+    confidence: "high"
+    comment: "Einzelpflanzen, nicht Töpfe oder Turmplätze. Bodengebundene Feldsalatkultur."
+  - crop: "Diplotaxis tenuifolia"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 200
+    max: 400
+    unit: "Pflanzen/m²"
+    original:
+      min: 200
+      max: 400
+      unit: "Pflanzen/m²"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.2.6, Versuchsanlage Direktsaat, gedruckte S.92"
+    quote: "200 - 400"
+    confidence: "medium"
+    comment: "Gemeinsame Anbauanleitung für Eruca sativa und Diplotaxis tenuifolia, nicht artspezifisch experimentell optimiert."
+  - crop: "Melissa officinalis"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 6
+    max: 8
+    unit: "Pflanzen/m²"
+    original:
+      min: 6
+      max: 8
+      unit: "Pflanzen/m²"
+    basis: null
+    stage: "whole_crop"
+    system: "field"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.8.6 Zitronenmelisse, Versuchsanlage, gedruckte S.243"
+    quote: "6 - 8"
+    confidence: "high"
+    comment: null
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 24
+    max: 26
+    unit: "°C"
+    original:
+      min: 24
+      max: 26
+      unit: "°C"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.3.1, Im Kulturverlauf, Heizung Tag, gedruckte S.96"
+    quote: "24 - 26 °C"
+    confidence: "high"
+    comment: "Empfohlener Heizsollbereich im bodengebundenen Gewächshaus."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 16
+    max: 18
+    unit: "°C"
+    original:
+      min: 16
+      max: 18
+      unit: "°C"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.3.1, Im Kulturverlauf, Heizung Nacht, gedruckte S.96"
+    quote: "16 - 18 °C"
+    confidence: "high"
+    comment: "Empfohlener Heizsollbereich im bodengebundenen Gewächshaus."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "heat_stress_max"
+    min: 35
+    max: 35
+    unit: "°C"
+    original:
+      min: 35
+      max: 35
+      unit: "°C"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "lk_src_fibl_trials"
+    where: "Kapitel 3.3.1, Temperaturansprüche, gedruckte S.95"
+    quote: "35 °C"
+    confidence: "medium"
+    comment: "Empfohlene nicht zu überschreitende Lufttemperatur, keine experimentell bestimmte Schädigungsschwelle."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.5
+    max: 0.5
+    unit: "m"
+    original:
+      min: 50
+      max: 50
+      unit: "cm"
+    basis: null
+    stage: "planting_out"
+    system: "soil"
+    source: "lk_src_lwg_eggplant"
+    where: "Kultur, Pflanzung"
+    quote: "60 cm x 50 cm"
+    confidence: "medium"
+    comment: "50 cm innerhalb der Reihe, 60 cm zwischen Reihen. Zweireihiger Verband, cm ÷100."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 16
+    max: 18
+    unit: "°C"
+    original:
+      min: 16
+      max: 18
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_lwg_seedlings"
+    where: "Kohlrabi 1. Satz"
+    quote: "16 - 18 °C"
+    confidence: "high"
+    comment: "Keimtemperatur für frühen Kohlrabisatz."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_N"
+    min: 140
+    max: 140
+    unit: "mg/L"
+    original:
+      min: 140
+      max: 140
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "140 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original:
+      min: 50
+      max: 50
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "50 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Mg"
+    min: 40
+    max: 40
+    unit: "mg/L"
+    original:
+      min: 40
+      max: 40
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "40 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Ca"
+    min: 100
+    max: 100
+    unit: "mg/L"
+    original:
+      min: 100
+      max: 100
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "100 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_S"
+    min: 102
+    max: 102
+    unit: "mg/L"
+    original:
+      min: 102
+      max: 102
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "102 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_K"
+    min: 200
+    max: 200
+    unit: "mg/L"
+    original:
+      min: 200
+      max: 200
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "200 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_B"
+    min: 0.27
+    max: 0.27
+    unit: "mg/L"
+    original:
+      min: 0.27
+      max: 0.27
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "0.27 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Mn"
+    min: 0.274
+    max: 0.274
+    unit: "mg/L"
+    original:
+      min: 0.274
+      max: 0.274
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "0.274 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Fe"
+    min: 0.22
+    max: 0.22
+    unit: "mg/L"
+    original:
+      min: 0.22
+      max: 0.22
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "0.22 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Zn"
+    min: 0.131
+    max: 0.131
+    unit: "mg/L"
+    original:
+      min: 0.131
+      max: 0.131
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "0.131 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Cu"
+    min: 0.032
+    max: 0.032
+    unit: "mg/L"
+    original:
+      min: 0.032
+      max: 0.032
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "0.032 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_Mo"
+    min: 0.0096
+    max: 0.0096
+    unit: "mg/L"
+    original:
+      min: 0.0096
+      max: 0.0096
+      unit: "mg/L"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, K200 control"
+    quote: "0.0096 mg/L"
+    confidence: "high"
+    comment: "Kontrollnährlösung zur Babyleaf-Produktion. Elementkonzentrationen. Keine allgemeine Empfehlung für ausgewachsenen\
+      \ Mangold."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_NO3_N"
+    min: 112
+    max: 112
+    unit: "mg/L"
+    original:
+      min: 140
+      max: 140
+      unit: "mg/L Gesamt-N; NO3-N:NH4-N = 80:20"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, N total and NO3-N:NH4-N"
+    quote: "N (140 mg/L, NO3-N:NH4-N 80:20)"
+    confidence: "medium"
+    comment: "Elementarer N-Anteil berechnet als 140 × 80/100. Verhältnis explizit in Quelle."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "nutrient_NH4_N"
+    min: 28
+    max: 28
+    unit: "mg/L"
+    original:
+      min: 140
+      max: 140
+      unit: "mg/L Gesamt-N; NO3-N:NH4-N = 80:20"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3, N total and NO3-N:NH4-N"
+    quote: "N (140 mg/L, NO3-N:NH4-N 80:20)"
+    confidence: "medium"
+    comment: "Elementarer N-Anteil berechnet als 140 × 20/100. Verhältnis explizit in Quelle."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "ph"
+    min: 5.5
+    max: 6.0
+    unit: "1"
+    original:
+      min: 5.5
+      max: 6.0
+      unit: "1"
+    basis: "nutrient_solution"
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Section 2.1, p.3"
+    quote: "5.5–6.0"
+    confidence: "high"
+    comment: "Eingestellter Bereich der Versuchsnährlösung."
+  - crop: "Beta vulgaris subsp. vulgaris"
+    variety: "Rhubarb chard"
+    quantity: "yield_per_area"
+    min: 2.936
+    max: 2.936
+    unit: "kg/m²"
+    original:
+      min: 2936
+      max: 2936
+      unit: "g/m²"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Table 2, p.5, K200, Fresh Weight (g/m²)"
+    quote: "2936"
+    confidence: "medium"
+    comment: "Publizierter Versuchsmittelwert der Sprossfrischmasse über Erntetermine, g/m² ÷1000. Kein Jahresertrag."
+  - crop: "Spinacia oleracea"
+    variety: "Squirrel"
+    quantity: "yield_per_area"
+    min: 2.436
+    max: 2.436
+    unit: "kg/m²"
+    original:
+      min: 2436
+      max: 2436
+      unit: "g/m²"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_chard_low_k"
+    where: "Table 2, p.5, K200, Fresh Weight (g/m²)"
+    quote: "2436"
+    confidence: "medium"
+    comment: "Publizierter Versuchsmittelwert der Sprossfrischmasse über Erntetermine, g/m² ÷1000. Kein Jahresertrag."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "ec"
+    min: 2.8
+    max: 3.5
+    unit: "mS/cm"
+    original:
+      min: 2.8
+      max: 3.5
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_hohenheim_ec"
+    where: "Table 5, p.15, Broccoli"
+    quote: "2.8 - 3.5"
+    confidence: "medium"
+    comment: "Zugängliche Zweitquelle, Tabelle nach Dunn und Singh (2016). EC-Bezug total/addition nicht ausdrücklich angegeben.\
+      \ Zahlen aus der tatsächlich geöffneten Tabelle."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ec"
+    min: 1.7
+    max: 2.0
+    unit: "mS/cm"
+    original:
+      min: 1.7
+      max: 2.0
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_hohenheim_ec"
+    where: "Table 5, p.15, Cucumber"
+    quote: "1.7 - 2.0"
+    confidence: "medium"
+    comment: "Zugängliche Zweitquelle, Tabelle nach Dunn und Singh (2016). EC-Bezug total/addition nicht ausdrücklich angegeben.\
+      \ Zahlen aus der tatsächlich geöffneten Tabelle."
+  - crop: "Capsicum annuum"
+    variety: null
+    quantity: "ec"
+    min: 0.8
+    max: 1.8
+    unit: "mS/cm"
+    original:
+      min: 0.8
+      max: 1.8
+      unit: "mS/cm"
+    basis: "unknown"
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_hohenheim_ec"
+    where: "Table 5, p.15, Peppers"
+    quote: "0.8 - 1.8"
+    confidence: "medium"
+    comment: "Zugängliche Zweitquelle, Tabelle nach Dunn und Singh (2016). EC-Bezug total/addition nicht ausdrücklich angegeben.\
+      \ Zahlen aus der tatsächlich geöffneten Tabelle."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 5.8
+    max: 5.8
+    unit: "Pflanzen/m²"
+    original:
+      min: 5.8
+      max: 5.8
+      unit: "Pflanzen/m²"
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "lk_src_lvg_endive"
+    where: "Kultur- und Versuchshinweise, Pflanzung"
+    quote: "5,8 Pfl./m2"
+    confidence: "high"
+    comment: "Bodengebundener Winterversuch 2016/17."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "harvest_months_greenhouse"
+    min: 1
+    max: 2
+    unit: "Monat"
+    original:
+      min: 1
+      max: 2
+      unit: "Monat"
+    basis: null
+    stage: "vegetative"
+    system: "greenhouse"
+    source: "lk_src_lvg_endive"
+    where: "Kultur- und Versuchshinweise, Ernte"
+    quote: "16.01. - 17.01.2017 (KW 3) sowie 03.02.2017 (KW 5)"
+    confidence: "high"
+    comment: "Erntetermine 16.–17.01.2017 und 03.02.2017. Konkreter Überwinterungsversuch."
+  - crop: "Cichorium endivia"
+    variety: "Eliance"
+    quantity: "piece_weight"
+    min: 0.21
+    max: 0.21
+    unit: "kg"
+    original:
+      min: 210
+      max: 210
+      unit: "g"
+    basis: null
+    stage: "vegetative"
+    system: "greenhouse"
+    source: "lk_src_lvg_endive"
+    where: "Die Ergebnisse – kurzgefasst"
+    quote: "210 g"
+    confidence: "medium"
+    comment: "Publizierter Mittelwert je Kopf, g ÷1000."
+  - crop: "Cichorium endivia"
+    variety: "Géante Maraîchère"
+    quantity: "piece_weight"
+    min: 0.198
+    max: 0.198
+    unit: "kg"
+    original:
+      min: 198
+      max: 198
+      unit: "g"
+    basis: null
+    stage: "vegetative"
+    system: "greenhouse"
+    source: "lk_src_lvg_endive"
+    where: "Die Ergebnisse – kurzgefasst"
+    quote: "198 g"
+    confidence: "medium"
+    comment: "Publizierter Mittelwert je Kopf, g ÷1000."
+  - crop: "Cichorium endivia"
+    variety: "Anconi"
+    quantity: "piece_weight"
+    min: 0.143
+    max: 0.143
+    unit: "kg"
+    original:
+      min: 143
+      max: 143
+      unit: "g"
+    basis: null
+    stage: "vegetative"
+    system: "greenhouse"
+    source: "lk_src_lvg_endive"
+    where: "Die Ergebnisse – kurzgefasst"
+    quote: "143 g"
+    confidence: "medium"
+    comment: "Publizierter Mittelwert je Kopf, g ÷1000."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.0508
+    max: 0.1016
+    unit: "m"
+    original:
+      min: 2
+      max: 4
+      unit: "in"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "lk_src_alabama_beans"
+    where: "Sun, spacing within rows"
+    quote: "2 to 4 inches"
+    confidence: "medium"
+    comment: "Buschbohne, Abstand innerhalb der Reihe. in ×0.0254."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.1524
+    max: 0.2032
+    unit: "m"
+    original:
+      min: 6
+      max: 8
+      unit: "in"
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "lk_src_alabama_beans"
+    where: "Sun, spacing within rows"
+    quote: "6 to 8 inches"
+    confidence: "medium"
+    comment: "Stangenbohne, Abstand innerhalb der Reihe. in ×0.0254."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 55
+    max: 65
+    unit: "Tage"
+    original:
+      min: 55
+      max: 65
+      unit: "Tage"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "field"
+    source: "lk_src_alabama_beans"
+    where: "Harvest"
+    quote: "55 to 65 days"
+    confidence: "high"
+    comment: "Direktsaat, Buschbohne. Sortenabhängige Tage bis zur Ernte."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 70
+    max: 80
+    unit: "Tage"
+    original:
+      min: 70
+      max: 80
+      unit: "Tage"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "field"
+    source: "lk_src_alabama_beans"
+    where: "Harvest"
+    quote: "70 to 80 days"
+    confidence: "high"
+    comment: "Direktsaat, Stangenbohne. Sortenabhängige Tage bis zur Ernte."
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "succession_interval"
+    min: 14
+    max: 21
+    unit: "Tage"
+    original:
+      min: 2
+      max: 3
+      unit: "Wochen"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_alabama_beans"
+    where: "Other, succession planting"
+    quote: "2 to 3 weeks"
+    confidence: "medium"
+    comment: "Folgesaatintervall, ×7."
+  - crop: "Lepidium sativum"
+    variety: null
+    quantity: "plant_height"
+    min: 0.08
+    max: 0.1
+    unit: "m"
+    original:
+      min: 8
+      max: 10
+      unit: "cm"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_cress_quedlinburg"
+    where: "Info, Wuchshöhe bei Erntereife"
+    quote: "8 - 10 cm"
+    confidence: "medium"
+    comment: "Erntehöhe als junges Blattgemüse, keine Endhöhe blühender Pflanzen."
+  - crop: "Lepidium sativum"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 14
+    max: 21
+    unit: "Tage"
+    original:
+      min: 2
+      max: 3
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "lk_src_cress_quedlinburg"
+    where: "Gärtnertipp, junge Blätter erntereif"
+    quote: "2 - 3 Wochen"
+    confidence: "medium"
+    comment: "Junge Blätter im Freilandanbau, ×7."
+  - crop: "Ipomoea aquatica"
+    variety: null
+    quantity: "ec"
+    min: 2.8
+    max: 2.8
+    unit: "mS/cm"
+    original:
+      min: 2.8
+      max: 2.8
+      unit: "dS/m"
+    basis: "total"
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_cornell_water_spinach"
+    where: "Section 2.2.2, p.8, DWC nutrient solution"
+    quote: "2.8 dS·m⁻¹"
+    confidence: "medium"
+    comment: "Ungefährer EC der gemischten Versuchsnährlösung. dS/m = mS/cm."
+  - crop: "Ipomoea aquatica"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 21
+    max: 21
+    unit: "Tage"
+    original:
+      min: 3
+      max: 3
+      unit: "Wochen"
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "lk_src_cornell_water_spinach"
+    where: "Section 2.2.2, p.7"
+    quote: "3 weeks after transplanting"
+    confidence: "medium"
+    comment: "Wuchsperiode nach Umsetzen der zuvor angezogenen Sämlinge, ×7."
+  - crop: "Physalis peruviana"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 90
+    max: 120
+    unit: "Tage"
+    original:
+      min: 90
+      max: 120
+      unit: "Tage"
+    basis: null
+    stage: "flowering_fruiting"
+    system: "field"
+    source: "lk_src_cornell_physalis"
+    where: "Introduction"
+    quote: "90 – 120 days from transplanting"
+    confidence: "high"
+    comment: "Von Auspflanzen bis reife Früchte, gemäß Anbaubericht für gemäßigte Klimazonen."
+  - crop: "Raphanus sativus"
+    variety: null
+    quantity: "ppfd"
+    min: 150
+    max: 150
+    unit: "µmol/m²/s"
+    original:
+      min: 150
+      max: 150
+      unit: "µmol/m²/s"
+    basis: null
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_radish_hefl"
+    where: "Abstract"
+    quote: "150 µmol m^{-2} s^{-1}"
+    confidence: "medium"
+    comment: "Schnellstes Wachstum unter den untersuchten Lichtbehandlungen, gemeinsam mit Dauerlicht. Keine universelle Empfehlung."
+  - crop: "Raphanus sativus"
+    variety: null
+    quantity: "photoperiod"
+    min: 24
+    max: 24
+    unit: "h"
+    original:
+      min: 24
+      max: 24
+      unit: "h"
+    basis: null
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_radish_hefl"
+    where: "Abstract"
+    quote: "24-h irradiation"
+    confidence: "medium"
+    comment: "Dauerlicht im Versuch."
+  - crop: "Raphanus sativus"
+    variety: null
+    quantity: "dark_period"
+    min: 0
+    max: 0
+    unit: "h"
+    original:
+      min: 24
+      max: 24
+      unit: "h Licht/Tag"
+    basis: null
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_radish_hefl"
+    where: "Abstract"
+    quote: "24-h irradiation"
+    confidence: "medium"
+    comment: "24 −24 =0 h, aus ausdrücklich angegebenem Dauerlicht."
+  - crop: "Raphanus sativus"
+    variety: null
+    quantity: "dli"
+    min: 12.96
+    max: 12.96
+    unit: "mol/m²/d"
+    original:
+      min: 150
+      max: 150
+      unit: "µmol/m²/s bei 24 h/Tag"
+    basis: null
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_radish_hefl"
+    where: "Abstract, PPFD and continuous irradiation"
+    quote: "150 µmol m^{-2} s^{-1} and 24-h irradiation"
+    confidence: "medium"
+    comment: "Berechnet 150 ×24 ×3600 /1000000. Versuchs-Lichtsumme."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 3
+    max: 3
+    unit: "mol/m²/d"
+    original:
+      min: 3
+      max: 3
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Experiment, DLI treatments"
+    quote: "3"
+    confidence: "high"
+    comment: "Einzelne geprüfte DLI-Stufe für Mizuna-Microgreens. Nicht als Bereichsoptimum für ausgewachsenen Mizuna verwenden."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 6
+    max: 6
+    unit: "mol/m²/d"
+    original:
+      min: 6
+      max: 6
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Experiment, DLI treatments"
+    quote: "6"
+    confidence: "high"
+    comment: "Einzelne geprüfte DLI-Stufe für Mizuna-Microgreens. Nicht als Bereichsoptimum für ausgewachsenen Mizuna verwenden."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 9
+    max: 9
+    unit: "mol/m²/d"
+    original:
+      min: 9
+      max: 9
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Experiment, DLI treatments"
+    quote: "9"
+    confidence: "high"
+    comment: "Einzelne geprüfte DLI-Stufe für Mizuna-Microgreens. Nicht als Bereichsoptimum für ausgewachsenen Mizuna verwenden."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 12
+    max: 12
+    unit: "mol/m²/d"
+    original:
+      min: 12
+      max: 12
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Experiment, DLI treatments"
+    quote: "12"
+    confidence: "high"
+    comment: "Einzelne geprüfte DLI-Stufe für Mizuna-Microgreens. Nicht als Bereichsoptimum für ausgewachsenen Mizuna verwenden."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "photoperiod"
+    min: 14
+    max: 14
+    unit: "h"
+    original:
+      min: 14
+      max: 14
+      unit: "h"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Experiment, growth chambers"
+    quote: "14 hour photoperiod"
+    confidence: "high"
+    comment: null
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "nutrient_N"
+    min: 150
+    max: 150
+    unit: "mg/L"
+    original:
+      min: 150
+      max: 150
+      unit: "ppm N"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Experiment, subirrigation"
+    quote: "150 ppm N"
+    confidence: "medium"
+    comment: "Verdünnte wässrige Düngerlösung, ppm als mg/L interpretiert."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 21
+    unit: "Tage"
+    original:
+      min: 7
+      max: 21
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "lk_src_usu_dill"
+    where: "Planting and Spacing"
+    quote: "7-21 days"
+    confidence: "high"
+    comment: null
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "succession_interval"
+    min: 28
+    max: 42
+    unit: "Tage"
+    original:
+      min: 4
+      max: 6
+      unit: "Wochen"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_usu_dill"
+    where: "Planting and Spacing"
+    quote: "4 to 6 weeks"
+    confidence: "medium"
+    comment: "Folgesaat, Wochen ×7."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.2286
+    max: 0.2286
+    unit: "m"
+    original:
+      min: 9
+      max: 9
+      unit: "in"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_usu_dill"
+    where: "Planting and Spacing"
+    quote: "9 inches"
+    confidence: "medium"
+    comment: "Abstand nach Vereinzeln innerhalb der Reihe, in ×0.0254."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 42
+    max: 42
+    unit: "Tage"
+    original:
+      min: 6
+      max: 6
+      unit: "Wochen"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_usu_dill"
+    where: "Summary"
+    quote: "6 weeks"
+    confidence: "medium"
+    comment: "Ungefährer Erntebeginn ab Aussaat. FAQ derselben Seite nennt 6–8 Wochen; beide Angaben beibehalten."
+  - crop: "Anethum graveolens"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 42
+    max: 56
+    unit: "Tage"
+    original:
+      min: 6
+      max: 8
+      unit: "Wochen"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_usu_dill"
+    where: "FAQ"
+    quote: "6–8 weeks after sowing"
+    confidence: "medium"
+    comment: "Allgemeiner Erntebeginn ab Aussaat. Summary nennt ungefähr 6 Wochen."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "germination_days"
+    min: 21
+    max: 21
+    unit: "Tage"
+    original:
+      min: 21
+      max: 21
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "lk_src_usu_coriander"
+    where: "Plants"
+    quote: "about 21 days"
+    confidence: "high"
+    comment: "Ungefährer Wert."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "propagation_duration"
+    min: 28
+    max: 42
+    unit: "Tage"
+    original:
+      min: 4
+      max: 6
+      unit: "Wochen"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_usu_coriander"
+    where: "Plants"
+    quote: "4-6 weeks before transplanting"
+    confidence: "medium"
+    comment: "Indoor-Anzucht vor Auspflanzen, Wochen ×7."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.0508
+    max: 0.0508
+    unit: "m"
+    original:
+      min: 2
+      max: 2
+      unit: "in"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_usu_coriander"
+    where: "Planting and Spacing"
+    quote: "2 inches apart"
+    confidence: "medium"
+    comment: "Blattnutzung, Abstand innerhalb der Reihe. in ×0.0254."
+  - crop: "Valerianella locusta"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 10
+    max: 15
+    unit: "°C"
+    original:
+      min: 10
+      max: 15
+      unit: "°C"
+    basis: null
+    stage: "seedling"
+    system: "soil"
+    source: "lk_src_bingenheim_feldsalat"
+    where: "Aussaat und Anbau"
+    quote: "10-15 °C"
+    confidence: "medium"
+    comment: null
+  - crop: "Phaseolus vulgaris"
+    variety: null
+    quantity: "ec"
+    min: 1.8
+    max: 2.5
+    unit: "mS/cm"
+    original:
+      min: 1.8
+      max: 2.5
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "lk_src_bluelab_ec"
+    where: "Ideal EC Ranges, Beans"
+    quote: "1.8 – 2.5"
+    confidence: "medium"
+    comment: "Hersteller-Richtwert für Nährlösungs-EC, kein dokumentierter artspezifischer Optimierungsversuch. Einheit im\
+      \ Abschnitt Electrical Conductivity (EC)."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "ec"
+    min: 1.4
+    max: 2.4
+    unit: "mS/cm"
+    original:
+      min: 1.4
+      max: 2.4
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "lk_src_bluelab_ec"
+    where: "Ideal EC Ranges, Broccoli"
+    quote: "1.4 – 2.4"
+    confidence: "medium"
+    comment: "Hersteller-Richtwert für Nährlösungs-EC, kein dokumentierter artspezifischer Optimierungsversuch. Einheit im\
+      \ Abschnitt Electrical Conductivity (EC)."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "ec"
+    min: 1.5
+    max: 2.4
+    unit: "mS/cm"
+    original:
+      min: 1.5
+      max: 2.4
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "lk_src_bluelab_ec"
+    where: "Ideal EC Ranges, Celery"
+    quote: "1.5 – 2.4"
+    confidence: "medium"
+    comment: "Hersteller-Richtwert für Nährlösungs-EC, kein dokumentierter artspezifischer Optimierungsversuch. Einheit im\
+      \ Abschnitt Electrical Conductivity (EC)."
+  - crop: "Cucumis sativus"
+    variety: null
+    quantity: "ec"
+    min: 1.6
+    max: 2.4
+    unit: "mS/cm"
+    original:
+      min: 1.6
+      max: 2.4
+      unit: "mS/cm"
+    basis: "total"
+    stage: null
+    system: null
+    source: "lk_src_bluelab_ec"
+    where: "Ideal EC Ranges, Cucumber"
+    quote: "1.6 – 2.4"
+    confidence: "medium"
+    comment: "Hersteller-Richtwert für Nährlösungs-EC, kein dokumentierter artspezifischer Optimierungsversuch. Einheit im\
+      \ Abschnitt Electrical Conductivity (EC)."
+  - crop: "Solanum lycopersicum"
+    variety: "Climstar Truss"
+    quantity: "plants_per_slot"
+    min: 2
+    max: 2
+    unit: "Pflanzen/Platz"
+    original:
+      min: 2
+      max: 2
+      unit: "Pflanzen/Platz"
+    basis: null
+    stage: "whole_crop"
+    system: "dutch_bucket"
+    source: "lk_src_auburn_dutch_bucket"
+    where: "Materials and Methods, Climstar Truss Tomatoes"
+    quote: "two per bucket"
+    confidence: "high"
+    comment: "Platz bedeutet hier ein 11-L-Dutch-Bucket mit Perlit. Kein Beleg für zwei Pflanzen je Netztopf oder Turmöffnung.\
+      \ Aquaponischer Versuch."
+  - crop: "Origanum vulgare"
+    variety: null
+    quantity: "vpd"
+    min: 0.3
+    max: 0.3
+    unit: "kPa"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "kPa"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97; Methods p.101"
+    quote: "0.3 kPa"
+    confidence: "high"
+    comment: "Versuchs-Sollwert bei der Stecklingsbewurzelung, kein Optimum für ausgewachsene Bestände."
+  - crop: "Origanum vulgare"
+    variety: null
+    quantity: "dli"
+    min: 5
+    max: 5
+    unit: "mol/m²/d"
+    original:
+      min: 5
+      max: 5
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97, callusing"
+    quote: "≈5 mol∙m–2∙d–1"
+    confidence: "high"
+    comment: "Ungefährer DLI während der fünftägigen Kallusbildungsphase, keine Ganzkulturempfehlung."
+  - crop: "Salvia rosmarinus"
+    variety: "Arp"
+    quantity: "vpd"
+    min: 0.3
+    max: 0.3
+    unit: "kPa"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "kPa"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97; Methods p.101"
+    quote: "0.3 kPa"
+    confidence: "high"
+    comment: "Versuchs-Sollwert bei der Stecklingsbewurzelung, kein Optimum für ausgewachsene Bestände."
+  - crop: "Salvia rosmarinus"
+    variety: "Arp"
+    quantity: "dli"
+    min: 5
+    max: 5
+    unit: "mol/m²/d"
+    original:
+      min: 5
+      max: 5
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97, callusing"
+    quote: "≈5 mol∙m–2∙d–1"
+    confidence: "high"
+    comment: "Ungefährer DLI während der fünftägigen Kallusbildungsphase, keine Ganzkulturempfehlung."
+  - crop: "Salvia officinalis"
+    variety: "Extrakta"
+    quantity: "vpd"
+    min: 0.3
+    max: 0.3
+    unit: "kPa"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "kPa"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97; Methods p.101"
+    quote: "0.3 kPa"
+    confidence: "high"
+    comment: "Versuchs-Sollwert bei der Stecklingsbewurzelung, kein Optimum für ausgewachsene Bestände."
+  - crop: "Mentha spicata"
+    variety: "Spanish"
+    quantity: "vpd"
+    min: 0.3
+    max: 0.3
+    unit: "kPa"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "kPa"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97; Methods p.101"
+    quote: "0.3 kPa"
+    confidence: "high"
+    comment: "Versuchs-Sollwert bei der Stecklingsbewurzelung, kein Optimum für ausgewachsene Bestände."
+  - crop: "Mentha spicata"
+    variety: "Spanish"
+    quantity: "dli"
+    min: 5
+    max: 5
+    unit: "mol/m²/d"
+    original:
+      min: 5
+      max: 5
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97, callusing"
+    quote: "≈5 mol∙m–2∙d–1"
+    confidence: "high"
+    comment: "Ungefährer DLI während der fünftägigen Kallusbildungsphase, keine Ganzkulturempfehlung."
+  - crop: "Thymus vulgaris"
+    variety: "German Winter"
+    quantity: "vpd"
+    min: 0.3
+    max: 0.3
+    unit: "kPa"
+    original:
+      min: 0.3
+      max: 0.3
+      unit: "kPa"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97; Methods p.101"
+    quote: "0.3 kPa"
+    confidence: "high"
+    comment: "Versuchs-Sollwert bei der Stecklingsbewurzelung, kein Optimum für ausgewachsene Bestände."
+  - crop: "Thymus vulgaris"
+    variety: "German Winter"
+    quantity: "dli"
+    min: 5
+    max: 5
+    unit: "mol/m²/d"
+    original:
+      min: 5
+      max: 5
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_msu_herb_cuttings"
+    where: "Section IV, Abstract p.97, callusing"
+    quote: "≈5 mol∙m–2∙d–1"
+    confidence: "high"
+    comment: "Ungefährer DLI während der fünftägigen Kallusbildungsphase, keine Ganzkulturempfehlung."
+  - crop: "Origanum vulgare"
+    variety: "var. hirtum"
+    quantity: "dli"
+    min: 10
+    max: 12
+    unit: "mol/m²/d"
+    original:
+      min: 10
+      max: 12
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_agris_herb_dli"
+    where: "Abstract, Schlussfolgerung"
+    quote: "10 to 12 mol·m−2·d−1"
+    confidence: "medium"
+    comment: "Autorenempfehlung für vegetative Kräutervermehrung aus dem auf AGRIS vollständig geöffneten Abstract. Kein DLI\
+      \ für erntefertige Bestände."
+  - crop: "Salvia rosmarinus"
+    variety: "Arp"
+    quantity: "dli"
+    min: 10
+    max: 12
+    unit: "mol/m²/d"
+    original:
+      min: 10
+      max: 12
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_agris_herb_dli"
+    where: "Abstract, Schlussfolgerung"
+    quote: "10 to 12 mol·m−2·d−1"
+    confidence: "medium"
+    comment: "Autorenempfehlung für vegetative Kräutervermehrung aus dem auf AGRIS vollständig geöffneten Abstract. Kein DLI\
+      \ für erntefertige Bestände."
+  - crop: "Mentha spicata"
+    variety: "Spanish"
+    quantity: "dli"
+    min: 10
+    max: 12
+    unit: "mol/m²/d"
+    original:
+      min: 10
+      max: 12
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_agris_herb_dli"
+    where: "Abstract, Schlussfolgerung"
+    quote: "10 to 12 mol·m−2·d−1"
+    confidence: "medium"
+    comment: "Autorenempfehlung für vegetative Kräutervermehrung aus dem auf AGRIS vollständig geöffneten Abstract. Kein DLI\
+      \ für erntefertige Bestände."
+  - crop: "Thymus vulgaris"
+    variety: "German Winter"
+    quantity: "dli"
+    min: 10
+    max: 12
+    unit: "mol/m²/d"
+    original:
+      min: 10
+      max: 12
+      unit: "mol/m²/d"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_agris_herb_dli"
+    where: "Abstract, Schlussfolgerung"
+    quote: "10 to 12 mol·m−2·d−1"
+    confidence: "medium"
+    comment: "Autorenempfehlung für vegetative Kräutervermehrung aus dem auf AGRIS vollständig geöffneten Abstract. Kein DLI\
+      \ für erntefertige Bestände."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 10.5
+    max: 10.5
+    unit: "Tage"
+    original:
+      min: 10.5
+      max: 10.5
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "lk_src_egro_microgreens"
+    where: "Days to Harvest, p.4"
+    quote: "10.5 days for mizuna"
+    confidence: "medium"
+    comment: "Ungefährer Erntebeginn ab Saat bei der niedrigsten DLI-Stufe 3 mol/m²/d; nur Microgreens."
+  - crop: "Allium schoenoprasum"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 70
+    max: 100
+    unit: "Tage"
+    original:
+      min: 70
+      max: 100
+      unit: "Tage"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_fao_notes_6"
+    where: "Notes, Growing period"
+    quote: "70-100 days from planting"
+    confidence: "medium"
+    comment: "Ab Pflanzung, nicht ab Saat; Quelle definiert Pflanzmaterial und Anzuchtdauer nicht."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 35
+    max: 35
+    unit: "Tage"
+    original:
+      min: 35
+      max: 35
+      unit: "Tage"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_fao_notes_14"
+    where: "Notes, Growing period"
+    quote: "35 days from sowing"
+    confidence: "medium"
+    comment: "Ungefährer Beginn der Blatternte ab Saat."
+  - crop: "Coriandrum sativum"
+    variety: null
+    quantity: "germination_days"
+    min: 15
+    max: 20
+    unit: "Tage"
+    original:
+      min: 15
+      max: 20
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_notes_14"
+    where: "Notes, Growing period"
+    quote: "15-20 days from sowing to sprouting"
+    confidence: "medium"
+    comment: null
+  - crop: "Petroselinum crispum"
+    variety: null
+    quantity: "germination_days"
+    min: 30
+    max: 40
+    unit: "Tage"
+    original:
+      min: 30
+      max: 40
+      unit: "Tage"
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "lk_src_fao_notes_25"
+    where: "Notes, Growing period"
+    quote: "30-40 days"
+    confidence: "medium"
+    comment: null
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 40
+    max: 55
+    unit: "Tage"
+    original:
+      min: 40
+      max: 55
+      unit: "Tage"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_fao_notes_21"
+    where: "Notes, Growing period"
+    quote: "40-55 days"
+    confidence: "medium"
+    comment: "Ab Pflanzung geteilter Wurzelstöcke, nicht ab Saat."
+  - crop: "Mentha spicata"
+    variety: "var. crispa"
+    quantity: "harvest_begin_day"
+    min: 40
+    max: 55
+    unit: "Tage"
+    original:
+      min: 40
+      max: 55
+      unit: "Tage"
+    basis: null
+    stage: "vegetative"
+    system: "field"
+    source: "lk_src_fao_notes_22"
+    where: "Notes, Growing period"
+    quote: "40-55 days"
+    confidence: "medium"
+    comment: "Ab Pflanzung geteilter Wurzelstöcke, nicht ab Saat."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "productive_years"
+    min: 2
+    max: 3
+    unit: "Jahre"
+    original:
+      min: 2
+      max: 3
+      unit: "Jahre"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_fao_notes_21"
+    where: "Notes, Growing period"
+    quote: "2, or, rarely 3 years"
+    confidence: "medium"
+    comment: "Wirtschaftliche Standdauer, drittes Jahr ausdrücklich selten."
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "plant_height"
+    min: 0.3
+    max: 1
+    unit: "m"
+    original:
+      min: 0.3
+      max: 1
+      unit: "m"
+    basis: null
+    stage: null
+    system: null
+    source: "lk_src_fao_notes_21"
+    where: "Notes, Brief description"
+    quote: "0.3-1 m"
+    confidence: "medium"
+    comment: null
+  - crop: "Mentha × piperita"
+    variety: null
+    quantity: "yield_per_area"
+    min: 1.2
+    max: 2.0
+    unit: "kg/m²"
+    original:
+      min: 12
+      max: 20
+      unit: "t/ha"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_fao_notes_21"
+    where: "Notes, Further information"
+    quote: "12-20 t/ha"
+    confidence: "medium"
+    comment: "Durchschnittlicher Jahresertrag frisches Kraut laut Sekundärquelle, kein selbst gebildeter Mittelwert; t/ha\
+      \ ×0.1."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "yield_per_area"
+    min: 0.4
+    max: 2.0
+    unit: "kg/m²"
+    original:
+      min: 4
+      max: 20
+      unit: "t/ha"
+    basis: null
+    stage: null
+    system: "field"
+    source: "lk_src_fao_notes_40"
+    where: "Notes, Further information"
+    quote: "4-20 t/ha"
+    confidence: "medium"
+    comment: "Blatt- und Kopfertrag, unspezifischer Anbaukontext. t/ha ×0.1."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 25
+    max: 35
+    unit: "°C"
+    original:
+      min: 25
+      max: 35
+      unit: "°C"
+    basis: null
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_fao_notes_30"
+    where: "Notes, Further information"
+    quote: "25-35°C"
+    confidence: "medium"
+    comment: "Allgemeine Kulturangabe mit tropischem Bezug, kein Heizsollwert für Berlin."
+  - crop: "Solanum melongena"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 20
+    max: 27
+    unit: "°C"
+    original:
+      min: 20
+      max: 27
+      unit: "°C"
+    basis: null
+    stage: "whole_crop"
+    system: null
+    source: "lk_src_fao_notes_30"
+    where: "Notes, Further information"
+    quote: "20-27°C"
+    confidence: "medium"
+    comment: "Allgemeine Kulturangabe mit tropischem Bezug."
+traits:
+  - crop: "Ocimum basilicum"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Solanum lycopersicum"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Capsicum annuum"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Cucumis sativus"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Phaseolus vulgaris"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Solanum melongena"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Cucurbita pepo"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Cucumis melo"
+    trait: "frost_sensitivity"
+    value: "Frostempfindlich. Die Quelle meldet Schäden im Bereich von 31–32 °F, spezifiziert aber keinen Grad schwerer Schädigung\
+      \ und keine schadensfreie Untergrenze."
+    source: "lk_src_ncsu_frost"
+    quote: "damaged at 31-32° F"
+  - crop: "Allium cepa"
+    trait: "frost_sensitivity"
+    value: "Bundzwiebel im kalten Folientunnel. Angegebene Frosthärte unter -12° Celsius. Schadensfreiheit, Stadium und Dauer\
+      \ sind nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "unter -12° Celsius"
+  - crop: "Allium fistulosum"
+    trait: "frost_sensitivity"
+    value: "Bundzwiebel im kalten Folientunnel. Angegebene Frosthärte unter -12° Celsius. Schadensfreiheit, Stadium und Dauer\
+      \ sind nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "unter -12° Celsius"
+  - crop: "Petroselinum crispum"
+    trait: "frost_sensitivity"
+    value: "Petersilie im kalten Folientunnel. Angegebene Frosthärte unter -12° Celsius. Schadensfreiheit, Stadium und Dauer\
+      \ sind nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "unter -12° Celsius"
+  - crop: "Spinacia oleracea"
+    trait: "frost_sensitivity"
+    value: "Spinat im kalten Folientunnel. Angegebene Frosthärte unter -12° Celsius. Schadensfreiheit, Stadium und Dauer sind\
+      \ nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "unter -12° Celsius"
+  - crop: "Beta vulgaris subsp. vulgaris"
+    trait: "frost_sensitivity"
+    value: "Mangold im kalten Folientunnel. Angegebene Frosthärte bis -5° Celsius. Schadensfreiheit, Stadium und Dauer sind\
+      \ nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "bis -5° Celsius"
+  - crop: "Raphanus sativus"
+    trait: "frost_sensitivity"
+    value: "Radieschen im kalten Folientunnel. Angegebene Frosthärte bis -5° Celsius. Schadensfreiheit, Stadium und Dauer\
+      \ sind nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "bis -5° Celsius"
+  - crop: "Brassica rapa subsp. chinensis"
+    trait: "frost_sensitivity"
+    value: "Pak Choi im kalten Folientunnel. Angegebene Frosthärte - 8° bis -10° Celsius. Schadensfreiheit, Stadium und Dauer\
+      \ sind nicht definiert. Deshalb keine exakte schadensfreie Lufttemperatur daraus abgeleitet."
+    source: "lk_src_lk_ooe_winter"
+    quote: "- 8° bis -10° Celsius"
+  - crop: "Allium fistulosum"
+    trait: "frost_sensitivity"
+    value: "Schnittzwiebel-Anbauform unterscheidet sich von Bundzwiebel. Die Quelle nennt eine Frosthärte von −8 bis −10 °C,\
+      \ ohne Schadensdefinition oder Dauer."
+    source: "lk_src_lk_ooe_winter"
+    quote: "-8° bis -10° Celsius"
+  - crop: "Brassica rapa var. nipposinica"
+    trait: "frost_sensitivity"
+    value: "Für Mizuna ist Frosthärte bis −15 °C genannt. Der Text liefert keine explizite Schadensbonitur, Dauer oder Unterscheidung\
+      \ Luft-/Gewebetemperatur."
+    source: "lk_src_mizuna_university"
+    quote: "mizuna to -15 °C"
+  - crop: "Capsicum chinense"
+    trait: "plant_out_rule"
+    value: "RHS gibt für Chilis allgemein mindestens 12 °C nachts beim Auspflanzen an. Ohne explizite Artzuordnung bleibt\
+      \ die artspezifische Zahl für Capsicum chinense offen."
+    source: "lk_src_rhs_chilli"
+    quote: "at least 12°C"
+  - crop: "Mentha × piperita"
+    trait: "propagation"
+    value: "Vegetativ durch bewurzelte Kopfstecklinge oder geteilte Stolonen vermehren."
+    source: "lk_src_lfl_peppermint"
+    quote: "generative Vermehrung der Pfefferminze nicht möglich"
+  - crop: "Mentha × piperita"
+    trait: "life_cycle"
+    value: "Mehrjährige, ausläufertreibende Staude."
+    source: "lk_src_lfl_peppermint"
+    quote: "frostharte, ausdauernde Staude"
+  - crop: "Mentha × piperita"
+    trait: "growing_system_suitable"
+    value: "Floßsystem in einem Gewächshaus durch die Studie belegt. Belüftung und Entwicklung von EC und pH beachten."
+    source: "lk_src_peppermint_float"
+    quote: "floating hydroponic system"
+  - crop: "Mentha × piperita"
+    trait: "plant_out_rule"
+    value: "Bewurzelte Jungpflanzen vor dem Auspflanzen kühl, luftig und frostfrei abhärten."
+    source: "lk_src_lfl_peppermint"
+    quote: "frostfreien Abhärtungsphase"
+  - crop: "Fragaria × ananassa"
+    trait: "frost_sensitivity"
+    value: "Ruhepflanzen können laut Quelle −15 bis −20 °C überleben; Blüten können bereits bei −0.5 bis −3 °C ausfallen.\
+      \ Überleben ist nicht Schadensfreiheit; Dauer fehlt."
+    source: "lk_src_fao_notes_3"
+    quote: "resting plants may survive -15°C to -20°C"
+  - crop: "Anethum graveolens"
+    trait: "frost_sensitivity"
+    value: "Jungpflanzen vertragen laut Quelle späte Frühjahrsfröste ohne Schaden, aber es ist keine Temperatur genannt."
+    source: "lk_src_fao_notes_7"
+    quote: "Young plants bear the late spring frosts without any damage."
+  - crop: "Coriandrum sativum"
+    trait: "frost_sensitivity"
+    value: "Keimende Pflanzen tolerieren laut Beschreibung −10 °C; Rosetten mit vier bis sechs Blättern überleben −18 °C.\
+      \ Kein Schadensfreiheitsnachweis und keine Dauer. Widerspruch zur tabellarischen Frühwachstums-Letaltemperatur."
+    source: "lk_src_fao_notes_14"
+    quote: "The germinating plant can tolerate -10°C"
+  - crop: "Fragaria vesca"
+    trait: "frost_sensitivity"
+    value: "Blüten sind frostempfindlich. Eine genaue Lufttemperatur ist in dieser Beschreibung nicht genannt."
+    source: "lk_src_fao_notes_18"
+    quote: "Blossoms are killed by frost"
+  - crop: "Mentha × piperita"
+    trait: "frost_sensitivity"
+    value: "Junge Triebe können laut Beschreibung −8 °C tolerieren. Unterirdische Stolonen überleben mit Schneedecke wesentlich\
+      \ tiefere Temperaturen; das ist kein Beleg für schadensfreie Lufttemperaturen im Hydroponiksystem."
+    source: "lk_src_fao_notes_21"
+    quote: "Young shoots may tolerate -8°C."
+  - crop: "Salvia officinalis"
+    trait: "frost_sensitivity"
+    value: "Im Winter können −10 bis −15 °C bei mehr als fünf bis sechs Tagen nicht mehr toleriert werden. Schadensgrad und\
+      \ genauer Letalendpunkt bleiben unbestimmt."
+    source: "lk_src_fao_notes_28"
+    quote: "May not tolerate -10 to -15°C for more than 5-6 days in the winter."
+  - crop: "Pisum sativum"
+    trait: "frost_sensitivity"
+    value: "Vegetative Pflanzen können laut Beschreibung −2 °C überstehen; Frost in der Blüte kann starke Hülsenverluste verursachen.\
+      \ Widerspricht der Gleichsetzung des tabellarischen −2-°C-Werts mit einem eindeutigen Letalwert."
+    source: "lk_src_fao_notes_36"
+    quote: "The plant may withstand -2°C in the vegetative stage"
+gaps:
+  - crop: "Lactuca sativa"
+    quantities:
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "piece_weight"
+  - crop: "Ocimum basilicum"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Solanum lycopersicum"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Fragaria × ananassa"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Allium cepa"
+    quantities:
+      - "ph"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_B"
+      - "plant_out_night_min"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "plants_per_slot"
+      - "harvest_months_field"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Allium fistulosum"
+    quantities:
+      - "ph"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_B"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "plant_out_night_min"
+      - "humidity"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "plants_per_slot"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Allium schoenoprasum"
+    quantities:
+      - "ph"
+      - "plant_out_night_min"
+      - "plant_spacing"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Anethum graveolens"
+    quantities:
+      - "photoperiod"
+      - "plant_out_night_min"
+      - "plants_per_m2"
+      - "seeds_per_cell"
+      - "frost_tolerance_min"
+  - crop: "Beta vulgaris subsp. vulgaris"
+    quantities:
+      - "plant_out_night_min"
+      - "propagation_duration"
+      - "frost_kill_temperature"
+  - crop: "Brassica juncea"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Brassica oleracea var. sabellica"
+    quantities:
+      - "ec"
+      - "ph"
+      - "plant_out_night_min"
+      - "transplant_to_harvest"
+      - "plant_spacing"
+      - "frost_kill_temperature"
+  - crop: "Brassica rapa subsp. chinensis"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Capsicum annuum"
+    quantities:
+      - "ph"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_spacing"
+      - "plants_per_slot"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Capsicum chinense"
+    quantities:
+      - "ph"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_optimum"
+      - "humidity"
+      - "propagation_duration"
+      - "plant_spacing"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Coriandrum sativum"
+    quantities:
+      - "plant_out_night_min"
+      - "plants_per_m2"
+      - "frost_tolerance_min"
+  - crop: "Cucumis sativus"
+    quantities:
+      - "ph"
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Diplotaxis tenuifolia"
+    quantities:
+      - "plant_out_night_min"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "germination_days"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Eruca vesicaria subsp. sativa"
+    quantities:
+      - "plant_out_night_min"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Fragaria vesca"
+    quantities:
+      - "ec"
+      - "ph"
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Lepidium sativum"
+    quantities:
+      - "plant_out_night_min"
+      - "germination_temperature_optimum"
+      - "harvest_months_greenhouse"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Melissa officinalis"
+    quantities:
+      - "ppfd"
+      - "plant_out_night_min"
+      - "humidity"
+      - "productive_years"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Mentha × piperita"
+    quantities:
+      - "nutrient_N"
+      - "ppfd"
+      - "air_temperature_min_growth"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "germination_days"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+      - "frost_tolerance_min"
+  - crop: "Mentha spicata"
+    quantities:
+      - "plant_out_night_min"
+      - "germination_days"
+      - "regrowth_interval"
+      - "frost_tolerance_min"
+  - crop: "Origanum majorana"
+    quantities:
+      - "plant_out_night_min"
+      - "regrowth_interval"
+      - "frost_tolerance_min"
+  - crop: "Origanum vulgare"
+    quantities:
+      - "plant_out_night_min"
+      - "regrowth_interval"
+      - "frost_tolerance_min"
+  - crop: "Petroselinum crispum"
+    quantities:
+      - "plant_out_night_min"
+      - "plants_per_m2"
+      - "frost_tolerance_min"
+  - crop: "Phaseolus vulgaris"
+    quantities:
+      - "ph"
+      - "plant_out_night_min"
+      - "plant_height"
+      - "frost_tolerance_min"
+  - crop: "Raphanus sativus"
+    quantities:
+      - "plant_out_night_min"
+      - "humidity"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Salvia officinalis"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Salvia rosmarinus"
+    quantities:
+      - "plant_out_night_min"
+      - "propagation_duration"
+      - "harvest_begin_day"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Solanum melongena"
+    quantities:
+      - "ec"
+      - "ph"
+      - "plant_out_night_min"
+      - "plants_per_slot"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Spinacia oleracea"
+    quantities:
+      - "plant_out_night_min"
+      - "succession_interval"
+      - "per_capita_consumption"
+  - crop: "Thymus vulgaris"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Valerianella locusta"
+    quantities:
+      - "ec"
+      - "ph"
+      - "plant_out_night_min"
+      - "germination_temperature_min"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "seeds_per_cell"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Cucurbita pepo"
+    quantities:
+      - "ec"
+      - "ph"
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Cucumis melo"
+    quantities:
+      - "nutrient_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_spacing"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Pisum sativum"
+    quantities:
+      - "plant_out_night_min"
+      - "germination_temperature_min"
+  - crop: "Brassica oleracea var. gongylodes"
+    quantities:
+      - "plant_out_night_min"
+      - "seeds_per_cell"
+      - "harvest_months_field"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Brassica rapa var. nipposinica"
+    quantities:
+      - "ppfd"
+      - "plant_out_night_min"
+      - "vpd"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Brassica rapa subsp. narinosa"
+    quantities:
+      - "ec"
+      - "ph"
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Cichorium endivia"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+  - crop: "Apium graveolens var. dulce"
+    quantities:
+      - "ph"
+      - "plant_out_night_min"
+      - "plant_spacing"
+      - "plant_height"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Anthriscus cerefolium"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Nasturtium officinale"
+    quantities:
+      - "nutrient_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "photoperiod"
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Physalis peruviana"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+  - crop: "Zingiber officinale"
+    quantities:
+      - "plant_out_night_min"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Ipomoea aquatica"
+    quantities:
+      - "plant_out_night_min"
+      - "yield_per_plant"
+      - "frost_tolerance_min"
+      - "frost_kill_temperature"
+  - crop: "Brassica oleracea var. italica"
+    quantities:
+      - "ph"
+report: |
+  Diese Nachrecherche enthält 223 numerische Datensätze, 29 Merkmale und 69 Quellen für 48 angefragte Kulturen. Die Lückenliste führt 271 noch nicht ausreichend belegte Kultur-Größe-Kombinationen aus Teil A, B und C auf. Sie ist auf diesen Lauf bezogen, keine Aussage darüber, welche weiteren Werte die fünf früheren Dateien enthalten. Alle angefragten Kulturen bleiben im Kulturverzeichnis; es werden keine zusätzlichen Kulturen vorgeschlagen. Aus Teil A liegen schadensbezogene Frostschwellen nur für Salat, Spinat, Grünkohl, Mangold und Erbse vor. Für die übrigen Kulturen sind fehlende genaue Lufttemperaturen ausdrücklich offen. Qualitative Frosthärte, Überleben von Rhizomen unter Schnee und USDA-Winterhärtezonen wurden nicht als schadensfreie Lufttemperaturen behandelt.
+
+  Die NC-State-Frostschwellen betreffen vollständig abgehärtete Pflanzen und beruhen auf praktischer Erfahrung; Sorten und Einwirkungsdauer sind nicht vollständig dokumentiert. FAO-EcoCrop führt Letaltemperaturen in Ruhe und früher Wachstumsphase ohne Versuchsprotokoll. Einige zugehörige Kulturbeschreibungen sprechen dagegen von Toleranz: besonders Koriander, Pfefferminze und Erbse. Diese internen Bedeutungswidersprüche sind markiert; die Tabellenwerte sind keine gesicherten Schaltpunkte für die Gewächshaussteuerung. Eine kurze Frostnacht, langdauernder Frost, Blütenschäden und das Überleben etablierter Pflanzen sind nicht gleichgesetzt. Feld- und Bodendaten sind wegen fehlender Wurzelisolierung nicht automatisch auf NFT, Türme, DWC oder Kratky übertragbar.
+
+  Bei Pfefferminze sind der EC-Versuch mit 1.4 mS/cm und die Floßstudie mit anfänglich 3.5 mS/cm unterschiedliche Kontexte. Die später beobachteten 5.8 mS/cm sind keine Empfehlung. Die Floßstudie nennt 24 Tage in den Methoden und 25 im Abstract; beide Angaben bleiben erhalten. Die LfL-Kulturanleitung beschreibt Feldanbau und vegetative Vermehrung, nicht die Saat einer sortenechten Hybride. Unpassende oder nicht belegte Größen wie Saatkeimung bleiben in gaps. Weitere Widersprüche bei Keimdauer, EC und Temperaturbereichen sind quellenweise erhalten. Versuchssollwerte, beobachtete Werte, publizierte Mittelwerte und Anbauempfehlungen werden in comment unterschieden; es wurden keine eigenen Mittelwerte oder Kurvenablesungen erzeugt.
+
+  Boden-pH ist mit basis soil gekennzeichnet und schließt eine fehlende Nährlösungs-pH-Angabe nicht. Der Grünkohlversuch nennt Red Russian und Brassica oleracea, bestätigt jedoch var. sabellica nicht; seine Zahlen wurden deshalb ausgeschlossen und die entsprechenden artspezifischen Lücken bleiben offen. Microgreen- und Stecklingsdaten gelten nur für die angegebene Jungpflanzenphase. Pflanzen je Dutch Bucket, Samen je Anzuchtzelle und Einzelpflanzen je Quadratmeter sind getrennt. Erntemonate beziehen sich auf die Quelle und das jeweilige Kulturjahr; aus einzelnen Schnittmonaten wird keine kontinuierliche Ernte oder Berliner Saison abgeleitet.
+
+  Umrechnungen sind im jeweiligen Datensatz dokumentiert: Fahrenheit nach Celsius, Wochen nach Tagen, Zentimeter und Zoll nach Metern sowie Flächen- und Massenumrechnungen. Nicht endliche Celsius-Dezimalzahlen wurden ausdrücklich auf sechs Nachkommastellen gerundet; original bewahrt die Ausgangswerte. DLI aus PPFD und Lichtdauer sowie Dunkelstunden aus ausdrücklich angegebener Lichtdauer sind als Berechnungen markiert. pH verwendet die dimensionslose Einheit 1. Für die im Einheitenauszug nicht spezifizierten Zähl- und Jahresgrößen werden Samen/Zelle, Pflanzen/Platz, Monat und Jahre verwendet; eine Umrechnung biologischer Standjahre in scheingenau bestimmte Tage wurde vermieden.
+
+  Jede verwendete URL wurde geöffnet und am Ende erneut aufgerufen; jedes Zitat wurde mit dem geöffneten Quelltext abgeglichen. Zeilenumbrüche und HTML-/PDF-Layout wurden beim Vergleich normalisiert. Temporäre Abruffehler traten auf; für die Pfefferminz-Floßstudie wird die erneut zugängliche HTML-Volltextfassung angegeben. Die nicht erneut abrufbare Fragaria-vesca-LT50-Publikation wurde ausgeschlossen. Keiner der ausgeschlossenen Hosts ist als Quelle verwendet. Die erneute Abrufbarkeit ist eine Prüfung zum angegebenen Datum, keine Garantie zukünftiger Erreichbarkeit. Kurze Zahlenausschnitte aus Tabellen sind zusammen mit where und comment zu lesen; kostenpflichtiger Volltext hinter frei lesbaren Abstracts wurde nicht benutzt.

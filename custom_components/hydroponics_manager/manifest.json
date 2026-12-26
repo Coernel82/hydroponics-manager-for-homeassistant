@@ -1,0 +1,14 @@
+{
+  "domain": "hydroponics_manager",
+  "name": "Hydroponics Manager",
+  "codeowners": ["@Coernel82"],
+  "config_flow": true,
+  "dependencies": ["http", "frontend", "panel_custom"],
+  "after_dependencies": ["recorder"],
+  "documentation": "https://github.com/Coernel82/hydroponics-manager-for-homeassistant",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/Coernel82/hydroponics-manager-for-homeassistant/issues",
+  "requirements": [],
+  "version": "0.1.108"
+}

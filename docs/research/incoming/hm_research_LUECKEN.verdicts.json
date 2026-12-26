@@ -1,0 +1,1340 @@
+[
+ {
+  "source_id": "lk_src_ncsu_frost",
+  "value_index": 0,
+  "verdict": "verified",
+  "note": "table \"Threshold Damage Temperatures for Common Crops\" on the page (heading lacks \"Hardiness /\"); page says each crop when thoroughly hardened has a typical threshold below which it will usually be damaged; table is based on Doug Jones personal experience (observed experience values); F to C conversion correct"
+ },
+ {
+  "source_id": "lk_src_ncsu_frost",
+  "value_index": 1,
+  "verdict": "verified",
+  "note": "table \"Threshold Damage Temperatures for Common Crops\" on the page (heading lacks \"Hardiness /\"); page says each crop when thoroughly hardened has a typical threshold below which it will usually be damaged; table is based on Doug Jones personal experience (observed experience values); F to C conversion correct"
+ },
+ {
+  "source_id": "lk_src_ncsu_frost",
+  "value_index": 2,
+  "verdict": "verified",
+  "note": "table \"Threshold Damage Temperatures for Common Crops\" on the page (heading lacks \"Hardiness /\"); page says each crop when thoroughly hardened has a typical threshold below which it will usually be damaged; table is based on Doug Jones personal experience (observed experience values); F to C conversion correct"
+ },
+ {
+  "source_id": "lk_src_ncsu_frost",
+  "value_index": 3,
+  "verdict": "verified",
+  "note": "table \"Threshold Damage Temperatures for Common Crops\" on the page (heading lacks \"Hardiness /\"); page says each crop when thoroughly hardened has a typical threshold below which it will usually be damaged; table is based on Doug Jones personal experience (observed experience values); F to C conversion correct"
+ },
+ {
+  "source_id": "lk_src_ncsu_frost",
+  "value_index": 4,
+  "verdict": "verified",
+  "note": "table \"Threshold Damage Temperatures for Common Crops\" on the page (heading lacks \"Hardiness /\"); page says each crop when thoroughly hardened has a typical threshold below which it will usually be damaged; table is based on Doug Jones personal experience (observed experience values); F to C conversion correct"
+ },
+ {
+  "source_id": "lk_src_fao_0",
+  "value_index": 5,
+  "verdict": "verified",
+  "note": "EcoCrop sheet 1313: Killing temp. during rest -1; page shows no unit (EcoCrop convention degC)"
+ },
+ {
+  "source_id": "lk_src_fao_0",
+  "value_index": 6,
+  "verdict": "verified",
+  "note": "EcoCrop sheet 1313: Killing temp. early growth 0; page shows no unit (EcoCrop convention degC)"
+ },
+ {
+  "source_id": "lk_src_fao_7",
+  "value_index": 7,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_7",
+  "value_index": 8,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_14",
+  "value_index": 9,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_14",
+  "value_index": 10,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_21",
+  "value_index": 11,
+  "verdict": "verified",
+  "note": "EcoCrop sheet 2099: Killing temp. during rest -8; page shows no unit (EcoCrop convention degC)"
+ },
+ {
+  "source_id": "lk_src_fao_21",
+  "value_index": 12,
+  "verdict": "verified",
+  "note": "EcoCrop sheet 2099: Killing temp. early growth 0; page shows no unit (EcoCrop convention degC)"
+ },
+ {
+  "source_id": "lk_src_fao_22",
+  "value_index": 13,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_22",
+  "value_index": 14,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_23",
+  "value_index": 15,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_23",
+  "value_index": 16,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_24",
+  "value_index": 17,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_24",
+  "value_index": 18,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_25",
+  "value_index": 19,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_25",
+  "value_index": 20,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_31",
+  "value_index": 21,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_31",
+  "value_index": 22,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_36",
+  "value_index": 23,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_36",
+  "value_index": 24,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_40",
+  "value_index": 25,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_40",
+  "value_index": 26,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_44",
+  "value_index": 27,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_44",
+  "value_index": 28,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_bean_frost",
+  "value_index": 29,
+  "verdict": "verified",
+  "note": "growth-chamber experiment: at -3.25 to -3.50 C 50% of pinto and white bean seedlings died (observed, experiment setting; stage only \"seedlings\")"
+ },
+ {
+  "source_id": "lk_src_rhs_pepper",
+  "value_index": 30,
+  "verdict": "verified",
+  "note": "RHS: plant outside in very warm sheltered locations once overnight temperatures are reliably above 12 C (UK guidance)"
+ },
+ {
+  "source_id": "lk_src_rhs_pepper",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "RHS section Plant Care / Temperature and humidity: temperatures over 30 C can reduce fruiting (greenhouse context; stated as reduced fruiting, not a damage threshold)"
+ },
+ {
+  "source_id": "lk_src_rhs_melon",
+  "value_index": 32,
+  "verdict": "verified",
+  "note": "RHS: plant out once temperatures will not drop below 12-15 C at night (night minimum, UK guidance)"
+ },
+ {
+  "source_id": "lk_src_peppermint_ec",
+  "value_index": 33,
+  "verdict": "verified",
+  "note": "English abstract conclusion: maintaining EC at 1.4 dS m-1 could be an optimum EC of the nutrient solution for peppermint growth (hydroponic experiment, authors conclusion); 1 dS/m = 1 mS/cm"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 34,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); 3.5 mS/cm is the control (0 mM NaCl) EC, constant for most of cultivation; text does not call it the initial value explicitly (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); 5.8 mS/cm is the first of three maximum values on the day of harvest (5.8 / 7.0 / 7.5 for the three NaCl levels); assignment to control inferred from ascending order (observed, experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); pH of nutrient solution 7.1-7.2 at the beginning in all treatments (observed)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); lowest pH 6.6 in all solutions 1 week before harvest (observed)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 38,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution NO3-N 210 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 39,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution NH4-N 14 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution K 391 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 41,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution P 62 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 42,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Mg 49 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 43,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Ca 385 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 44,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution S 232 mg/L (NaCl added on top in treatments; experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 45,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Fe 1150 ug/L; conversion to mg/L correct (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 46,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Mn 399 ug/L; conversion to mg/L correct (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 47,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Zn 150 ug/L; conversion to mg/L correct (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 48,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Cu 150 ug/L; conversion to mg/L correct (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 49,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution B 500 ug/L; conversion to mg/L correct (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 50,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 1 base nutrient solution Mo 48 ug/L; conversion to mg/L correct (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 51,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); mean relative humidity between 49.3% and 71.4% (observed greenhouse conditions, not a target)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 52,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); grafts transplanted at 230 plants per square metre (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 53,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); trays watered daily for 3 weeks until successful rooting (3 weeks = 21 days)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 54,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); plants harvested after 24 days (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 55,
+  "verdict": "not_checked",
+  "note": "abstract tab not in fetched text; body text only says harvest after 24 days, \"25 days\" not found in the fetched text (abstract not read)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 56,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 2 peppermint 0 mmol/L NaCl fresh weight 10.2 g per plant at harvest after 24 days (observed, control; 10.2 g = 0.0102 kg)"
+ },
+ {
+  "source_id": "lk_src_peppermint_float",
+  "value_index": 57,
+  "verdict": "verified",
+  "note": "reference-global fhort-2021-0020 (floating-system peppermint experiment with NaCl treatments); Table 2 peppermint 0 mmol/L NaCl plant height 22.83 cm (observed, control)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 58,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); \"Die 30 bis 90 cm hohe Pfefferminze\" (botany, field)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 59,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); planting about four weeks after the cutting (Stecklingsschnitt), 4 weeks = 28 days; field practice"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 60,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); soil heating of 20 C recommended until rooting (recommendation, cutting propagation)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 61,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); after rooting temperatures lowered to 16 C day and night (practice recommendation for hardening, not a physiological optimum)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 62,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); after rooting temperatures lowered to 16 C day and night (practice recommendation for hardening, not a physiological optimum)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 63,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); spacing in the row between 20 cm and 25 cm (field, machine planting)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 64,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); row spacing 62.5 cm to 75 cm (field, machine planting)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 65,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); 53,000 - 80,000 plants per hectare = 5.3-8.0 per m2 (field)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 66,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); peppermint is cultivated one- to three-year in practice (field)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 67,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); planting year cuts in the second half of July and in September (field; 7..9 as months)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 68,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); second year cuts end of June, mid-August and end of September (field; 6..9 as months)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 69,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); Table 2 total yield fresh herb planting year 135-230 dt/ha = 1.35-2.3 kg/m2 (field)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 70,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); Table 2 total yield fresh herb following year 575-725 dt/ha = 5.75-7.25 kg/m2 (field)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 71,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); Table 2 total yield fresh leaves planting year 75-120 dt/ha = 0.75-1.2 kg/m2 (field)"
+ },
+ {
+  "source_id": "lk_src_lfl_peppermint",
+  "value_index": 72,
+  "verdict": "verified",
+  "note": "LfL Merkblatt Pfefferminze (PDF text); Table 2 total yield fresh leaves following year 230-280 dt/ha = 2.3-2.8 kg/m2 (field)"
+ },
+ {
+  "source_id": "lk_src_peppermint_led",
+  "value_index": 73,
+  "verdict": "verified",
+  "note": "section 2.2: stock plants/cuttings propagated in greenhouse under a natural average DLI of 12.6 mol m-2 (per day), observed natural light not a target; text writes \"mol m2\""
+ },
+ {
+  "source_id": "lk_src_peppermint_led",
+  "value_index": 74,
+  "verdict": "verified",
+  "note": "section 2.4: LED growth room, daily photoperiod of 16 h during the experiment (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_peppermint_led",
+  "value_index": 75,
+  "verdict": "verified",
+  "note": "derived: 24 h minus 16 h photoperiod (section 2.4); page does not state \"8 h dark\" explicitly (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 76,
+  "verdict": "verified",
+  "note": "Iowa State table; Days to Germination column: Onion 4-20"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 77,
+  "verdict": "verified",
+  "note": "Iowa State table; Days to Germination column: Dill 7-14"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 78,
+  "verdict": "verified",
+  "note": "Iowa State table; Days to Germination column: Parsley 20-25"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 79,
+  "verdict": "verified",
+  "note": "Iowa State table; Days to Germination column: Kohlrabi 4-7"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 80,
+  "verdict": "verified",
+  "note": "Iowa State table; Days to Germination column: Lettuce 7-14"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 81,
+  "verdict": "verified",
+  "note": "Iowa State table; Weeks Sowing to Planting column: Onion 8-10 weeks, conversion to days correct"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 82,
+  "verdict": "verified",
+  "note": "Iowa State table; Weeks Sowing to Planting column: Dill 5-6 weeks, conversion to days correct"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 83,
+  "verdict": "verified",
+  "note": "Iowa State table; Weeks Sowing to Planting column: Parsley 6-8 weeks, conversion to days correct"
+ },
+ {
+  "source_id": "lk_src_iowa_germination",
+  "value_index": 84,
+  "verdict": "verified",
+  "note": "Iowa State table; Germination Temperature (F) Kohlrabi 65-70 F = 18.3-21.1 C, conversion correct"
+ },
+ {
+  "source_id": "lk_src_usu_transplants",
+  "value_index": 85,
+  "verdict": "not_checked",
+  "note": "host limit: extension.usu.edu 2 requests already used (dill, coriander)"
+ },
+ {
+  "source_id": "lk_src_usu_transplants",
+  "value_index": 86,
+  "verdict": "not_checked",
+  "note": "host limit: extension.usu.edu 2 requests already used (dill, coriander)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 87,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; cilantro \"Covered 70F - 7 days\" (germination at 70 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 88,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; chives \"70F - 10 days\" (germination at 70 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 89,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; chives \"75-80F - 4 days\" (germination at 75-80 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 90,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; oregano \"70F - 10 days\" (germination at 70 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 91,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; oregano \"75 to 80F - 5 days\" (germination at 75-80 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 92,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; parsley \"70F - 14 days\" (germination at 70 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 93,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; sage \"70F - 10 days\" (germination at 70 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 94,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; thyme \"70F - 6 days\" (germination at 70 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 95,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; thyme \"75 to 80F - 4 days\" (germination at 75-80 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 96,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; parsley \"75-80F - 8-10 days\" (germination at 75-80 F)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 97,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; cilantro sowing to transplant 2 to 3 weeks = 14-21 days"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 98,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; parsley sowing to transplant 3 to 4 weeks = 21-28 days"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 99,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; thyme sowing to transplant 3 to 4 weeks = 21-28 days"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 100,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; cilantro 4 per cell (72 to 125 cell trays)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 101,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; cilantro 2 per cell (288 to 512 cell trays)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 102,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; parsley 4 per cell (72 to 125 cell trays)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 103,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; parsley 2 per cell (288 to 512 cell trays)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 104,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; thyme 8 per cell (72 to 125 cell trays)"
+ },
+ {
+  "source_id": "lk_src_ncsu_herbs",
+  "value_index": 105,
+  "verdict": "verified",
+  "note": "NCSU/Southeastern Floriculture 2000 herb article Table 1 (PDF text layer, table columns scrambled, row assignment inferred from column order and seeds per ounce); greenhouse plug production; thyme 4 per cell (288 to 512 cell trays)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_4",
+  "value_index": 106,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_5",
+  "value_index": 107,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_6",
+  "value_index": 108,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_8",
+  "value_index": 109,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_12",
+  "value_index": 110,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_13",
+  "value_index": 111,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_15",
+  "value_index": 112,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_18",
+  "value_index": 113,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_26",
+  "value_index": 114,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_30",
+  "value_index": 115,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_34",
+  "value_index": 116,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_ph_47",
+  "value_index": 117,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 118,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Zwiebel: young plants 3 - 7 Korn pro Erdpresstopf oder Speedy (organic transplant raising)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 119,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Bundzwiebel: Vorkultur in Erdpresstoepfen, 3 - 4 Korn/Topf"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 120,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Bundzwiebel Vorbedingungen: soil pH between 6,5 und 7,5 (soil, field)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 121,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Bundzwiebel (covers Allium fistulosum and cepa): 3 - 4 Korn/Topf"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 122,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Bundzwiebel Vorbedingungen: soil pH between 6,5 und 7,5 (soil, field; chapter says the term covers both species)"
+ },
+ {
+  "source_id": "lk_src_lk_ooe_winter",
+  "value_index": 123,
+  "verdict": "verified",
+  "note": "LK Oberoesterreich Wintergemuese Folientunnel (PDF text), cold foil tunnel advice; Bundzwiebel Aussaat 2-5 Samenkoerner/Erdpresstopf"
+ },
+ {
+  "source_id": "lk_src_lk_ooe_winter",
+  "value_index": 124,
+  "verdict": "verified",
+  "note": "LK Oberoesterreich Wintergemuese Folientunnel (PDF text), cold foil tunnel advice; Bundzwiebel Aussaat 2-5 Samenkoerner/Erdpresstopf (Bundzwiebel sheet, applied to Allium fistulosum)"
+ },
+ {
+  "source_id": "lk_src_lk_ooe_winter",
+  "value_index": 125,
+  "verdict": "verified",
+  "note": "LK Oberoesterreich Wintergemuese Folientunnel (PDF text), cold foil tunnel advice; Schnittzwiebel Aussaat 15 Samenkoerner/Erdpresstopf"
+ },
+ {
+  "source_id": "lk_src_lk_ooe_winter",
+  "value_index": 126,
+  "verdict": "verified",
+  "note": "LK Oberoesterreich Wintergemuese Folientunnel (PDF text), cold foil tunnel advice; Mangold Abstand in der Reihe 20 cm (winter crop)"
+ },
+ {
+  "source_id": "lk_src_lk_ooe_winter",
+  "value_index": 127,
+  "verdict": "verified",
+  "note": "LK Oberoesterreich Wintergemuese Folientunnel (PDF text), cold foil tunnel advice; Petersilie Abstand in der Reihe 12 cm (winter crop)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 128,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Kohlrabi table: Keimdauer in Tagen 6 - 12"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 129,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Kohlrabi: Jungpflanzenanzucht 4 - 8 Wochen depending on season (28-56 days)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 130,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Feldsalat Versuchsanlage: Bestandesdichte 400 - 600 Pflanzen/m2 (table layout scrambled in text; consistent with 1200-1800 plants computed on a 3 m2 plot; trial design density)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 131,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Rucola Versuchsanlage: Bestandesdichte 200 - 400 Pflanzen/m2 for Direktsaat (table layout scrambled; direct sowing, trial design density)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 132,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Zitronenmelisse Versuchsanlage: Bestandesdichte 6-8 Pflanzen/m2 (written without spaces; trial design)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 133,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Auberginen Temperaturen: Heizung Tag 24 - 26 C (one of several \"Im Kulturverlauf\" rows; greenhouse recommendation)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 134,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Auberginen Temperaturen: Heizung Nacht 16 - 18 C (one of several \"Im Kulturverlauf\" rows; greenhouse recommendation)"
+ },
+ {
+  "source_id": "lk_src_fibl_trials",
+  "value_index": 135,
+  "verdict": "verified",
+  "note": "FiBL Handbuch Versuchsanstellung oekologischer Gemuesebau (PDF text); chapter Auberginen: during culture temperatures should not fall below 15 C and not exceed 35 C (recommended upper limit, not a damage threshold)"
+ },
+ {
+  "source_id": "lk_src_lwg_eggplant",
+  "value_index": 136,
+  "verdict": "verified",
+  "note": "LWG Aubergine Merkblatt: \"Pflanzabstand: 60 cm x 50 cm\" (value 0.5 m is the 50 cm side; 60 cm is the other side, 2 rows per bed, mulch film)"
+ },
+ {
+  "source_id": "lk_src_lwg_seedlings",
+  "value_index": 137,
+  "verdict": "verified",
+  "note": "LWG page: Kohlrabi 1. Satz Keimtemperatur 16 - 18 C (germination temperature; Anzuchttemperatur is 14 - 16 C)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 138,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; N 140 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 139,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; P 50 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 140,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Mg 40 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 141,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Ca 100 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 142,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; S 102 (K200 treatment) mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 143,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; K 200 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 144,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; B 0.27 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 145,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Mn 0.274 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 146,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Fe 0.22 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 147,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Zn 0.131 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 148,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Cu 0.032 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 149,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Mo 0.0096 mg/L in the nutrient solution (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 150,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; N 140 mg/L with NO3-N:NH4-N 80:20; NO3-N = 112 mg/L correct (derived)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 151,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; N 140 mg/L with NO3-N:NH4-N 80:20; NH4-N = 28 mg/L correct (derived)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 152,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; nutrient solution pH adjusted to 5.5-6.0 with 1 M H2SO4 (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 153,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Table 2 Swiss chard K200 fresh weight 2936 g/m2 = 2.936 kg/m2 (observed, baby leaf)"
+ },
+ {
+  "source_id": "lk_src_chard_low_k",
+  "value_index": 154,
+  "verdict": "verified",
+  "note": "D'Imperio et al., Agronomy (reduced-potassium Swiss chard and spinach); baby leaf floating hydroponic experiment, K200 control treatment; Table 2 spinach K200 fresh weight 2436 g/m2 = 2.436 kg/m2 (observed, baby leaf)"
+ },
+ {
+  "source_id": "lk_src_hohenheim_ec",
+  "value_index": 155,
+  "verdict": "verified",
+  "note": "Hohenheim master thesis Table 5 (EC recommendations after Dunn and Singh 2016); PDF text layer shifts the rows, so the crop-to-value pairing is inferred from row order; Broccoli 2.8 - 3.5 mS/cm (recommendation for hydroponic solution)"
+ },
+ {
+  "source_id": "lk_src_hohenheim_ec",
+  "value_index": 156,
+  "verdict": "verified",
+  "note": "Hohenheim master thesis Table 5 (EC recommendations after Dunn and Singh 2016); PDF text layer shifts the rows, so the crop-to-value pairing is inferred from row order; Cucumber 1.7 - 2.0 mS/cm (recommendation for hydroponic solution)"
+ },
+ {
+  "source_id": "lk_src_hohenheim_ec",
+  "value_index": 157,
+  "verdict": "verified",
+  "note": "Hohenheim master thesis Table 5 (EC recommendations after Dunn and Singh 2016); PDF text layer shifts the rows, so the crop-to-value pairing is inferred from row order; Peppers 0.8 - 1.8 mS/cm (recommendation for hydroponic solution)"
+ },
+ {
+  "source_id": "lk_src_lvg_endive",
+  "value_index": 158,
+  "verdict": "verified",
+  "note": "LVG Heidelberg Versuchsbericht Endivie 2016/17, frost-free foil greenhouse autumn/winter, organic; plot planting 5,8 Pfl./m2 (trial setting)"
+ },
+ {
+  "source_id": "lk_src_lvg_endive",
+  "value_index": 159,
+  "verdict": "verified",
+  "note": "LVG Heidelberg Versuchsbericht Endivie 2016/17, frost-free foil greenhouse autumn/winter, organic; harvest 16.-17.01.2017 and 03.02.2017, i.e. January to February (derived months, winter greenhouse)"
+ },
+ {
+  "source_id": "lk_src_lvg_endive",
+  "value_index": 160,
+  "verdict": "verified",
+  "note": "LVG Heidelberg Versuchsbericht Endivie 2016/17, frost-free foil greenhouse autumn/winter, organic; cultivar Eliance mean head weight 210 g (best of 7 cultivars, observed, single cultivar)"
+ },
+ {
+  "source_id": "lk_src_lvg_endive",
+  "value_index": 161,
+  "verdict": "verified",
+  "note": "LVG Heidelberg Versuchsbericht Endivie 2016/17, frost-free foil greenhouse autumn/winter, organic; cultivar Geante Maraichere mean head weight 198 g (observed, single cultivar)"
+ },
+ {
+  "source_id": "lk_src_lvg_endive",
+  "value_index": 162,
+  "verdict": "verified",
+  "note": "LVG Heidelberg Versuchsbericht Endivie 2016/17, frost-free foil greenhouse autumn/winter, organic; cultivar Anconi mean head weight 143 g (lowest cultivar, observed, single cultivar)"
+ },
+ {
+  "source_id": "lk_src_alabama_beans",
+  "value_index": 163,
+  "verdict": "verified",
+  "note": "Alabama Extension Beans (Bush and Pole) card; bush beans spaced 2 to 4 inches apart within rows (2 in = 0.0508 m)"
+ },
+ {
+  "source_id": "lk_src_alabama_beans",
+  "value_index": 164,
+  "verdict": "verified",
+  "note": "Alabama Extension Beans (Bush and Pole) card; pole beans spaced 6 to 8 inches apart within rows"
+ },
+ {
+  "source_id": "lk_src_alabama_beans",
+  "value_index": 165,
+  "verdict": "verified",
+  "note": "Alabama Extension Beans (Bush and Pole) card; harvest at 55 to 65 days for bush beans"
+ },
+ {
+  "source_id": "lk_src_alabama_beans",
+  "value_index": 166,
+  "verdict": "verified",
+  "note": "Alabama Extension Beans (Bush and Pole) card; harvest at 70 to 80 days for pole beans"
+ },
+ {
+  "source_id": "lk_src_alabama_beans",
+  "value_index": 167,
+  "verdict": "verified",
+  "note": "Alabama Extension Beans (Bush and Pole) card; succession planting every 2 to 3 weeks (both types)"
+ },
+ {
+  "source_id": "lk_src_cress_quedlinburg",
+  "value_index": 168,
+  "verdict": "verified",
+  "note": "Quedlinburger seed shop: \"Wuchshoehe bei Erntereife ca. 8 - 10 cm\" (seed vendor info)"
+ },
+ {
+  "source_id": "lk_src_cress_quedlinburg",
+  "value_index": 169,
+  "verdict": "verified",
+  "note": "Quedlinburger seed shop Gaertnertipp: young leaves harvestable after 2 - 3 weeks at 8-10 cm height (tip recommends outdoor sowing; seed vendor info)"
+ },
+ {
+  "source_id": "lk_src_cornell_water_spinach",
+  "value_index": 170,
+  "verdict": "unreachable",
+  "note": "HTTP 405 Method Not Allowed on ecommons.cornell.edu download; not retried"
+ },
+ {
+  "source_id": "lk_src_cornell_water_spinach",
+  "value_index": 171,
+  "verdict": "unreachable",
+  "note": "HTTP 405 Method Not Allowed on ecommons.cornell.edu download; not retried"
+ },
+ {
+  "source_id": "lk_src_cornell_physalis",
+  "value_index": 172,
+  "verdict": "verified",
+  "note": "SARE goldenberry guide, chapter 1: 90 - 120 days from transplanting (150 to 180 days from seed; temperate zone, started in greenhouse)"
+ },
+ {
+  "source_id": "lk_src_radish_hefl",
+  "value_index": 173,
+  "verdict": "verified",
+  "note": "abstract: radishes grew fastest at PPFD of 150 umol m-2 s-1 with 24-h irradiation (plant factory with HEFL lamps, experiment finding, not an agronomic recommendation)"
+ },
+ {
+  "source_id": "lk_src_radish_hefl",
+  "value_index": 174,
+  "verdict": "verified",
+  "note": "abstract: 24-h irradiation (plant factory HEFL experiment setting)"
+ },
+ {
+  "source_id": "lk_src_radish_hefl",
+  "value_index": 175,
+  "verdict": "verified",
+  "note": "derived from 24-h irradiation in the abstract: no dark period (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_radish_hefl",
+  "value_index": 176,
+  "verdict": "verified",
+  "note": "derived: 150 umol m-2 s-1 x 24 h = 12.96 mol m-2 d-1, arithmetic correct (plant factory HEFL experiment setting)"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 177,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, DLI treatment 3 mol m-2 d-1 tested (experiment setting, not a recommendation; fresh weight benefit up to about 9)"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 178,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, DLI treatment 6 mol m-2 d-1 tested (experiment setting, not a recommendation; fresh weight benefit up to about 9)"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 179,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, DLI treatment 9 mol m-2 d-1 tested (experiment setting, not a recommendation; fresh weight benefit up to about 9)"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 180,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, DLI treatment 12 mol m-2 d-1 tested (experiment setting, not a recommendation; fresh weight benefit up to about 9)"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 181,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, 14 hour photoperiod in growth chambers (experiment setting)"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 182,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, subirrigation with Jack's 21-5-20 at 150 ppm N (experiment setting; ppm N = mg/L)"
+ },
+ {
+  "source_id": "lk_src_usu_dill",
+  "value_index": 183,
+  "verdict": "verified",
+  "note": "USU Extension dill page; Planting and Spacing: seedlings appear 7-21 days after planting depending on soil temperature (field)"
+ },
+ {
+  "source_id": "lk_src_usu_dill",
+  "value_index": 184,
+  "verdict": "verified",
+  "note": "USU Extension dill page; Planting and Spacing: sow seeds every 4 to 6 weeks (succession)"
+ },
+ {
+  "source_id": "lk_src_usu_dill",
+  "value_index": 185,
+  "verdict": "verified",
+  "note": "USU Extension dill page; Planting and Spacing: thin plants to 9 inches apart (rows about 12 inches apart)"
+ },
+ {
+  "source_id": "lk_src_usu_dill",
+  "value_index": 186,
+  "verdict": "verified",
+  "note": "USU Extension dill page; Summary: takes approximately 6 weeks to harvest"
+ },
+ {
+  "source_id": "lk_src_usu_dill",
+  "value_index": 187,
+  "verdict": "verified",
+  "note": "USU Extension dill page; FAQ: harvest generally 6-8 weeks after sowing"
+ },
+ {
+  "source_id": "lk_src_usu_coriander",
+  "value_index": 188,
+  "verdict": "verified",
+  "note": "USU Extension cilantro/coriander page; seeds take about 21 days to germinate (field)"
+ },
+ {
+  "source_id": "lk_src_usu_coriander",
+  "value_index": 189,
+  "verdict": "verified",
+  "note": "USU Extension cilantro/coriander page; start indoors 4-6 weeks before transplanting"
+ },
+ {
+  "source_id": "lk_src_usu_coriander",
+  "value_index": 190,
+  "verdict": "verified",
+  "note": "USU Extension cilantro/coriander page; leaf production: sow about half an inch deep, leave 2 inches apart (leaf harvest spacing)"
+ },
+ {
+  "source_id": "lk_src_bingenheim_feldsalat",
+  "value_index": 191,
+  "verdict": "verified",
+  "note": "Bingenheim blog: Feldsalat keimt in 8-14 Tagen, am besten bei einer Keimtemperatur zwischen 10-15 C (germination temperature)"
+ },
+ {
+  "source_id": "lk_src_bluelab_ec",
+  "value_index": 192,
+  "verdict": "not_checked",
+  "note": "host refused (bluelab.com HTTP 429)"
+ },
+ {
+  "source_id": "lk_src_bluelab_ec",
+  "value_index": 193,
+  "verdict": "not_checked",
+  "note": "host refused (bluelab.com HTTP 429)"
+ },
+ {
+  "source_id": "lk_src_bluelab_ec",
+  "value_index": 194,
+  "verdict": "not_checked",
+  "note": "host refused (bluelab.com HTTP 429)"
+ },
+ {
+  "source_id": "lk_src_bluelab_ec",
+  "value_index": 195,
+  "verdict": "not_checked",
+  "note": "host refused (bluelab.com HTTP 429)"
+ },
+ {
+  "source_id": "lk_src_auburn_dutch_bucket",
+  "value_index": 196,
+  "verdict": "unreachable",
+  "note": "etd.auburn.edu connection refused (ECONNREFUSED)"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 197,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 198,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 199,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 200,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 201,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 202,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 203,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 204,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_msu_herb_cuttings",
+  "value_index": 205,
+  "verdict": "unreachable",
+  "note": "d.lib.msu.edu returned an access-restricted HTML notice, not the thesis text"
+ },
+ {
+  "source_id": "lk_src_agris_herb_dli",
+  "value_index": 206,
+  "verdict": "verified",
+  "note": "AGRIS record of Kohler and Lopez 2021 HortScience (DLI and rooting of culinary herb cuttings); abstract conclusion \"DLIs between 10 to 12 mol m-2 d-1 should be maintained during culinary herb propagation\"; general statement for the five tested herbs (oregano, rosemary, sage, spearmint, thyme), propagation of stem-tip cuttings, recommendation"
+ },
+ {
+  "source_id": "lk_src_agris_herb_dli",
+  "value_index": 207,
+  "verdict": "verified",
+  "note": "AGRIS record of Kohler and Lopez 2021 HortScience (DLI and rooting of culinary herb cuttings); abstract conclusion \"DLIs between 10 to 12 mol m-2 d-1 should be maintained during culinary herb propagation\"; general statement for the five tested herbs (oregano, rosemary, sage, spearmint, thyme), propagation of stem-tip cuttings, recommendation"
+ },
+ {
+  "source_id": "lk_src_agris_herb_dli",
+  "value_index": 208,
+  "verdict": "verified",
+  "note": "AGRIS record of Kohler and Lopez 2021 HortScience (DLI and rooting of culinary herb cuttings); abstract conclusion \"DLIs between 10 to 12 mol m-2 d-1 should be maintained during culinary herb propagation\"; general statement for the five tested herbs (oregano, rosemary, sage, spearmint, thyme), propagation of stem-tip cuttings, recommendation"
+ },
+ {
+  "source_id": "lk_src_agris_herb_dli",
+  "value_index": 209,
+  "verdict": "verified",
+  "note": "AGRIS record of Kohler and Lopez 2021 HortScience (DLI and rooting of culinary herb cuttings); abstract conclusion \"DLIs between 10 to 12 mol m-2 d-1 should be maintained during culinary herb propagation\"; general statement for the five tested herbs (oregano, rosemary, sage, spearmint, thyme), propagation of stem-tip cuttings, recommendation"
+ },
+ {
+  "source_id": "lk_src_egro_microgreens",
+  "value_index": 210,
+  "verdict": "verified",
+  "note": "e-GRO alert (Karall and Mattson, Cornell 2024) microgreens DLI/CO2 experiment; mizuna = Brassica rapa var. nipposinica; microgreens only, days to harvest 10.5 for mizuna at the lowest DLI (3), decreasing by about 2 days up to DLI 12 (observed)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_6",
+  "value_index": 211,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_14",
+  "value_index": 212,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_14",
+  "value_index": 213,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_25",
+  "value_index": 214,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_21",
+  "value_index": 215,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_22",
+  "value_index": 216,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_21",
+  "value_index": 217,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_21",
+  "value_index": 218,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_21",
+  "value_index": 219,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_40",
+  "value_index": 220,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_30",
+  "value_index": 221,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ },
+ {
+  "source_id": "lk_src_fao_notes_30",
+  "value_index": 222,
+  "verdict": "not_checked",
+  "note": "host limit: ecocrop.apps.fao.org, only 2 data sheets fetched (lettuce 1313, peppermint 2099)"
+ }
+]

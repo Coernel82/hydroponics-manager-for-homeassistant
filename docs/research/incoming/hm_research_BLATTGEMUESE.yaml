@@ -1,0 +1,4214 @@
+schema: hm_research_v1
+group: BLATTGEMUESE
+generated_on: "2026-11-03"
+sources:
+  - id: bg_src_osu_ec
+    title: Electrical Conductivity and pH Guide for Hydroponics
+    publisher: Oklahoma State University Extension
+    year: null
+    kind: extension
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_cornell_lettuce
+    title: Hydroponic Lettuce Handbook
+    publisher: Cornell University CEA Program
+    year: 2013
+    kind: university
+    url: "https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/8/8824/files/2019/06/Cornell-CEA-Lettuce-Handbook-.pdf"
+    paywall: false
+    licence_note: © Cornell University CEA Program 2013; weitere Nutzungserlaubnis nicht genannt
+    accessed: "2026-11-03"
+  - id: bg_src_cornell_spinach
+    title: Hydroponic Spinach Production Handbook
+    publisher: Cornell University CEA Program
+    year: 2013
+    kind: university
+    url: "https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/8/8824/files/2019/06/Cornell-CEA-baby-spinach-handbook.pdf"
+    paywall: false
+    licence_note: © Cornell University CEA Program 2013; weitere Nutzungserlaubnis nicht genannt
+    accessed: "2026-11-03"
+  - id: bg_src_cnr_babyleaf
+    title: "Hydroponic Production of Reduced-Potassium Swiss Chard and Spinach: A Feasible Agronomic Approach to\
+      \ Tailoring Vegetables for Chronic Kidney Disease Patients"
+    publisher: Agronomy / CNR-ISPA
+    year: 2019
+    kind: peer_reviewed
+    url: "https://iris.cnr.it/bitstream/20.500.14243/394338/1/prod_407706-doc_142921.pdf"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_umn_chard
+    title: Growing spinach and Swiss chard in home gardens
+    publisher: University of Minnesota Extension
+    year: 2022
+    kind: extension
+    url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-spinach-and-swiss-chard"
+    paywall: false
+    licence_note: © Regents of the University of Minnesota; all rights reserved
+    accessed: "2026-11-03"
+  - id: bg_src_wisconsin_eruca
+    title: Arugula, Eruca sativa
+    publisher: University of Wisconsin–Madison Extension
+    year: 2026
+    kind: extension
+    url: "https://hort.extension.wisc.edu/articles/arugula/"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_umn_hydro
+    title: Small-scale hydroponics
+    publisher: University of Minnesota Extension
+    year: null
+    kind: extension
+    url: "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/small-scale-hydroponics"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_lwg_hydro
+    title: "Urban Gardening: Hydroponik – Salatkultur im Wasserbett"
+    publisher: Bayerische Landesanstalt für Weinbau und Gartenbau
+    year: 2021
+    kind: government
+    url: "https://www.lwg.bayern.de/landespflege/gartendokumente/merkblaetter/231232/index.php"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_lwg_pak
+    title: Pak Choi, Merkblatt 2156
+    publisher: Bayerische Gartenakademie / LWG
+    year: 2008
+    kind: government
+    url: "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/2156_pak_choi.pdf"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_horti_cress
+    title: Kresse Erwerbsanbau
+    publisher: Hortipendium / gartenbauliche Fachberatung
+    year: null
+    kind: extension
+    url: "https://hortipendium.de/Gartenkresse_Erwerbsanbau"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_horti_rocket
+    title: Rucola Erwerbsanbau
+    publisher: Hortipendium / DLR Rheinpfalz und Fachautoren
+    year: null
+    kind: extension
+    url: "https://hortipendium.de/Rucola_Erwerbsanbau"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_horti_lettuce
+    title: Kopfsalat Erwerbsanbau
+    publisher: Hortipendium / gartenbauliche Fachberatung
+    year: null
+    kind: extension
+    url: "https://www.hortipendium.de/Kopfsalat_Erwerbsanbau"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_horti_cornsalad
+    title: Feldsalat Erwerbsanbau
+    publisher: Hortipendium / gartenbauliche Fachberatung
+    year: null
+    kind: extension
+    url: "https://hortipendium.de/Feldsalat_Erwerbsanbau"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_sfg_cornsalad
+    title: Feldsalat – Der Frostige unter den Salaten
+    publisher: Staatsschule für Gartenbau Stuttgart-Hohenheim
+    year: null
+    kind: government
+    url: "https://sfg.landwirtschaft-bw.de/,Lde/Startseite/Forschungsbereiche/Feldsalat"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_mustard_light
+    title: Changes in Growth and Anthocyanin Content of Brassica juncea L. affected by Light Intensity and Photoperiod
+      in Plant Factory with Artificial Lighting
+    publisher: Horticultural Science and Technology / Gyeongsang National University
+    year: 2022
+    kind: peer_reviewed
+    url: "https://www.hst-j.org/articles/xml/LDxK/"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_mustard_micro
+    title: Effect of Different Ratios of Blue and Red LED Light on Brassicaceae Microgreens under a Controlled Environment
+    publisher: Plants
+    year: 2021
+    kind: peer_reviewed
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8073284/"
+    paywall: false
+    licence_note: CC BY 4.0
+    accessed: "2026-11-03"
+  - id: bg_src_pak_ec
+    title: Electrical conductivity of nutrient solution influenced photosynthesis, quality, and antioxidant enzyme
+      activity of pakchoi (Brassica campestris L. ssp. Chinensis) in a hydroponic system
+    publisher: PLOS ONE
+    year: 2018
+    kind: peer_reviewed
+    url: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0202090"
+    paywall: false
+    licence_note: Creative Commons Attribution License; siehe Artikel
+    accessed: "2026-11-03"
+  - id: bg_src_cornsalad_salinity
+    title: Effects of NaCl and CaCl2 as Eustress Factors on Growth, Yield, and Mineral Composition of Hydroponically
+      Grown Valerianella locusta
+    publisher: Plants
+    year: 2023
+    kind: peer_reviewed
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC10097257/"
+    paywall: false
+    licence_note: CC BY 4.0
+    accessed: "2026-11-03"
+  - id: bg_src_kale_design
+    title: Hydroponic design influences morphophysiology and mineral uptake in kale (Brassica oleracea var. acephala)
+    publisher: Scientific Reports
+    year: 2026
+    kind: peer_reviewed
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12992682/"
+    paywall: false
+    licence_note: CC BY-NC-ND 4.0; Originalartikel nennt Beschränkung kommerzieller Nutzung und Bearbeitung.
+    accessed: "2026-11-03"
+  - id: bg_src_brassica_dosing
+    title: Nutrient Dosing Framework for an Emission-Free Urban Hydroponic Production
+    publisher: Frontiers in Plant Science
+    year: 2021
+    kind: peer_reviewed
+    url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.768717/full"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_wildrocket_plasma
+    title: The effect of plasma-treated nutrient solution on yield, pigments, and mineral content of rocket [Diplotaxis
+      tenuifolia (L.) DC.] grown under different nitrogen fertilization levels
+    publisher: Frontiers in Plant Science
+    year: 2024
+    kind: peer_reviewed
+    url: "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2024.1511335/full"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_cress_salinity
+    title: Effects of Salinity Levels of Nutrient Solution in Different Growing Periods on Yield and Some Quality
+      Parameters of Garden Cress (Lepidium sativum L.) Cultivation by Floating Systems
+    publisher: Turkish Journal of Agricultural Research
+    year: 2022
+    kind: peer_reviewed
+    url: "https://dergipark.org.tr/en/download/article-file/2564757"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_eruca_floating
+    title: The effect of abiotic factors, sowing density and multiple harvest to arugula yield in floating hydroponic
+    publisher: Glasnik Zaštite Bilja / University of Zagreb
+    year: 2012
+    kind: peer_reviewed
+    url: "https://hrcak.srce.hr/en/clanak/240351"
+    paywall: false
+    licence_note: not stated; hier geöffneter Abstract
+    accessed: "2026-11-03"
+  - id: bg_src_usu_mustard
+    title: How to Grow Mustard in Your Garden
+    publisher: Utah State University Extension
+    year: 2020
+    kind: extension
+    url: "https://extension.usu.edu/yardandgarden/research/mustard-in-the-garden"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_usu_spinach
+    title: How to Grow Spinach in Your Garden
+    publisher: Utah State University Extension
+    year: 2020
+    kind: extension
+    url: "https://extension.usu.edu/yardandgarden/research/spinach-in-the-garden"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_vce_greens
+    title: Leafy Green Vegetables
+    publisher: Virginia Cooperative Extension / Virginia Tech
+    year: null
+    kind: extension
+    url: "https://www.pubs.ext.vt.edu/426/426-408/426-408.html"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_uga_spinach
+    title: How to Grow Greenhouse Spinach During Georgia Summers Using Hydroponics, Circular 1304
+    publisher: University of Georgia Extension
+    year: 2024
+    kind: extension
+    url: "https://fieldreport.caes.uga.edu/publications/C1304/how-to-grow-greenhouse-spinach-during-georgia-summers-using-hydroponics/"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+  - id: bg_src_ble_consumption
+    title: Pro-Kopf-Verbrauch von Gemüse nach Arten, 2020/2021 vorläufig
+    publisher: BLE, Referat 414 / BMEL-Statistik
+    year: 2021
+    kind: government
+    url: "https://www.bmel-statistik.de/fileadmin/daten/0070004-2021.pdf"
+    paywall: false
+    licence_note: not stated
+    accessed: "2026-11-03"
+crops:
+  - scientific: Lactuca sativa
+    de: Salat
+    new: false
+    why_suitable: null
+  - scientific: Beta vulgaris subsp. vulgaris
+    de: Mangold
+    new: false
+    why_suitable: null
+  - scientific: Brassica juncea
+    de: Brauner Senf
+    new: false
+    why_suitable: null
+  - scientific: Brassica oleracea var. sabellica
+    de: Grünkohl
+    new: false
+    why_suitable: null
+  - scientific: Brassica rapa subsp. chinensis
+    de: Pak Choi
+    new: false
+    why_suitable: null
+  - scientific: Diplotaxis tenuifolia
+    de: Wilde Rauke
+    new: false
+    why_suitable: null
+  - scientific: Eruca vesicaria subsp. sativa
+    de: Rucola
+    new: false
+    why_suitable: null
+  - scientific: Lepidium sativum
+    de: Gartenkresse
+    new: false
+    why_suitable: null
+  - scientific: Spinacia oleracea
+    de: Spinat
+    new: false
+    why_suitable: null
+  - scientific: Valerianella locusta
+    de: Feldsalat
+    new: false
+    why_suitable: null
+values:
+  - crop: Lactuca sativa
+    variety: null
+    quantity: ec
+    min: 1.2
+    max: 1.8
+    unit: mS/cm
+    original:
+      min: 1.2
+      max: 1.8
+      unit: mS/cm
+    basis: unknown
+    stage: null
+    system: null
+    source: bg_src_osu_ec
+    where: Table 2, Zeile Lettuce
+    quote: 1.2 to 1.8
+    confidence: medium
+    comment: Allgemeine Hydroponik-Tabelle; keine Stadiums- oder Systemdifferenzierung und keine ausdrückliche EC-Ausgangswasserbasis.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: ph
+    min: 6
+    max: 7
+    unit: pH
+    original:
+      min: 6
+      max: 7
+      unit: pH
+    basis: nutrient_solution
+    stage: null
+    system: null
+    source: bg_src_osu_ec
+    where: Table 2, Zeile Lettuce
+    quote: 6.0 to 7.0
+    confidence: medium
+    comment: null
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: ec
+    min: 1.5
+    max: 2
+    unit: mS/cm
+    original:
+      min: 1.5
+      max: 2
+      unit: mS/cm
+    basis: unknown
+    stage: null
+    system: null
+    source: bg_src_osu_ec
+    where: Table 2, Zeile Pak Choi
+    quote: 1.5 to 2.0
+    confidence: medium
+    comment: Allgemeine Hydroponik-Tabelle; keine Stadiums- oder Systemdifferenzierung und keine ausdrückliche EC-Ausgangswasserbasis.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: ph
+    min: 7
+    max: 7
+    unit: pH
+    original:
+      min: 7
+      max: 7
+      unit: pH
+    basis: nutrient_solution
+    stage: null
+    system: null
+    source: bg_src_osu_ec
+    where: Table 2, Zeile Pak Choi
+    quote: '7'
+    confidence: medium
+    comment: null
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: ec
+    min: 1.8
+    max: 2.3
+    unit: mS/cm
+    original:
+      min: 1.8
+      max: 2.3
+      unit: mS/cm
+    basis: unknown
+    stage: null
+    system: null
+    source: bg_src_osu_ec
+    where: Table 2, Zeile Spinach
+    quote: 1.8 to 2.3
+    confidence: medium
+    comment: Allgemeine Hydroponik-Tabelle; keine Stadiums- oder Systemdifferenzierung und keine ausdrückliche EC-Ausgangswasserbasis.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: ph
+    min: 6
+    max: 7
+    unit: pH
+    original:
+      min: 6
+      max: 7
+      unit: pH
+    basis: nutrient_solution
+    stage: null
+    system: null
+    source: bg_src_osu_ec
+    where: Table 2, Zeile Spinach
+    quote: 6.0 to 7.0
+    confidence: medium
+    comment: null
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_N
+    min: 125
+    max: 125
+    unit: mg/L
+    original:
+      min: 125
+      max: 125
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 47, Element N
+    quote: '125'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_P
+    min: 31
+    max: 31
+    unit: mg/L
+    original:
+      min: 31
+      max: 31
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 47, Element P
+    quote: '31'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_K
+    min: 215
+    max: 215
+    unit: mg/L
+    original:
+      min: 215
+      max: 215
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 47, Element K
+    quote: '215'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Ca
+    min: 84
+    max: 84
+    unit: mg/L
+    original:
+      min: 84
+      max: 84
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 48, Element Ca
+    quote: '84'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Mg
+    min: 24
+    max: 24
+    unit: mg/L
+    original:
+      min: 24
+      max: 24
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 48, Element Mg
+    quote: '24'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_S
+    min: 35
+    max: 35
+    unit: mg/L
+    original:
+      min: 35
+      max: 35
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 48, Element S
+    quote: '35'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Fe
+    min: 0.94
+    max: 0.94
+    unit: mg/L
+    original:
+      min: 0.94
+      max: 0.94
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 47, Element Fe
+    quote: '0.94'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Mn
+    min: 0.14
+    max: 0.14
+    unit: mg/L
+    original:
+      min: 0.14
+      max: 0.14
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 47, Element Mn
+    quote: '0.14'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Zn
+    min: 0.13
+    max: 0.13
+    unit: mg/L
+    original:
+      min: 0.13
+      max: 0.13
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 48, Element Zn
+    quote: '0.13'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Cu
+    min: 0.03
+    max: 0.03
+    unit: mg/L
+    original:
+      min: 0.03
+      max: 0.03
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 48, Element Cu
+    quote: '0.03'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_Mo
+    min: 0.03
+    max: 0.03
+    unit: mg/L
+    original:
+      min: 0.03
+      max: 0.03
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, Final Fertilizer Solution Concentrations, PDF-S. 48, Element Mo
+    quote: '0.03'
+    confidence: medium
+    comment: Rezept Cornell CEA Salat; ppm der wässrigen Endlösung als mg/L übernommen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: ec
+    min: 1.2
+    max: 1.2
+    unit: mS/cm
+    original:
+      min: 1200
+      max: 1200
+      unit: µS/cm
+    basis: addition
+    stage: seedling
+    system: substrate
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 21, Day 1 – Environmental Adjustment
+    quote: '1200'
+    confidence: medium
+    comment: Cornell CEA; EC-Zugabe über dem Ausgangswasser.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: ph
+    min: 5.6
+    max: 6
+    unit: pH
+    original:
+      min: 5.6
+      max: 6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 18, pH
+    quote: "5.6-\n6.0"
+    confidence: high
+    comment: null
+  - crop: Lactuca sativa
+    variety: null
+    quantity: dli
+    min: 17
+    max: 17
+    unit: mol/m²/d
+    original:
+      min: 17
+      max: 17
+      unit: mol/m²/d
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 19, Set-points, Light
+    quote: '17'
+    confidence: high
+    comment: Cornell CEA Produktionsziel; Sonnenlicht plus Zusatzlicht.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: day_temperature_optimum
+    min: 24
+    max: 24
+    unit: °C
+    original:
+      min: 24
+      max: 24
+      unit: °C
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 19, Set-points, Air Temperature
+    quote: '24'
+    confidence: high
+    comment: Sollwert in °C aus der Quelle; dort zusätzlich 75 °F (gerundet).
+  - crop: Lactuca sativa
+    variety: null
+    quantity: night_temperature_optimum
+    min: 19
+    max: 19
+    unit: °C
+    original:
+      min: 19
+      max: 19
+      unit: °C
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 19, Set-points, Air Temperature
+    quote: '19'
+    confidence: high
+    comment: Sollwert in °C aus der Quelle; dort zusätzlich 65 °F (gerundet).
+  - crop: Lactuca sativa
+    variety: null
+    quantity: humidity
+    min: 50
+    max: 70
+    unit: '% rF'
+    original:
+      min: 50
+      max: 70
+      unit: '% rF'
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 19, Set-points, Relative Humidity
+    quote: '50'
+    confidence: high
+    comment: Obergrenze 70 % aus derselben Tabellenzeile.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: propagation_duration
+    min: 11
+    max: 11
+    unit: Tage
+    original:
+      min: 11
+      max: 11
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 20, Production / Germination Area Stage
+    quote: '11'
+    confidence: high
+    comment: null
+  - crop: Lactuca sativa
+    variety: null
+    quantity: harvest_begin_day
+    min: 35
+    max: 35
+    unit: Tage
+    original:
+      min: 35
+      max: 35
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 20, Production
+    quote: '35'
+    confidence: high
+    comment: Aussaat bis Ernte im klimatisierten Cornell-Verfahren.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 20
+    max: 20
+    unit: °C
+    original:
+      min: 20
+      max: 20
+      unit: °C
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 20, Day 0 – Sowing
+    quote: 20C
+    confidence: medium
+    comment: Protokoll-Solltemperatur, kein gemessenes Kardinaloptimum.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: photoperiod
+    min: 24
+    max: 24
+    unit: h
+    original:
+      min: 24
+      max: 24
+      unit: h
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_cornell_lettuce
+    where: PDF-S. 20, Day 0 – Sowing
+    quote: '24'
+    confidence: high
+    comment: Nur Anzuchtprotokoll; keine allgemeine Pflicht-Dauerbeleuchtung.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: plant_spacing
+    min: 0.25
+    max: 0.25
+    unit: m
+    original:
+      min: 25
+      max: 25
+      unit: cm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_lwg_hydro
+    where: Wasserbeet – Do it yourself
+    quote: 25 cm
+    confidence: medium
+    comment: Ungefährer Lochmittenabstand.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 15
+    max: 18
+    unit: °C
+    original:
+      min: 15
+      max: 18
+      unit: °C
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_horti_lettuce
+    where: Saatgut und Keimung, Kopfsalat Saatgutdaten
+    quote: 15 - 18°C
+    confidence: medium
+    comment: Quelle nennt geeignete Keimtemperatur; betrifft Kopfsalat.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: germination_days
+    min: 8
+    max: 8
+    unit: Tage
+    original:
+      min: 8
+      max: 8
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_horti_lettuce
+    where: Saatgutdaten, Keimdauer bei 15 °C
+    quote: 8 Tage
+    confidence: medium
+    comment: Bei 15 °C; nicht mit wärmerer Cornell-Anzucht gleichsetzen.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: heat_stress_max
+    min: 25
+    max: 25
+    unit: °C
+    original:
+      min: 25
+      max: 25
+      unit: °C
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_horti_lettuce
+    where: Ernteverfrühung, Kopffüllung
+    quote: 25°C
+    confidence: medium
+    comment: Oberhalb davon gefährdete Kopffüllung unter Bedeckung; keine letale Grenze.
+  - crop: Lactuca sativa
+    variety: null
+    quantity: piece_weight
+    min: 0.35
+    max: 0.35
+    unit: kg
+    original:
+      min: 350
+      max: 350
+      unit: g
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_horti_lettuce
+    where: Ernteverfrühung, Pfalz
+    quote: 350 g
+    confidence: medium
+    comment: Ungefährer Erntebeginn-Marktwert für Kopfsalat; keine Hydroponik-Ertragsprognose.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_N
+    min: 140
+    max: 140
+    unit: mg/L
+    original:
+      min: 140
+      max: 140
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, N, Standardbehandlung K200
+    quote: '140'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_P
+    min: 50
+    max: 50
+    unit: mg/L
+    original:
+      min: 50
+      max: 50
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, P, Standardbehandlung K200
+    quote: '50'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_K
+    min: 200
+    max: 200
+    unit: mg/L
+    original:
+      min: 200
+      max: 200
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, K, Standardbehandlung K200
+    quote: '200'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Ca
+    min: 100
+    max: 100
+    unit: mg/L
+    original:
+      min: 100
+      max: 100
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Ca, Standardbehandlung K200
+    quote: '100'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Mg
+    min: 40
+    max: 40
+    unit: mg/L
+    original:
+      min: 40
+      max: 40
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Mg, Standardbehandlung K200
+    quote: '40'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_S
+    min: 102
+    max: 102
+    unit: mg/L
+    original:
+      min: 102
+      max: 102
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, S, Standardbehandlung K200
+    quote: '102'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Fe
+    min: 0.22
+    max: 0.22
+    unit: mg/L
+    original:
+      min: 0.22
+      max: 0.22
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Fe, Standardbehandlung K200
+    quote: '0.22'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Mn
+    min: 0.274
+    max: 0.274
+    unit: mg/L
+    original:
+      min: 0.274
+      max: 0.274
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Mn, Standardbehandlung K200
+    quote: '0.274'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Zn
+    min: 0.131
+    max: 0.131
+    unit: mg/L
+    original:
+      min: 0.131
+      max: 0.131
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Zn, Standardbehandlung K200
+    quote: '0.131'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_B
+    min: 0.27
+    max: 0.27
+    unit: mg/L
+    original:
+      min: 0.27
+      max: 0.27
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, B, Standardbehandlung K200
+    quote: '0.27'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Cu
+    min: 0.032
+    max: 0.032
+    unit: mg/L
+    original:
+      min: 0.032
+      max: 0.032
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Cu, Standardbehandlung K200
+    quote: '0.032'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_Mo
+    min: 0.0096
+    max: 0.0096
+    unit: mg/L
+    original:
+      min: 0.0096
+      max: 0.0096
+      unit: mg/L
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, Mo, Standardbehandlung K200
+    quote: '0.0096'
+    confidence: high
+    comment: Rezept D’Imperio et al. 2019, K200; Baby-Leaf-Referenz, kein allgemeines Kultur-Optimum.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_NO3_N
+    min: 112
+    max: 112
+    unit: mg/L
+    original:
+      min: 80
+      max: 80
+      unit: '% des N gesamt'
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: "Abschnitt 2.1, N gesamt und NO3-N:NH4-N"
+    quote: "80:20"
+    confidence: medium
+    comment: Rezept K200; 140 mg/L Gesamt-N × 80/100 = 112 mg/L NO3-N; keine Rundung.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: nutrient_NH4_N
+    min: 28
+    max: 28
+    unit: mg/L
+    original:
+      min: 20
+      max: 20
+      unit: '% des N gesamt'
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: "Abschnitt 2.1, N gesamt und NO3-N:NH4-N"
+    quote: "80:20"
+    confidence: medium
+    comment: Rezept K200; 140 mg/L Gesamt-N × 20/100 = 28 mg/L NH4-N; keine Rundung.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: ph
+    min: 5.5
+    max: 6
+    unit: pH
+    original:
+      min: 5.5
+      max: 6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Abschnitt 2.1, Druck-S. 3, NS pH
+    quote: 5.5–6.0
+    confidence: high
+    comment: null
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: Rhubarb chard
+    quantity: yield_per_area
+    min: 2.936
+    max: 2.936
+    unit: kg/m²
+    original:
+      min: 2936
+      max: 2936
+      unit: g/m²
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Table 2, Swiss chard, K200, Fresh Weight (g/m²)
+    quote: '2936'
+    confidence: medium
+    comment: Baby-Leaf-Sprossfrischmasse der K200-Behandlung; kein Jahresertrag.
+  - crop: Spinacia oleracea
+    variety: Squirrel
+    quantity: yield_per_area
+    min: 2.436
+    max: 2.436
+    unit: kg/m²
+    original:
+      min: 2436
+      max: 2436
+      unit: g/m²
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cnr_babyleaf
+    where: Table 2, Spinach, K200, Fresh Weight (g/m²)
+    quote: '2436'
+    confidence: medium
+    comment: Baby-Leaf-Sprossfrischmasse der K200-Behandlung; kein Jahresertrag.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: null
+    quantity: plant_spacing
+    min: 0.1016
+    max: 0.1524
+    unit: m
+    original:
+      min: 4
+      max: 6
+      unit: inch
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_umn_chard
+    where: Planting, Direct seeding / Transplanting
+    quote: four to six inches
+    confidence: medium
+    comment: Abstand innerhalb der Reihe; Reihenabstand gesondert, nicht daraus Pflanzen/m² ableiten.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: null
+    quantity: propagation_duration
+    min: 28
+    max: 28
+    unit: Tage
+    original:
+      min: 4
+      max: 4
+      unit: Wochen
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_umn_chard
+    where: Planting, Transplanting
+    quote: four weeks
+    confidence: medium
+    comment: null
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: plant_spacing
+    min: 0.0508
+    max: 0.1016
+    unit: m
+    original:
+      min: 2
+      max: 4
+      unit: inch
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_umn_chard
+    where: Planting, Direct seeding
+    quote: two to four inches
+    confidence: medium
+    comment: Innerhalb der Reihe.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: succession_interval
+    min: 7
+    max: 14
+    unit: Tage
+    original:
+      min: 1
+      max: 2
+      unit: Wochen
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_umn_chard
+    where: Planting, Direct seeding
+    quote: one to two weeks
+    confidence: medium
+    comment: Frühjahrs-Folgesaaten; dort Minnesota, kein deutscher Monatskalender.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_N
+    min: 125
+    max: 125
+    unit: mg/L
+    original:
+      min: 125
+      max: 125
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element N
+    quote: '125'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_P
+    min: 31
+    max: 31
+    unit: mg/L
+    original:
+      min: 31
+      max: 31
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element P
+    quote: '31'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_K
+    min: 215
+    max: 215
+    unit: mg/L
+    original:
+      min: 215
+      max: 215
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element K
+    quote: '215'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Ca
+    min: 84
+    max: 84
+    unit: mg/L
+    original:
+      min: 84
+      max: 84
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Ca
+    quote: '84'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Mg
+    min: 24
+    max: 24
+    unit: mg/L
+    original:
+      min: 24
+      max: 24
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Mg
+    quote: '24'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_S
+    min: 35
+    max: 35
+    unit: mg/L
+    original:
+      min: 35
+      max: 35
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element S
+    quote: '35'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Fe
+    min: 0.94
+    max: 0.94
+    unit: mg/L
+    original:
+      min: 0.94
+      max: 0.94
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Fe
+    quote: '0.94'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Mn
+    min: 0.14
+    max: 0.14
+    unit: mg/L
+    original:
+      min: 0.14
+      max: 0.14
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Mn
+    quote: '0.14'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Zn
+    min: 0.13
+    max: 0.13
+    unit: mg/L
+    original:
+      min: 0.13
+      max: 0.13
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Zn
+    quote: '0.13'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Cu
+    min: 0.03
+    max: 0.03
+    unit: mg/L
+    original:
+      min: 0.03
+      max: 0.03
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Cu
+    quote: '0.03'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_Mo
+    min: 0.03
+    max: 0.03
+    unit: mg/L
+    original:
+      min: 0.03
+      max: 0.03
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, Element Mo
+    quote: '0.03'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: ec
+    min: 1.2
+    max: 1.4
+    unit: mS/cm
+    original:
+      min: 1200
+      max: 1400
+      unit: µS/cm
+    basis: addition
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 17, Set-points, EC
+    quote: '1300'
+    confidence: medium
+    comment: 1300 ± 100 µS/cm über Ausgangswasser; ±-Grenzen exakt aufgelöst. Abweichende dS/m-Angabe auf PDF-S.
+      8 nicht als Korrektur verwendet.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: ph
+    min: 5.6
+    max: 6
+    unit: pH
+    original:
+      min: 5.6
+      max: 6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 17, Set-points, pH
+    quote: 5.6-6
+    confidence: high
+    comment: null
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: dli
+    min: 17
+    max: 22
+    unit: mol/m²/d
+    original:
+      min: 17
+      max: 22
+      unit: mol/m²/d
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 17, Set-points, Light
+    quote: 17 - 22
+    confidence: high
+    comment: Produktionsbereich laut Sollwerttabelle; an anderer Stelle lediglich Mindestziel genannt.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: day_temperature_optimum
+    min: 24
+    max: 24
+    unit: °C
+    original:
+      min: 24
+      max: 24
+      unit: °C
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 17, Set-points, Air Temperature
+    quote: '24'
+    confidence: high
+    comment: Cornell-Verfahrenssollwert; zusätzlich gerundet 75 °F im Original.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: night_temperature_optimum
+    min: 19
+    max: 19
+    unit: °C
+    original:
+      min: 19
+      max: 19
+      unit: °C
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 17, Set-points, Air Temperature
+    quote: '19'
+    confidence: high
+    comment: Cornell-Verfahrenssollwert; zusätzlich gerundet 65 °F im Original.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: humidity
+    min: 50
+    max: 70
+    unit: '% rF'
+    original:
+      min: 50
+      max: 70
+      unit: '% rF'
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 17, Set-points, Relative Humidity
+    quote: '50'
+    confidence: high
+    comment: Obergrenze 70 % aus derselben Zeile.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: root_zone_temperature_optimum
+    min: 15
+    max: 20
+    unit: °C
+    original:
+      min: 15
+      max: 20
+      unit: °C
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 14, Temperature
+    quote: 15-20
+    confidence: low
+    comment: Empfohlener Wasserbereich in °C; dieselbe Passage nennt inkonsistent 50–68 °F. Kein gesichertes physiologisches
+      Optimum; nicht automatisch freigeben.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: root_zone_temperature_optimum
+    min: 10
+    max: 20
+    unit: °C
+    original:
+      min: 50
+      max: 68
+      unit: °F
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 14, Temperature
+    quote: 50-68 F
+    confidence: low
+    comment: Exakte Umrechnung des Fahrenheit-Bereichs derselben Passage; widerspricht deren Untergrenze in °C.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: germination_days
+    min: 2
+    max: 2
+    unit: Tage
+    original:
+      min: 2
+      max: 2
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_cornell_spinach
+    where: PDF-S. 18, Spinach Production / Germination Area Stage
+    quote: '2'
+    confidence: high
+    comment: Anzucht-Protokolldauer bis zum Floaten, nicht allgemeine garantierte Keimdauer.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: harvest_begin_day
+    min: 14
+    max: 14
+    unit: Tage
+    original:
+      min: 14
+      max: 14
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: PDF-S. 18, Spinach Production
+    quote: '14'
+    confidence: low
+    comment: Dort Ernte an Produktionstag 14; PDF-S. 8/9 nennt dagegen 14 Tage im Becken. Zeitbezug widersprüchlich.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 18
+    max: 21
+    unit: °C
+    original:
+      min: 18
+      max: 21
+      unit: °C
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_uga_spinach
+    where: Einleitung, optimal temperatures for spinach seed germination
+    quote: 65–70 °F (18–21 °C)
+    confidence: high
+    comment: Vom Autor gerundetes Celsiusintervall unverändert übernommen; Original enthält zusätzlich Fahrenheit.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 12.777777777777779
+    max: 18.333333333333332
+    unit: °C
+    original:
+      min: 55
+      max: 65
+      unit: °F
+    basis: null
+    stage: seedling
+    system: soil
+    source: bg_src_usu_spinach
+    where: Plants, seeds germinate best
+    quote: 55-65 degrees F
+    confidence: medium
+    comment: (°F−32)×5/9; periodische Dezimalzahlen in IEEE-754-Ausgabe, nicht auf ganze °C gerundet.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: germination_days
+    min: 7
+    max: 10
+    unit: Tage
+    original:
+      min: 7
+      max: 10
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: soil
+    source: bg_src_usu_spinach
+    where: Plants, time to emerge
+    quote: 7-10 days
+    confidence: high
+    comment: null
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: propagation_duration
+    min: 35
+    max: 42
+    unit: Tage
+    original:
+      min: 5
+      max: 6
+      unit: Wochen
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_usu_spinach
+    where: Plants, transplant size
+    quote: 5-6 weeks
+    confidence: medium
+    comment: null
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: plant_spacing
+    min: 0.0762
+    max: 0.0762
+    unit: m
+    original:
+      min: 3
+      max: 3
+      unit: inch
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_usu_spinach
+    where: Planting and Spacing, in-row
+    quote: 3 inches
+    confidence: medium
+    comment: Innerhalb der Reihe.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: per_capita_consumption
+    min: 1.7
+    max: 1.7
+    unit: kg/Person/Jahr
+    original:
+      min: 1.7
+      max: 1.7
+      unit: kg/Person/Jahr
+    basis: null
+    stage: null
+    system: null
+    source: bg_src_ble_consumption
+    where: Einseitige Tabelle, Zeile Spinat, Wirtschaftsjahr 2020/2021
+    quote: 1,7
+    confidence: high
+    comment: Historischer vorläufiger BLE-Verbrauch; Frischgemüse und Erzeugnisse in Frischgewicht, Marktgemüseanbau.
+      Kein aktueller Verbrauchswert.
+  - crop: Brassica juncea
+    variety: null
+    quantity: ec
+    min: 1.5
+    max: 1.5
+    unit: mS/cm
+    original:
+      min: 1.5
+      max: 1.5
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: null
+    source: bg_src_mustard_light
+    where: Materials and Methods, Plant Materials and Growth Conditions
+    quote: '1.5'
+    confidence: medium
+    comment: Hoagland im geschlossenen hydroponischen Versuch; kein systemübergreifendes Optimum.
+  - crop: Brassica juncea
+    variety: null
+    quantity: ph
+    min: 6
+    max: 6
+    unit: pH
+    original:
+      min: 6
+      max: 6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: null
+    source: bg_src_mustard_light
+    where: Materials and Methods, nutrient solution
+    quote: '6.0'
+    confidence: high
+    comment: Hoagland-Versuchswert.
+  - crop: Brassica juncea
+    variety: null
+    quantity: ppfd
+    min: 300
+    max: 300
+    unit: µmol/m²/s
+    original:
+      min: 300
+      max: 300
+      unit: µmol/m²/s
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_mustard_light
+    where: Abstract / Conclusions, beste geprüfte Lichtkombination
+    quote: '300'
+    confidence: high
+    comment: Bester geprüfter Blattwachstums-/Anthocyaninwert mit zugehörigem Lichttag; keine allgemeine Obergrenze.
+  - crop: Brassica juncea
+    variety: null
+    quantity: photoperiod
+    min: 16
+    max: 16
+    unit: h
+    original:
+      min: 16
+      max: 16
+      unit: h
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_mustard_light
+    where: Abstract / Conclusions, light/dark
+    quote: 16/8
+    confidence: high
+    comment: Lichtanteil der besten geprüften Kombination.
+  - crop: Brassica juncea
+    variety: null
+    quantity: dark_period
+    min: 8
+    max: 8
+    unit: h
+    original:
+      min: 8
+      max: 8
+      unit: h
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_mustard_light
+    where: Abstract / Conclusions, light/dark
+    quote: 16/8
+    confidence: high
+    comment: Ununterbrochener Dunkelanteil des Versuchstags; kein Nachweis einer biologisch notwendigen Mindestnacht.
+  - crop: Brassica juncea
+    variety: null
+    quantity: dli
+    min: 17.2
+    max: 17.2
+    unit: mol/m²/d
+    original:
+      min: 17.2
+      max: 17.2
+      unit: mol/m²/d
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_mustard_light
+    where: Table 1, 300 PPFD / 16 h
+    quote: '17.2'
+    confidence: high
+    comment: Von der Quelle gerundeter DLI; nicht still zu 17.28 korrigiert.
+  - crop: Brassica juncea
+    variety: null
+    quantity: propagation_duration
+    min: 9
+    max: 9
+    unit: Tage
+    original:
+      min: 9
+      max: 9
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_mustard_light
+    where: Materials and Methods, nursery period
+    quote: 9 days
+    confidence: high
+    comment: Anzucht auf Urethanschwamm; keine reine Keimdauer.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_N
+    min: 120
+    max: 120
+    unit: mg/L
+    original:
+      min: 120
+      max: 120
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, N
+    quote: '120'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_P
+    min: 20
+    max: 20
+    unit: mg/L
+    original:
+      min: 20
+      max: 20
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, P
+    quote: '20'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_K
+    min: 128
+    max: 128
+    unit: mg/L
+    original:
+      min: 128
+      max: 128
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, K
+    quote: '128'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_Ca
+    min: 72
+    max: 72
+    unit: mg/L
+    original:
+      min: 72
+      max: 72
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, Ca
+    quote: '72'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_Mg
+    min: 40
+    max: 40
+    unit: mg/L
+    original:
+      min: 40
+      max: 40
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, Mg
+    quote: '40'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_S
+    min: 53
+    max: 53
+    unit: mg/L
+    original:
+      min: 53
+      max: 53
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, S
+    quote: '53'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_Fe
+    min: 4
+    max: 4
+    unit: mg/L
+    original:
+      min: 4
+      max: 4
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, Fe
+    quote: '4'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_Mn
+    min: 0.08
+    max: 0.08
+    unit: mg/L
+    original:
+      min: 0.08
+      max: 0.08
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, Mn
+    quote: '0.08'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_Cu
+    min: 0.08
+    max: 0.08
+    unit: mg/L
+    original:
+      min: 0.08
+      max: 0.08
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, Cu
+    quote: '0.08'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_B
+    min: 0.16
+    max: 0.16
+    unit: mg/L
+    original:
+      min: 0.16
+      max: 0.16
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, B
+    quote: '0.16'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: nutrient_Zn
+    min: 0.8
+    max: 0.8
+    unit: mg/L
+    original:
+      min: 0.8
+      max: 0.8
+      unit: mg/L
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, modifizierte Hoagland-Lösung, Zn
+    quote: '0.8'
+    confidence: high
+    comment: Nur Microgreens ab Austausch des Keimwassers; berichtete mittlere Rezeptkonzentration, kein Sollwert
+      für ausgewachsene Blattpflanzen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: ec
+    min: 1.3
+    max: 1.7
+    unit: mS/cm
+    original:
+      min: 1.3
+      max: 1.7
+      unit: mS/cm
+    basis: total
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, nutrient solution
+    quote: 1.3–1.7
+    confidence: high
+    comment: Nur Microgreens, modifizierte Hoagland-Lösung.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: ph
+    min: 5.5
+    max: 6.5
+    unit: pH
+    original:
+      min: 5.5
+      max: 6.5
+      unit: pH
+    basis: nutrient_solution
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abschnitt 4.1, nutrient solution
+    quote: 5.5–6.5
+    confidence: high
+    comment: Nur Microgreens.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: photoperiod
+    min: 18
+    max: 18
+    unit: h
+    original:
+      min: 18
+      max: 18
+      unit: h
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abstract, cultivation conditions
+    quote: 18 h
+    confidence: high
+    comment: Microgreens-Versuch; PPFD wegen Widerspruch zwischen Abstract und Methode ausgelassen.
+  - crop: Brassica juncea
+    variety: Red Lace
+    quantity: humidity
+    min: 55
+    max: 65
+    unit: '% rF'
+    original:
+      min: 55
+      max: 65
+      unit: '% rF'
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_mustard_micro
+    where: Abstract / Abschnitt 4.1, relative humidity
+    quote: 60% ± 5%
+    confidence: medium
+    comment: Microgreens; berichteten Schwankungsbereich exakt aufgelöst.
+  - crop: Brassica juncea
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 12.777777777777779
+    max: 18.333333333333332
+    unit: °C
+    original:
+      min: 55
+      max: 65
+      unit: °F
+    basis: null
+    stage: seedling
+    system: soil
+    source: bg_src_usu_mustard
+    where: Plants, seeds germinate best
+    quote: 55-65°F
+    confidence: medium
+    comment: (°F−32)×5/9; periodische Dezimaldarstellung.
+  - crop: Brassica juncea
+    variety: null
+    quantity: germination_days
+    min: 7
+    max: 10
+    unit: Tage
+    original:
+      min: 7
+      max: 10
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: soil
+    source: bg_src_usu_mustard
+    where: Plants, time to emerge
+    quote: 7-10 days
+    confidence: high
+    comment: null
+  - crop: Brassica juncea
+    variety: null
+    quantity: propagation_duration
+    min: 35
+    max: 42
+    unit: Tage
+    original:
+      min: 5
+      max: 6
+      unit: Wochen
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_usu_mustard
+    where: Plants, transplant size
+    quote: 5-6 weeks
+    confidence: medium
+    comment: null
+  - crop: Brassica juncea
+    variety: null
+    quantity: plant_spacing
+    min: 0.0762
+    max: 0.0762
+    unit: m
+    original:
+      min: 3
+      max: 3
+      unit: inch
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_usu_mustard
+    where: Planting and Spacing, in-row
+    quote: 3 inches
+    confidence: medium
+    comment: Reiheninterner Abstand.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: ec
+    min: 1.4
+    max: 1.8
+    unit: mS/cm
+    original:
+      min: 1.4
+      max: 1.8
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: tower
+    source: bg_src_kale_design
+    where: Plant growing, EC control
+    quote: 1.4 and 1.8
+    confidence: high
+    comment: Versuchsbereich für Oldenbor F1 und Redbor F1; im Text var. acephala, hier der vorgegebenen Grünkohl-Kultur
+      zugeordnet; keine neue Kultur.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: ph
+    min: 5.5
+    max: 6.5
+    unit: pH
+    original:
+      min: 5.5
+      max: 6.5
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: tower
+    source: bg_src_kale_design
+    where: Plant growing, pH control
+    quote: 5.5 and 6.5
+    confidence: high
+    comment: Gleiche Lösung auch im dreilagigen horizontalen Hydroponiksystem.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: transplant_to_harvest
+    min: 30
+    max: 30
+    unit: Tage
+    original:
+      min: 30
+      max: 30
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: tower
+    source: bg_src_kale_design
+    where: Plant growing, harvest
+    quote: 30-day
+    confidence: high
+    comment: Experimentelle Endernte junger Pflanzen; keine garantierte erste Ernte im Hobbyhaus.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: plant_spacing
+    min: 0.05
+    max: 0.05
+    unit: m
+    original:
+      min: 5
+      max: 5
+      unit: cm
+    basis: null
+    stage: vegetative
+    system: tower
+    source: bg_src_kale_design
+    where: Fig. 7 caption, vertical tower, in-row
+    quote: 5 cm
+    confidence: medium
+    comment: Abstand innerhalb der Reihe im konkreten Turm; kein universeller Turmlochabstand.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: nutrient_Fe
+    min: 2.8
+    max: 2.8
+    unit: mg/L
+    original:
+      min: 2.8
+      max: 2.8
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Fe
+    quote: '2.80'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: nutrient_B
+    min: 0.32
+    max: 0.32
+    unit: mg/L
+    original:
+      min: 0.32
+      max: 0.32
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients B
+    quote: '0.32'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: nutrient_Mn
+    min: 0.77
+    max: 0.77
+    unit: mg/L
+    original:
+      min: 0.77
+      max: 0.77
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Mn
+    quote: '0.77'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: nutrient_Cu
+    min: 0.04
+    max: 0.04
+    unit: mg/L
+    original:
+      min: 0.04
+      max: 0.04
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Cu
+    quote: '0.04'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: nutrient_Zn
+    min: 0.02
+    max: 0.02
+    unit: mg/L
+    original:
+      min: 0.02
+      max: 0.02
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Zn
+    quote: '0.02'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: nutrient_Mo
+    min: 0.02
+    max: 0.02
+    unit: mg/L
+    original:
+      min: 0.02
+      max: 0.02
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Mo
+    quote: '0.02'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: ppfd
+    min: 115
+    max: 125
+    unit: µmol/m²/s
+    original:
+      min: 115
+      max: 125
+      unit: µmol/m²/s
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, average PPFD
+    quote: '120'
+    confidence: medium
+    comment: Versuchswert 120 ± 5; Schwankungsgrenzen, kein nachgewiesenes Lichtoptimum.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: photoperiod
+    min: 14
+    max: 14
+    unit: h
+    original:
+      min: 14
+      max: 14
+      unit: h
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, diurnal light conditions
+    quote: '14'
+    confidence: high
+    comment: Versuchsbeleuchtung.
+  - crop: Brassica oleracea var. sabellica
+    variety: null
+    quantity: dark_period
+    min: 10
+    max: 10
+    unit: h
+    original:
+      min: 10
+      max: 10
+      unit: h
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, diurnal light conditions
+    quote: '10'
+    confidence: high
+    comment: Versuchs-Dunkelphase; keine nachgewiesene Mindestnacht.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: nutrient_Fe
+    min: 2.8
+    max: 2.8
+    unit: mg/L
+    original:
+      min: 2.8
+      max: 2.8
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Fe
+    quote: '2.80'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: nutrient_B
+    min: 0.32
+    max: 0.32
+    unit: mg/L
+    original:
+      min: 0.32
+      max: 0.32
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients B
+    quote: '0.32'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: nutrient_Mn
+    min: 0.77
+    max: 0.77
+    unit: mg/L
+    original:
+      min: 0.77
+      max: 0.77
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Mn
+    quote: '0.77'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: nutrient_Cu
+    min: 0.04
+    max: 0.04
+    unit: mg/L
+    original:
+      min: 0.04
+      max: 0.04
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Cu
+    quote: '0.04'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: nutrient_Zn
+    min: 0.02
+    max: 0.02
+    unit: mg/L
+    original:
+      min: 0.02
+      max: 0.02
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Zn
+    quote: '0.02'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: nutrient_Mo
+    min: 0.02
+    max: 0.02
+    unit: mg/L
+    original:
+      min: 0.02
+      max: 0.02
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, Nutrient Absorption Measurement, micronutrients Mo
+    quote: '0.02'
+    confidence: medium
+    comment: Versuchsrezept nach Steiner-Verhältnis; ppm der Endlösung als mg/L. System im Methodentext nicht eindeutig
+      NFT/DWC benannt.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: ppfd
+    min: 115
+    max: 125
+    unit: µmol/m²/s
+    original:
+      min: 115
+      max: 125
+      unit: µmol/m²/s
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, average PPFD
+    quote: '120'
+    confidence: medium
+    comment: Versuchswert 120 ± 5; Schwankungsgrenzen, kein nachgewiesenes Lichtoptimum.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: photoperiod
+    min: 14
+    max: 14
+    unit: h
+    original:
+      min: 14
+      max: 14
+      unit: h
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, diurnal light conditions
+    quote: '14'
+    confidence: high
+    comment: Versuchsbeleuchtung.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: dark_period
+    min: 10
+    max: 10
+    unit: h
+    original:
+      min: 10
+      max: 10
+      unit: h
+    basis: null
+    stage: vegetative
+    system: null
+    source: bg_src_brassica_dosing
+    where: Materials and Methods, diurnal light conditions
+    quote: '10'
+    confidence: high
+    comment: Versuchs-Dunkelphase; keine nachgewiesene Mindestnacht.
+  - crop: Brassica rapa subsp. chinensis
+    variety: Shanghaiqing
+    quantity: ec
+    min: 1.8
+    max: 1.8
+    unit: mS/cm
+    original:
+      min: 1.8
+      max: 1.8
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: substrate
+    source: bg_src_pak_ec
+    where: Abstract / Conclusions, best growth-and-quality treatment
+    quote: EC1.8
+    confidence: high
+    comment: Diskrete getestete Behandlung; Qualitäts-/Wachstumskompromiss, kein bewiesener kontinuierlicher Optimalbereich.
+  - crop: Brassica rapa subsp. chinensis
+    variety: Shanghaiqing
+    quantity: ec
+    min: 2.4
+    max: 2.4
+    unit: mS/cm
+    original:
+      min: 2.4
+      max: 2.4
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: substrate
+    source: bg_src_pak_ec
+    where: Abstract / Conclusions, best growth-and-quality treatment
+    quote: EC2.4
+    confidence: high
+    comment: Diskrete getestete Behandlung; Qualitäts-/Wachstumskompromiss, kein bewiesener kontinuierlicher Optimalbereich.
+  - crop: Brassica rapa subsp. chinensis
+    variety: Shanghaiqing
+    quantity: ec
+    min: 1.2
+    max: 1.2
+    unit: mS/cm
+    original:
+      min: 1.2
+      max: 1.2
+      unit: dS/m
+    basis: total
+    stage: seedling
+    system: substrate
+    source: bg_src_pak_ec
+    where: Materials and methods, Nutrient solutions before treatment
+    quote: EC1.2
+    confidence: high
+    comment: Jungpflanzenphase vor Beginn der EC-Behandlungen.
+  - crop: Brassica rapa subsp. chinensis
+    variety: Shanghaiqing
+    quantity: ph
+    min: 5.8
+    max: 5.8
+    unit: pH
+    original:
+      min: 5.8
+      max: 5.8
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: substrate
+    source: bg_src_pak_ec
+    where: Materials and methods, all nutrient solutions
+    quote: '5.8'
+    confidence: high
+    comment: null
+  - crop: Brassica rapa subsp. chinensis
+    variety: Shanghaiqing
+    quantity: seeds_per_cell
+    min: 2
+    max: 4
+    unit: Samen/Zelle
+    original:
+      min: 2
+      max: 4
+      unit: Samen/Zelle
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_pak_ec
+    where: Plant materials and experimental design, Grodan blocks
+    quote: 2–4 seeds/ block
+    confidence: high
+    comment: Je Steinwollblock im Versuch, keine Empfehlung für wesentlich kleinere Anzuchtwürfel.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: plant_spacing
+    min: 0.3
+    max: 0.3
+    unit: m
+    original:
+      min: 30
+      max: 30
+      unit: cm
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_lwg_pak
+    where: Kultur, Pflanzabstand, in der Reihe
+    quote: 30 cm
+    confidence: medium
+    comment: Reihenabstand abweichend; nicht mit Abstand innerhalb der Reihe zusammengefasst.
+  - crop: Brassica rapa subsp. chinensis
+    variety: null
+    quantity: total_growth_days
+    min: 50
+    max: 65
+    unit: Tage
+    original:
+      min: 50
+      max: 65
+      unit: Tage
+    basis: null
+    stage: whole_crop
+    system: field
+    source: bg_src_lwg_pak
+    where: Kultur, Kulturdauer
+    quote: 50 bis 65 Tage
+    confidence: medium
+    comment: Zeitbasis im Merkblatt nicht ausdrücklich definiert; nicht als Auspflanzen-bis-Ernte verwenden.
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: seeds_per_cell
+    min: 3
+    max: 3
+    unit: Samen/Zelle
+    original:
+      min: 3
+      max: 3
+      unit: Samen/Zelle
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, rockwool cylinders
+    quote: 3 seeds per cylinder
+    confidence: high
+    comment: null
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: plants_per_slot
+    min: 1
+    max: 1
+    unit: Pflanzen/Pflanzplatz
+    original:
+      min: 1
+      max: 1
+      unit: Pflanzen/Pflanzplatz
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, thinning after emergence
+    quote: one plant
+    confidence: high
+    comment: Je Steinwollzylinder nach Vereinzeln; kein Beleg für Turmlochbelegung.
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: humidity
+    min: 75
+    max: 75
+    unit: '% rF'
+    original:
+      min: 75
+      max: 75
+      unit: '% rF'
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, germination chamber
+    quote: 75%
+    confidence: high
+    comment: null
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: photoperiod
+    min: 16
+    max: 16
+    unit: h
+    original:
+      min: 16
+      max: 16
+      unit: h
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, germination chamber
+    quote: "16:8 h"
+    confidence: high
+    comment: "Lichtanteil des genannten Tag:Nacht-Zyklus."
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: dark_period
+    min: 8
+    max: 8
+    unit: h
+    original:
+      min: 8
+      max: 8
+      unit: h
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, germination chamber
+    quote: "16:8 h"
+    confidence: high
+    comment: Dunkelanteil des Versuchs; keine Mindestnacht nachgewiesen.
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: ph
+    min: 6
+    max: 6
+    unit: pH
+    original:
+      min: 6
+      max: 6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, nutrient solution maintenance
+    quote: '6'
+    confidence: high
+    comment: null
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: ec
+    min: 1.65
+    max: 1.65
+    unit: mS/cm
+    original:
+      min: 1.65
+      max: 1.65
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, nutrient solution maintenance
+    quote: '1.65'
+    confidence: high
+    comment: niedrige N-Behandlung; Prüfkonzentration, kein allgemeines EC-Optimum.
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: ec
+    min: 1.74
+    max: 1.74
+    unit: mS/cm
+    original:
+      min: 1.74
+      max: 1.74
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, nutrient solution maintenance
+    quote: '1.74'
+    confidence: high
+    comment: mittlere N-Behandlung; Prüfkonzentration, kein allgemeines EC-Optimum.
+  - crop: Diplotaxis tenuifolia
+    variety: Dragon’s Tongue
+    quantity: ec
+    min: 2.57
+    max: 2.57
+    unit: mS/cm
+    original:
+      min: 2.57
+      max: 2.57
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: substrate
+    source: bg_src_wildrocket_plasma
+    where: 2.1, nutrient solution maintenance
+    quote: '2.57'
+    confidence: high
+    comment: hohe N-Behandlung; Prüfkonzentration, kein allgemeines EC-Optimum.
+  - crop: Diplotaxis tenuifolia
+    variety: null
+    quantity: germination_temperature_min
+    min: 5
+    max: 5
+    unit: °C
+    original:
+      min: 5
+      max: 5
+      unit: °C
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_rocket
+    where: Saatgutdaten, Rucola selvatica
+    quote: 5 - 30°C
+    confidence: medium
+    comment: Untere Grenze des publizierten Keimbereichs, kein eigener Kardinalversuch.
+  - crop: Diplotaxis tenuifolia
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 18
+    max: 22
+    unit: °C
+    original:
+      min: 18
+      max: 22
+      unit: °C
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_rocket
+    where: Saatgutdaten, Rucola selvatica
+    quote: 18 - 22°C
+    confidence: medium
+    comment: null
+  - crop: Eruca vesicaria subsp. sativa
+    variety: null
+    quantity: germination_temperature_min
+    min: 5
+    max: 5
+    unit: °C
+    original:
+      min: 5
+      max: 5
+      unit: °C
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_rocket
+    where: Saatgutdaten, Rucola coltivata
+    quote: 5-30°C
+    confidence: medium
+    comment: Untere Grenze des publizierten Keimbereichs, kein eigener Kardinalversuch.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 18
+    max: 22
+    unit: °C
+    original:
+      min: 18
+      max: 22
+      unit: °C
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_rocket
+    where: Saatgutdaten, Rucola coltivata
+    quote: 18 - 22°C
+    confidence: medium
+    comment: null
+  - crop: Diplotaxis tenuifolia
+    variety: null
+    quantity: germination_days
+    min: 10
+    max: 14
+    unit: Tage
+    original:
+      min: 10
+      max: 14
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_rocket
+    where: Saatgutdaten, Rucola selvatica, bei 20 °C
+    quote: 10-14 Tagen
+    confidence: medium
+    comment: Bei 20 °C.
+  - crop: Diplotaxis tenuifolia
+    variety: null
+    quantity: germination_days
+    min: 7
+    max: 7
+    unit: Tage
+    original:
+      min: 7
+      max: 7
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: field
+    source: bg_src_horti_rocket
+    where: Anbau im Freiland, Keimung und Feldaufgang im Sommer
+    quote: 7 Tage
+    confidence: medium
+    comment: Ungefährer Sommerwert, abweichend von Tabelle; beide erhalten.
+  - crop: Diplotaxis tenuifolia
+    variety: null
+    quantity: plants_per_m2
+    min: 1000
+    max: 1000
+    unit: Pflanzen/m²
+    original:
+      min: 1000
+      max: 1000
+      unit: Pflanzen/m²
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_horti_rocket
+    where: Anbau im Freiland, Bestandsdichte
+    quote: '1.000'
+    confidence: medium
+    comment: Dichte Direktsaat für Schnittware; nicht für einzelne Turmpflanzen.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: null
+    quantity: plant_spacing
+    min: 0.0762
+    max: 0.1524
+    unit: m
+    original:
+      min: 3
+      max: 6
+      unit: inch
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_wisconsin_eruca
+    where: How to Grow Arugula, thinning
+    quote: 3 to 6 inches
+    confidence: medium
+    comment: Einzelpflanzen; dichtere Schnittbestände werden getrennt erwähnt.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: null
+    quantity: succession_interval
+    min: 14
+    max: 21
+    unit: Tage
+    original:
+      min: 2
+      max: 3
+      unit: Wochen
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_wisconsin_eruca
+    where: How to Grow Arugula, successive plantings
+    quote: 2 to 3 weeks
+    confidence: medium
+    comment: null
+  - crop: Eruca vesicaria subsp. sativa
+    variety: null
+    quantity: harvest_begin_day
+    min: 21
+    max: 28
+    unit: Tage
+    original:
+      min: 3
+      max: 4
+      unit: Wochen
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_wisconsin_eruca
+    where: Culinary Uses, cutting entire plant
+    quote: 3 to 4 weeks
+    confidence: medium
+    comment: Frühestmögliche Schnittkultur bei passenden Bedingungen.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: Coltivata
+    quantity: ec
+    min: 2.7
+    max: 3.3
+    unit: mS/cm
+    original:
+      min: 2.7
+      max: 3.3
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: dwc
+    source: bg_src_eruca_floating
+    where: Abstract, observed nutrient solution conditions
+    quote: 2.7 to 3.3
+    confidence: medium
+    comment: Beobachteter Versuchsbereich, keine Empfehlung.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: Coltivata
+    quantity: ph
+    min: 5.4
+    max: 6.6
+    unit: pH
+    original:
+      min: 5.4
+      max: 6.6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: dwc
+    source: bg_src_eruca_floating
+    where: Abstract, observed nutrient solution conditions
+    quote: 5.4 to 6.6
+    confidence: medium
+    comment: Beobachteter Versuchsbereich.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: Coltivata
+    quantity: humidity
+    min: 48.1
+    max: 78.9
+    unit: '% rF'
+    original:
+      min: 48.1
+      max: 78.9
+      unit: '% rF'
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_eruca_floating
+    where: Abstract, observed relative humidity
+    quote: 48.1 to 78.9
+    confidence: medium
+    comment: Beobachteter Bereich, kein RH-Optimum.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: Coltivata
+    quantity: total_growth_days
+    min: 36
+    max: 36
+    unit: Tage
+    original:
+      min: 36
+      max: 36
+      unit: Tage
+    basis: null
+    stage: whole_crop
+    system: dwc
+    source: bg_src_eruca_floating
+    where: Abstract, summer sowing to second harvest
+    quote: 36 days
+    confidence: high
+    comment: Sommer; Aussaat bis zweiter Schnitt, nicht erste Ernte.
+  - crop: Eruca vesicaria subsp. sativa
+    variety: Coltivata
+    quantity: total_growth_days
+    min: 77
+    max: 77
+    unit: Tage
+    original:
+      min: 77
+      max: 77
+      unit: Tage
+    basis: null
+    stage: whole_crop
+    system: dwc
+    source: bg_src_eruca_floating
+    where: Abstract, longest autumn–winter cycle
+    quote: 77 days
+    confidence: high
+    comment: Herbst/Winter; Zyklusdauer der untersuchten Mehrschnittkultur.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 20
+    max: 24
+    unit: °C
+    original:
+      min: 20
+      max: 24
+      unit: °C
+    basis: null
+    stage: seedling
+    system: soil
+    source: bg_src_horti_cress
+    where: Schnittkresse Anbau als Bodenkultur, Breitsaat
+    quote: 20-24°C
+    confidence: medium
+    comment: Empfehlung für gutes Abstreifen der Samenschalen.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: harvest_begin_day
+    min: 10
+    max: 14
+    unit: Tage
+    original:
+      min: 10
+      max: 14
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: soil
+    source: bg_src_horti_cress
+    where: Schnittkresse Anbau als Bodenkultur, Breitsaat
+    quote: 10-14 Tagen
+    confidence: medium
+    comment: Je nach gewünschter Größe; Schnittkresse im Gewächshaus, nicht mehrwöchige Floating-Blattkultur.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: plant_height
+    min: 0.08
+    max: 0.08
+    unit: m
+    original:
+      min: 8
+      max: 8
+      unit: cm
+    basis: null
+    stage: vegetative
+    system: greenhouse
+    source: bg_src_horti_cress
+    where: Anbauformen, Breitsaat, Erntehöhe
+    quote: 8 cm
+    confidence: medium
+    comment: Ungefähre Höhe bei Ernte der Schnittkresse; keine adulte Endhöhe.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: harvest_months_greenhouse
+    min: 1
+    max: 12
+    unit: Monat
+    original:
+      min: 1
+      max: 12
+      unit: Monat
+    basis: null
+    stage: whole_crop
+    system: greenhouse
+    source: bg_src_horti_cress
+    where: "Kresse in Boxen: Produzenten"
+    quote: ganzjährig in Gewächshäusern
+    confidence: medium
+    comment: Ganzjährige deutsche Erwerbsproduktion in Boxen; Umcodierung ganzjährig zu Monatsgrenzen, kein Nachweis
+      für unbeheiztes Hobbyhaus.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: ec
+    min: 1.8
+    max: 1.8
+    unit: mS/cm
+    original:
+      min: 1.8
+      max: 1.8
+      unit: mS/cm
+    basis: total
+    stage: vegetative
+    system: dwc
+    source: bg_src_cress_salinity
+    where: PDF-S. 1 und 3, Kontrollbehandlung
+    quote: '1.8'
+    confidence: high
+    comment: Hoagland-Kontrolle, ohne zusätzliche NaCl-Stressbehandlung; kein universelles Optimum.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: ph
+    min: 5.5
+    max: 6.5
+    unit: pH
+    original:
+      min: 5.5
+      max: 6.5
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: dwc
+    source: bg_src_cress_salinity
+    where: PDF-S. 3, 2.1, Nährlösung
+    quote: 5.5-6.5
+    confidence: high
+    comment: Hoagland-Versuchsrezept.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: total_growth_days
+    min: 48
+    max: 48
+    unit: Tage
+    original:
+      min: 48
+      max: 48
+      unit: Tage
+    basis: null
+    stage: whole_crop
+    system: dwc
+    source: bg_src_cress_salinity
+    where: PDF-S. 3, 2.2.1, YD1
+    quote: '48'
+    confidence: high
+    comment: Erster Versuchszyklus November bis Januar, unbeheiztes türkisches Gewächshaus.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: total_growth_days
+    min: 37
+    max: 37
+    unit: Tage
+    original:
+      min: 37
+      max: 37
+      unit: Tage
+    basis: null
+    stage: whole_crop
+    system: dwc
+    source: bg_src_cress_salinity
+    where: PDF-S. 3, 2.2.1, YD2
+    quote: '37'
+    confidence: high
+    comment: Zweiter Versuchszyklus Januar bis Februar; keine deutsche Monatsangabe.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: yield_per_area
+    min: 1.56384
+    max: 1.56384
+    unit: kg/m²
+    original:
+      min: 1563.84
+      max: 1563.84
+      unit: g/m²
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cress_salinity
+    where: PDF-S. 4, Table 1, EC 1.8, YD1
+    quote: '1563.84'
+    confidence: medium
+    comment: Einzelzyklus-Kontrolle; nicht jährlicher Ertrag.
+  - crop: Lepidium sativum
+    variety: null
+    quantity: yield_per_area
+    min: 0.69879
+    max: 0.69879
+    unit: kg/m²
+    original:
+      min: 698.79
+      max: 698.79
+      unit: g/m²
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cress_salinity
+    where: PDF-S. 4, Table 1, EC 1.8, YD2
+    quote: '698.79'
+    confidence: medium
+    comment: Einzelzyklus-Kontrolle; nicht den höchsten Winterwert aus NaCl-Stressbehandlung als Standardertrag
+      ausgegeben.
+  - crop: Valerianella locusta
+    variety: Elixir
+    quantity: ec
+    min: 2.47
+    max: 2.47
+    unit: mS/cm
+    original:
+      min: 2.47
+      max: 2.47
+      unit: dS/m
+    basis: total
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornsalad_salinity
+    where: 4.2 / Table 5, control nutrient solution
+    quote: '2.47'
+    confidence: high
+    comment: NUTRISENSE-Kontrollrezept des Salzstressversuchs; kein behauptetes Optimum.
+  - crop: Valerianella locusta
+    variety: Elixir
+    quantity: ph
+    min: 5.6
+    max: 5.6
+    unit: pH
+    original:
+      min: 5.6
+      max: 5.6
+      unit: pH
+    basis: nutrient_solution
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornsalad_salinity
+    where: 4.2, control nutrient solution
+    quote: '5.6'
+    confidence: high
+    comment: null
+  - crop: Valerianella locusta
+    variety: Elixir
+    quantity: propagation_duration
+    min: 22
+    max: 22
+    unit: Tage
+    original:
+      min: 22
+      max: 22
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_cornsalad_salinity
+    where: 4.1, seedlings moved to rafts
+    quote: 22 days
+    confidence: high
+    comment: null
+  - crop: Valerianella locusta
+    variety: Elixir
+    quantity: transplant_to_harvest
+    min: 29
+    max: 29
+    unit: Tage
+    original:
+      min: 29
+      max: 29
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornsalad_salinity
+    where: 4.3, commercial stage / harvest
+    quote: 29 days
+    confidence: high
+    comment: Herbstversuch im geheizten Gewächshaus in Athen.
+  - crop: Valerianella locusta
+    variety: Elixir
+    quantity: plants_per_m2
+    min: 53
+    max: 53
+    unit: Pflanzen/m²
+    original:
+      min: 53
+      max: 53
+      unit: Pflanzen/m²
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornsalad_salinity
+    where: 4.1, floating rafts, plant density
+    quote: '53'
+    confidence: high
+    comment: null
+  - crop: Valerianella locusta
+    variety: null
+    quantity: germination_temperature_min
+    min: 3
+    max: 3
+    unit: °C
+    original:
+      min: 3
+      max: 3
+      unit: °C
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_cornsalad
+    where: Saatgut und Keimung, Saatgutdaten
+    quote: 3 - 25°C
+    confidence: medium
+    comment: Unterer publizierter Keimbereich; kein eigener Kardinalversuch.
+  - crop: Valerianella locusta
+    variety: null
+    quantity: germination_temperature_optimum
+    min: 15
+    max: 20
+    unit: °C
+    original:
+      min: 15
+      max: 20
+      unit: °C
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_cornsalad
+    where: Saatgutdaten, günstige Keimtemperatur
+    quote: 15 - 20°C
+    confidence: medium
+    comment: null
+  - crop: Valerianella locusta
+    variety: null
+    quantity: germination_days
+    min: 20
+    max: 20
+    unit: Tage
+    original:
+      min: 20
+      max: 20
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_cornsalad
+    where: Saatgutdaten, Keimdauer bei 5 °C
+    quote: 20 Tage
+    confidence: medium
+    comment: Bei 5 °C.
+  - crop: Valerianella locusta
+    variety: null
+    quantity: germination_days
+    min: 14
+    max: 14
+    unit: Tage
+    original:
+      min: 14
+      max: 14
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_cornsalad
+    where: Saatgutdaten, Keimdauer bei 12 °C
+    quote: 14 Tage
+    confidence: medium
+    comment: Bei 12 °C.
+  - crop: Valerianella locusta
+    variety: null
+    quantity: germination_days
+    min: 8
+    max: 8
+    unit: Tage
+    original:
+      min: 8
+      max: 8
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: null
+    source: bg_src_horti_cornsalad
+    where: Saatgutdaten, Keimdauer bei 20 °C
+    quote: 8 Tage
+    confidence: medium
+    comment: Bei 20 °C.
+  - crop: Valerianella locusta
+    variety: null
+    quantity: seeds_per_cell
+    min: 5
+    max: 7
+    unit: Samen/Zelle
+    original:
+      min: 5
+      max: 7
+      unit: Samen/Zelle
+    basis: null
+    stage: seedling
+    system: substrate
+    source: bg_src_horti_cornsalad
+    where: Pflanzkultur im Gewächshaus, Erdpresstöpfe
+    quote: 5-7
+    confidence: medium
+    comment: Samen je kleinem Erdpresstopf, keine validierte Belegung je Hydroponikloch.
+  - crop: Valerianella locusta
+    variety: null
+    quantity: germination_days
+    min: 14
+    max: 14
+    unit: Tage
+    original:
+      min: 14
+      max: 14
+      unit: Tage
+    basis: null
+    stage: seedling
+    system: soil
+    source: bg_src_sfg_cornsalad
+    where: Allgemeiner Anbauabschnitt, Keimung
+    quote: 14 Tage
+    confidence: medium
+    comment: Ungefähr; Temperatur nicht angegeben.
+  - crop: Valerianella locusta
+    variety: Verte de Cambrai
+    quantity: harvest_begin_day
+    min: 56
+    max: 70
+    unit: Tage
+    original:
+      min: 8
+      max: 10
+      unit: Wochen
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_sfg_cornsalad
+    where: Sortentabelle, Verte de Cambrai, Ernte nach Aussaat
+    quote: 8-10 Wochen
+    confidence: medium
+    comment: Allgemeine Sortentabelle, kein Hydroponikwert.
+  - crop: Valerianella locusta
+    variety: Gala
+    quantity: harvest_months_field
+    min: 1
+    max: 12
+    unit: Monat
+    original:
+      min: 1
+      max: 12
+      unit: Monat
+    basis: null
+    stage: whole_crop
+    system: field
+    source: bg_src_sfg_cornsalad
+    where: Sortentabelle, Gala, Anbauzeitraum
+    quote: Ganzjähriger Anbau und Ernte
+    confidence: medium
+    comment: Monatscodierung von ganzjährig; Quelle nennt Freiland und Gewächshaus ausdrücklich. Sorten-/Witterungsabhängigkeit.
+  - crop: Valerianella locusta
+    variety: Gala
+    quantity: harvest_months_greenhouse
+    min: 1
+    max: 12
+    unit: Monat
+    original:
+      min: 1
+      max: 12
+      unit: Monat
+    basis: null
+    stage: whole_crop
+    system: greenhouse
+    source: bg_src_sfg_cornsalad
+    where: Sortentabelle, Gala, Anbauzeitraum
+    quote: Freiland und im Gewächshaus
+    confidence: medium
+    comment: Bezieht sich auf die ganzjährige Ernte in derselben Tabellenzelle; kein Beleg für ganzjährige Hydroponik
+      im Berliner Hobbyhaus.
+  - crop: Beta vulgaris subsp. vulgaris
+    variety: null
+    quantity: harvest_begin_day
+    min: 50
+    max: 60
+    unit: Tage
+    original:
+      min: 50
+      max: 60
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_vce_greens
+    where: Chards, Harvesting and Storage
+    quote: 50 to 60 days from seed
+    confidence: medium
+    comment: null
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: harvest_begin_day
+    min: 40
+    max: 70
+    unit: Tage
+    original:
+      min: 40
+      max: 70
+      unit: Tage
+    basis: null
+    stage: vegetative
+    system: field
+    source: bg_src_vce_greens
+    where: Spinach, Harvesting and Storage
+    quote: 40 to 70 days from seed
+    confidence: medium
+    comment: null
+  - crop: Lactuca sativa
+    variety: null
+    quantity: nutrient_B
+    min: 0.16
+    max: 0.16
+    unit: mg/L
+    original:
+      min: 0.16
+      max: 0.16
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_lettuce
+    where: Appendix, PDF-S. 47, Final Fertilizer Solution Concentrations, B
+    quote: '0.16'
+    confidence: medium
+    comment: Rezept Cornell CEA; ppm der Endlösung als mg/L. 15 µmol/L B sind mit gerundet 0.16 mg/L konsistent.
+  - crop: Spinacia oleracea
+    variety: null
+    quantity: nutrient_B
+    min: 0.16
+    max: 0.16
+    unit: mg/L
+    original:
+      min: 0.16
+      max: 0.16
+      unit: ppm
+    basis: null
+    stage: vegetative
+    system: dwc
+    source: bg_src_cornell_spinach
+    where: Appendix, PDF-S. 26, Final Fertilizer Solution Concentrations, B
+    quote: '0.16'
+    confidence: medium
+    comment: Rezept Cornell CEA Babyspinat; ppm der Endlösung als mg/L.
+traits:
+  - crop: Beta vulgaris subsp. vulgaris
+    trait: day_length_response
+    value: Keine ausgeprägte Tageslängenreaktion beim Schossen; Kältereiz kann Blütenbildung auslösen.
+    source: bg_src_umn_chard
+    quote: chard is not
+  - crop: Beta vulgaris subsp. vulgaris
+    trait: life_cycle
+    value: Zweijährig; Blattnutzung vor der Blüte.
+    source: bg_src_umn_chard
+    quote: Chard is a biennial.
+  - crop: Spinacia oleracea
+    trait: day_length_response
+    value: Zunehmende Tageslänge fördert Schossen; Hitze und Trockenheit beschleunigen es.
+    source: bg_src_usu_spinach
+    quote: long days and warm temperatures
+  - crop: Brassica juncea
+    trait: day_length_response
+    value: Blütenbildung durch lange, warme Sommertage begünstigt.
+    source: bg_src_usu_mustard
+    quote: long, warm days of summer
+  - crop: Brassica rapa subsp. chinensis
+    trait: day_length_response
+    value: Kälte und lange Tage können Schossen auslösen; Jungpflanzen entsprechend führen.
+    source: bg_src_lwg_pak
+    quote: lange Tage (über 12 Stunden Tageslänge)
+  - crop: Brassica rapa subsp. chinensis
+    trait: recommended_variety
+    value: Joi Choi F1 – schossfeste Pak-Choi-Sorte laut deutscher Gartenakademie; allgemeine Bodenkultur, kein
+      deutscher Hydroponik-Sortenversuch.
+    source: bg_src_lwg_pak
+    quote: '''Joi Choi'' F1'
+  - crop: Brassica oleracea var. sabellica
+    trait: growing_system_suitable
+    value: Turmkultur im Primärversuch mit Oldenbor F1 und Redbor F1 dokumentiert; Leistung hängt vom System ab.
+    source: bg_src_kale_design
+    quote: vertical tower
+  - crop: Diplotaxis tenuifolia
+    trait: day_length_response
+    value: Langtag fördert unerwünschte Blütenbildung.
+    source: bg_src_horti_rocket
+    quote: Langtagpflanze
+  - crop: Eruca vesicaria subsp. sativa
+    trait: life_cycle
+    value: Einjährig.
+    source: bg_src_wisconsin_eruca
+    quote: annual
+  - crop: Eruca vesicaria subsp. sativa
+    trait: frost_sensitivity
+    value: bedingt – verträgt Frost; keine bezifferte Frostgrenze belegt.
+    source: bg_src_wisconsin_eruca
+    quote: tolerates frost
+  - crop: Eruca vesicaria subsp. sativa
+    trait: day_length_response
+    value: Lange Tage, Hitze und/oder trockener Boden fördern Blütenstängel.
+    source: bg_src_wisconsin_eruca
+    quote: long days, high temperatures
+  - crop: Valerianella locusta
+    trait: growing_system_suitable
+    value: Belüftete Floßkultur in kontrolliertem Gewächshausversuch dokumentiert.
+    source: bg_src_cornsalad_salinity
+    quote: floating rafts
+  - crop: Valerianella locusta
+    trait: recommended_variety
+    value: Gala – rosettenbildender, spätschossender Feldsalat; laut deutscher Staatsschule ganzjährig im Gewächshaus
+      und Freiland geeignet, keine Hydroponik-Sortenprüfung.
+    source: bg_src_sfg_cornsalad
+    quote: Gala
+  - crop: Valerianella locusta
+    trait: frost_sensitivity
+    value: frostfest – für geeignete Sorten; nicht pauschal für alle Feldsalate.
+    source: bg_src_horti_cornsalad
+    quote: je nach Sorte, gut frostverträglich
+  - crop: Brassica oleracea var. sabellica
+    trait: frost_sensitivity
+    value: frostfest – als winterharte zweijährige Kultur beschrieben; keine entsprechende Garantie für ungeschützte
+      Nährlösungswurzeln.
+    source: bg_src_vce_greens
+    quote: hardy biennials
+  - crop: Beta vulgaris subsp. vulgaris
+    trait: frost_sensitivity
+    value: bedingt – Kultur als winterhart beschrieben, Endernte vor starkem Frost empfohlen.
+    source: bg_src_vce_greens
+    quote: first heavy freeze
+  - crop: Lactuca sativa
+    trait: growing_system_suitable
+    value: NFT-Eignung laut universitärem Leitfaden; keine Aussage zu Turmlochzahl oder Dutch Buckets.
+    source: bg_src_umn_hydro
+    quote: butterhead lettuce
+  - crop: Beta vulgaris subsp. vulgaris
+    trait: growing_system_suitable
+    value: NFT-Eignung laut universitärem Leitfaden; keine Aussage zu Turmlochzahl oder Dutch Buckets.
+    source: bg_src_umn_hydro
+    quote: swiss chard
+  - crop: Brassica oleracea var. sabellica
+    trait: growing_system_suitable
+    value: NFT-Eignung laut universitärem Leitfaden; keine Aussage zu Turmlochzahl oder Dutch Buckets.
+    source: bg_src_umn_hydro
+    quote: kale
+  - crop: Spinacia oleracea
+    trait: growing_system_suitable
+    value: NFT-Eignung laut universitärem Leitfaden; keine Aussage zu Turmlochzahl oder Dutch Buckets.
+    source: bg_src_umn_hydro
+    quote: spinach
+gaps:
+  - crop: Lactuca sativa
+    quantities:
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - ppfd
+      - dark_period
+      - air_temperature_min_growth
+      - plant_out_night_min
+      - germination_temperature_min
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - vpd
+      - transplant_to_harvest
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Beta vulgaris subsp. vulgaris
+    quantities:
+      - ec
+      - dli
+      - ppfd
+      - photoperiod
+      - dark_period
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - germination_temperature_min
+      - germination_temperature_optimum
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - humidity
+      - vpd
+      - germination_days
+      - transplant_to_harvest
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - plant_height
+      - yield_per_plant
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Brassica juncea
+    quantities:
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_Mo
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - germination_temperature_min
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - vpd
+      - transplant_to_harvest
+      - harvest_begin_day
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Brassica oleracea var. sabellica
+    quantities:
+      - nutrient_N
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_P
+      - nutrient_K
+      - nutrient_Ca
+      - nutrient_Mg
+      - nutrient_S
+      - dli
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - germination_temperature_min
+      - germination_temperature_optimum
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - humidity
+      - vpd
+      - germination_days
+      - propagation_duration
+      - harvest_begin_day
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Brassica rapa subsp. chinensis
+    quantities:
+      - nutrient_N
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_P
+      - nutrient_K
+      - nutrient_Ca
+      - nutrient_Mg
+      - nutrient_S
+      - dli
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - germination_temperature_min
+      - germination_temperature_optimum
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - humidity
+      - vpd
+      - germination_days
+      - propagation_duration
+      - transplant_to_harvest
+      - harvest_begin_day
+      - harvest_duration
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Diplotaxis tenuifolia
+    quantities:
+      - nutrient_N
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_P
+      - nutrient_K
+      - nutrient_Ca
+      - nutrient_Mg
+      - nutrient_S
+      - nutrient_Fe
+      - nutrient_Mn
+      - nutrient_Zn
+      - nutrient_B
+      - nutrient_Cu
+      - nutrient_Mo
+      - dli
+      - ppfd
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - vpd
+      - propagation_duration
+      - transplant_to_harvest
+      - harvest_begin_day
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plant_spacing
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Eruca vesicaria subsp. sativa
+    quantities:
+      - nutrient_N
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_P
+      - nutrient_K
+      - nutrient_Ca
+      - nutrient_Mg
+      - nutrient_S
+      - nutrient_Fe
+      - nutrient_Mn
+      - nutrient_Zn
+      - nutrient_B
+      - nutrient_Cu
+      - nutrient_Mo
+      - dli
+      - ppfd
+      - photoperiod
+      - dark_period
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - vpd
+      - germination_days
+      - propagation_duration
+      - transplant_to_harvest
+      - harvest_duration
+      - regrowth_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+      - per_capita_consumption
+  - crop: Lepidium sativum
+    quantities:
+      - nutrient_N
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_P
+      - nutrient_K
+      - nutrient_Ca
+      - nutrient_Mg
+      - nutrient_S
+      - nutrient_Fe
+      - nutrient_Mn
+      - nutrient_Zn
+      - nutrient_B
+      - nutrient_Cu
+      - nutrient_Mo
+      - dli
+      - ppfd
+      - photoperiod
+      - dark_period
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - germination_temperature_min
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - humidity
+      - vpd
+      - germination_days
+      - propagation_duration
+      - transplant_to_harvest
+      - harvest_duration
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plant_spacing
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - yield_per_plant
+      - piece_weight
+      - harvest_months_field
+      - per_capita_consumption
+  - crop: Spinacia oleracea
+    quantities:
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - ppfd
+      - photoperiod
+      - dark_period
+      - air_temperature_min_growth
+      - plant_out_night_min
+      - heat_stress_max
+      - germination_temperature_min
+      - root_zone_temperature_min
+      - root_zone_temperature_max
+      - vpd
+      - transplant_to_harvest
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - productive_years
+      - plants_per_m2
+      - plants_per_slot
+      - seeds_per_cell
+      - plant_height
+      - yield_per_plant
+      - piece_weight
+      - harvest_months_field
+      - harvest_months_greenhouse
+  - crop: Valerianella locusta
+    quantities:
+      - nutrient_N
+      - nutrient_NO3_N
+      - nutrient_NH4_N
+      - nutrient_P
+      - nutrient_K
+      - nutrient_Ca
+      - nutrient_Mg
+      - nutrient_S
+      - nutrient_Fe
+      - nutrient_Mn
+      - nutrient_Zn
+      - nutrient_B
+      - nutrient_Cu
+      - nutrient_Mo
+      - dli
+      - ppfd
+      - photoperiod
+      - dark_period
+      - air_temperature_min_growth
+      - day_temperature_optimum
+      - night_temperature_optimum
+      - plant_out_night_min
+      - heat_stress_max
+      - root_zone_temperature_min
+      - root_zone_temperature_optimum
+      - root_zone_temperature_max
+      - humidity
+      - vpd
+      - harvest_duration
+      - total_growth_days
+      - regrowth_interval
+      - succession_interval
+      - productive_years
+      - plant_spacing
+      - plants_per_slot
+      - plant_height
+      - yield_per_plant
+      - yield_per_area
+      - piece_weight
+      - per_capita_consumption
+report: |
+  Umfang und Nutzung: Ausschließlich die zehn vorgegebenen BLATTGEMUESE-Kulturen; keine neuen Kulturen aus Gruppe B. Die wissenschaftlichen Namen folgen der Eingabe. Synonyme Eruca sativa bzw. Brassica rapa var. chinensis werden entsprechend zugeordnet; Diplotaxis tenuifolia bleibt von Eruca getrennt. Die Daten sind Quellenbefunde, keine bereits harmonisierten Regler-Sollwerte für Berlin. Versuchswerte, beobachtete Bereiche und Empfehlungen werden in comment unterschieden. confidence bewertet die Beleg-/Umrechnungsqualität, nicht die Übertragbarkeit auf andere Systeme. Das feste Schema besitzt keine Felder für Rezept, Versuchsbehandlung, Tageszeit bei Feuchte oder Ernteverfahren; diese stehen deshalb in where/comment. Kurze Originalzitate sind Zahlen- oder Tabellenausschnitte; der jeweilige Fundort liefert den Kontext.
+
+  EC und Nährlösungen: Cornell nennt ausdrücklich eine Zugabe über Ausgangswasser, Oklahoma State klärt diese Basis in der Kulturtabelle nicht ausdrücklich. Deshalb addition bzw. unknown; keine Gleichsetzung. Die allgemeinen OSU-pH-Werte für Salat, Pak Choi und Spinat weichen von den konkreten Studienprotokollen ab und bleiben getrennt. Die beiden guten Pak-Choi-EC-Behandlungen sind diskrete Versuchsstufen, kein interpolierter Optimalbereich. Rezepte dürfen nicht aus verschiedenen Quellen oder Stadien kombiniert werden. Cornell-Endkonzentrationen werden aus ppm für verdünnte wässrige Lösungen als mg/L übernommen; das ist als Umrechnung markiert. Mangold K200 ist die reguläre Kontrollbehandlung; kaliumreduzierte Behandlungen sind keine allgemeine Düngungsempfehlung. Die Aufteilung des dort angegebenen Gesamt-N auf Nitrat- und Ammonium-N wird ausschließlich aus dem ausdrücklich angegebenen Verhältnis berechnet. Spurenelementwerte aus dem Brassica-Dosierungsversuch gehören zu dessen Steiner-basiertem Versuchsrezept; ein vollständiges Rezept wird daraus nicht behauptet.
+
+  Widersprüche: Das Cornell-Spinat-Handbuch nennt bei der Wassertemperatur in derselben Passage einen Celsius- und einen nicht passenden Fahrenheitbereich; beide Lesarten sind mit low dokumentiert. Seine spätere Sollwerttabelle nennt wiederum einen deutlich wärmeren Wasserbereich, der nicht als gesichertes Wurzeloptimum übernommen wurde. Auch Ernte an Produktionstag 14 und 14 Tage im Becken sind dort nicht konsistent; die Aussaat-bis-Ernte-Zahl bleibt low und Auspflanzen-bis-Ernte offen. Bei Feldsalat widersprechen sich im Salzstressartikel Makronährstoff-Einheiten im Fließtext und der Tabelle; bei Bor unterscheiden sich zudem Konzentrationsangaben. Das Rezept wird deshalb nicht stillschweigend repariert oder in mg/L übernommen. Die Senf-Microgreens-Arbeit widerspricht sich bei der Lichtintensität und der Artzuordnung ihres als Grünkohl bezeichneten Versuchsmaterials; nur die eindeutig zu Brassica juncea gehörenden Rezeptdaten wurden genutzt, keine Übertragung auf Grünkohl. Bor in den Cornell-Tabellen ist dagegen zwischen Molar- und gerundeter Massenangabe konsistent.
+
+  Umrechnungen und Zeitbezug: cm werden durch 100, g bzw. g/m² durch 1000 geteilt; inch wird mit 0.0254 m multipliziert, Wochen mit 7 Tagen. dS/m und mS/cm sind numerisch identisch, µS/cm wird durch 1000 geteilt. Fahrenheit wird mit (°F−32)×5/9 umgerechnet; periodische Ergebnisse werden als Rechner-Dezimalzahl ausgegeben, die Formel steht im Eintrag. Bereits in einer Quelle gerundete Celsius- oder DLI-Angaben bleiben unverändert. Bei ±-Angaben enthalten min/max die ausdrücklich angegebenen Schwankungsgrenzen, nicht statistisch neu gebildete Bereiche; die Schreibweise ist in comment erhalten. Ganzjährig wird als Monate 1–12 codiert. Jahre, prozentuale N-Anteile und Zählgrößen benötigen semantisch passende Original-/Zähleinheiten; pH ist dimensionslos mit Einheitenlabel pH. Stückgewichte, einzelne Baby-Leaf-Ernten, zweite Schnitte und Mehrschnitt-Gesamtzyklen sind nicht als jährlicher Pflanzenertrag umgedeutet.
+
+  Lücken und Grenzen: gaps listet je Kultur sämtliche quantity-Schlüssel ohne aufgenommenen Zahlenbeleg auf. Ein vorhandener Schlüssel bedeutet nur, dass mindestens ein konkreter Kontext belegt ist; alle nicht ausdrücklich genannten Stadien, Sorten und Systeme bleiben offen. Besonders fehlen robuste Kardinaltemperaturen, VPD, Mindest-Dunkelzeiten, Wurzeltemperaturgrenzen, systembezogene Turm-/NFT-/DWC-Belegungen, produktive Jahre und Saisonerträge. Dutch Bucket und Kratky wurden nicht aus allgemeiner Hydroponik-Eignung abgeleitet. Regrowth-Intervalle werden aus bloßem Hinweis auf Mehrfachernte nicht errechnet. Bestäubung, Rankhilfe, Entspitzen, regelmäßige Pflegeintervalle und deutsche Hydroponik-Sortenempfehlungen sind überwiegend nicht kulturbezogen belegt; das Schema bietet dafür keine trait-Lückenliste. Bei den Sorten sind nur nachgewiesene deutsche Eignungsaussagen aufgenommen, keine ausländischen Versuchssorten als deutsche Empfehlungen ausgegeben. Nicht spezifizierte Frostgrenzen gelten keinesfalls als Schutz vor dem Einfrieren einer Nährlösung.
+
+  Deutschland und Quellenprüfung: Kalender des heimischen Angebots unterscheiden oft Freiland, Gewächshaus, Lagerung und Importe nicht ausreichend; sie wurden nicht in Erntemonate umgedeutet. Nur ausdrücklich differenzierte ganzjährige Angaben sind enthalten. Der BLE-Spinatverbrauch ist als historisch und vorläufig gekennzeichnet; aggregierte Salat- oder Kohlgruppen werden nicht einzelnen Arten zugewiesen. Verwendet wurden tatsächlich geöffnete Universitäts-, Beratungs-, Behörden- und Forschungsquellen. Abgewiesene Verlags-/Magazinseiten und bloße Suchtreffer wurden nicht als Wertebelege verwendet; beim CNR-Artikel wurde die erreichbare Original-PDF im Institutsrepositorium gelesen, beim Eruca-Mehrschnittversuch nur der ausdrücklich bezeichnete Originalabstract. Alle URLs wurden abschließend erneut aufgerufen und alle Zitattexte zur Nachprüfung gesucht. Bei einigen PMC-Seiten erschien dabei nach dem zuvor erfolgreichen Volltextabruf zeitweise eine Bot-Schutzseite. Pak Choi und der Brassica-Dosierungsversuch wurden deshalb zusätzlich direkt beim Verlag gegengeprüft; die Senf-Microgreens-Zitate beruhen auf dem zuvor tatsächlich geöffneten Volltext, dessen erneuter Abruf zuletzt blockiert war. Öffentlich lesbar bedeutet keine freie Weiterverwendung; licence_note hält nur tatsächlich erkennbare Lizenzhinweise fest.

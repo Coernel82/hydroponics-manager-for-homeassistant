@@ -1,0 +1,171 @@
+schema: "hm_research_v1"
+group: "TEMPERATUR_A"
+generated_on: "2026-11-20"
+sources:
+  - id: ta_src_purdue_lettuce_cool_air
+    title: "Growing hydroponic lettuce using heated nutrient solution under cooler air temperature"
+    publisher: "Purdue University, Controlled Environment Agriculture (CEA)"
+    year: null
+    kind: university
+    url: "https://www.purdue.edu/hla/sites/cea/article/growing-hydroponic-lettuce-using-heated-nutrient-solution-under-cooler-air-temperature/"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+  - id: ta_src_uga_c1304_spinach
+    title: "How to grow greenhouse spinach during Georgia summers using hydroponics (C1304)"
+    publisher: "University of Georgia Extension (CAES Field Report)"
+    year: null
+    kind: extension
+    url: "https://fieldreport.caes.uga.edu/publications/C1304/how-to-grow-greenhouse-spinach-during-georgia-summers-using-hydroponics/"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+crops:
+  - scientific: "Lactuca sativa"
+    de: "Salat"
+    new: false
+    why_suitable: null
+  - scientific: "Spinacia oleracea"
+    de: "Spinat"
+    new: false
+    why_suitable: null
+  - scientific: "Valerianella locusta"
+    de: "Feldsalat"
+    new: false
+    why_suitable: null
+  - scientific: "Eruca vesicaria subsp. sativa"
+    de: "Rauke (Salatrauke)"
+    new: false
+    why_suitable: null
+  - scientific: "Diplotaxis tenuifolia"
+    de: "Wilde Rauke"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica juncea"
+    de: "Senfkohl (Sareptasenf)"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. sabellica"
+    de: "Grünkohl"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa subsp. chinensis"
+    de: "Pak Choi"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa var. nipposinica"
+    de: "Mizuna"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica rapa subsp. narinosa"
+    de: "Tatsoi"
+    new: false
+    why_suitable: null
+  - scientific: "Cichorium endivia"
+    de: "Endivie"
+    new: false
+    why_suitable: null
+  - scientific: "Beta vulgaris subsp. vulgaris"
+    de: "Mangold"
+    new: false
+    why_suitable: null
+  - scientific: "Lepidium sativum"
+    de: "Gartenkresse"
+    new: false
+    why_suitable: null
+  - scientific: "Nasturtium officinale"
+    de: "Brunnenkresse"
+    new: false
+    why_suitable: null
+  - scientific: "Ipomoea aquatica"
+    de: "Wasserspinat"
+    new: false
+    why_suitable: null
+values:
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: day_temperature_optimum
+    min: 21.1
+    max: 21.1
+    unit: "°C"
+    original: {min: 70.0, max: 70.0, unit: "°F"}
+    basis: null
+    stage: whole_crop
+    system: greenhouse
+    source: ta_src_purdue_lettuce_cool_air
+    where: "Greenhouse recommendation (day/night 70/65 °F); Umrechnung 70 °F = 21.1 °C"
+    quote: "This study shows that greenhouse temperature has to be maintained near 70/65 oF for growing lettuce."
+    confidence: medium
+    comment: "Einzelne Empfehlung des Artikels (Sorte Rex, Kammerstudie), kein Optimalbereich. Tag-Wert 70 °F."
+  - crop: "Lactuca sativa"
+    variety: null
+    quantity: night_temperature_optimum
+    min: 18.3
+    max: 18.3
+    unit: "°C"
+    original: {min: 65.0, max: 65.0, unit: "°F"}
+    basis: null
+    stage: whole_crop
+    system: greenhouse
+    source: ta_src_purdue_lettuce_cool_air
+    where: "Greenhouse recommendation (day/night 70/65 °F); Umrechnung 65 °F = 18.3 °C"
+    quote: "This study shows that greenhouse temperature has to be maintained near 70/65 oF for growing lettuce."
+    confidence: medium
+    comment: "Einzelne Empfehlung, Nacht-Wert 65 °F. Gleiche Quelle wie Tag-Wert."
+  - crop: "Spinacia oleracea"
+    variety: null
+    quantity: air_temperature_optimum
+    min: 15.6
+    max: 25.0
+    unit: "°C"
+    original: {min: 60.0, max: 77.0, unit: "°F"}
+    basis: null
+    stage: whole_crop
+    system: greenhouse
+    source: ta_src_uga_c1304_spinach
+    where: "Growth optimum, greenhouse hydroponics; Umrechnung 60 °F = 15.6 °C, 77 °F = 25.0 °C"
+    quote: "60–77 °F (15–25 °C) for spinach growth."
+    confidence: high
+    comment: "Keimung 65–70 °F (18–21 °C) ist NICHT Wachstum und hier nicht übernommen. Quelle nennt keine Tag/Nacht-Trennung."
+traits: []
+gaps:
+  - crop: "Lactuca sativa"
+    quantities: [air_temperature_min_growth, heat_stress_max, air_temperature_optimum]
+  - crop: "Spinacia oleracea"
+    quantities: [air_temperature_min_growth, heat_stress_max]
+  - crop: "Valerianella locusta"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Eruca vesicaria subsp. sativa"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Diplotaxis tenuifolia"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica juncea"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica oleracea var. sabellica"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica rapa subsp. chinensis"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica rapa var. nipposinica"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica rapa subsp. narinosa"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Cichorium endivia"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Beta vulgaris subsp. vulgaris"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Lepidium sativum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Nasturtium officinale"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Ipomoea aquatica"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+report: |
+  Teilstand, nicht vollständig. Geöffnet und belegt wurden nur zwei Seiten (Purdue CEA, UGA C1304).
+  EcoCrop: Die Seiten cropView?id=1313 (Lactuca sativa var. capitata) zeigten im Abruf keine TOPT/TMIN/TMAX-Felder,
+  nur "KILLING T" (Frost: ausgewachsen -1 °C, Sämlinge -6 °C); dies ist kein Minimum- oder Maximumwert und wurde nicht übernommen.
+  Suchtreffer (Snippets) wurden nicht als Beleg verwendet, weil keine Seite mit WebFetch geöffnet wurde.
+  Umrechnungen: 70 °F = 21.1 °C, 65 °F = 18.3 °C, 60 °F = 15.6 °C, 77 °F = 25.0 °C (auf 0,1 gerundet).
+  Lettuce: Purdue-Empfehlung ist eine Einzelempfehlung ("near 70/65 oF") für Kammer-/Gewächshausanbau, kein Optimalbereich; daher confidence medium.
+  Verworfen: Keimtemperaturen (Spinat 65–70 °F) und Standort-Außentemperaturen (UGA 90–95 °F) sind keine Wachstumswerte.
+  Nicht verwendet: Einzelne Snippet-Angaben zu Salat (24 °C Optimum, 8 °C Basis aus MSU-Thesis, Spinat-Basis 2 °C bzw. 12,3 °C) sind nicht mit WebFetch verifiziert; die Quelle für Spinat-Minimum (Cornell-Hochtunnel, 36 °F) und die Japan-Studie (HortScience 2026) sind ungeöffnet.
+  Offen: Weitere Kulturen und heat_stress_max brauchen Abrufe von Extension-PDFs (z. B. Penn State, Cornell, UC, LfL/LWG) oder Open-Access-Quellen.

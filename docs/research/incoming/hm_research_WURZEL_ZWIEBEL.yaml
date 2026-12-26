@@ -1,0 +1,1708 @@
+"schema": "hm_research_v1"
+"group": "WURZEL_ZWIEBEL"
+"generated_on": "2026-11-03"
+"sources":
+  - "id": "wz_src_kane_2006"
+    "title": "Nutrient Solution and Solution pH Influences on Onion Growth and Mineral Content"
+    "publisher": "Journal of Plant Nutrition / Taylor & Francis"
+    "year": 2006
+    "kind": "peer_reviewed"
+    "url": "https://www.researchgate.net/profile/Arvind-Singh-21/post/In-hydroponics-where-does-the-plant-gets-nutrients/attachment/5a23b3254cde266d5877d5c1/AS%3A567395597406208%401512289060983/download/Nutrient_Solution_and_Solution_pH_Influences_on_On.pdf"
+    "paywall": false
+    "licence_note": "Copyright Taylor & Francis; frei lesbare Autorenkopie auf ResearchGate; keine offene Lizenz festgestellt. Verlagsversion zugangsbeschränkt."
+    "accessed": "2026-11-03"
+  - "id": "wz_src_won_2005"
+    "title": "Investigation of Optimal Ionic Concentration of Nutrient Solution for the Water Culture of Young Welsh Onion"
+    "publisher": "The Korean Society for Bio-Environment Control / KCI"
+    "year": 2005
+    "kind": "peer_reviewed"
+    "url": "https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001139687"
+    "paywall": false
+    "licence_note": "not stated; koreanisches und englisches Abstract gelesen, Volltext nicht ausgewertet"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_takei_2014"
+    "title": "NO3− Requirement and the Quantitative Management Method of Nutrient Solution Based on NO3− Supply in Hydroponic Culture of Radish Plants"
+    "publisher": "Japanese Society for Horticultural Science / J-STAGE"
+    "year": 2014
+    "kind": "peer_reviewed"
+    "url": "https://www.jstage.jst.go.jp/article/jjshs1/83/1/83_CH-060/_html/-char/en"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_ciaaw_2024"
+    "title": "Abridged Standard Atomic Weights 2024"
+    "publisher": "IUPAC Commission on Isotopic Abundances and Atomic Weights"
+    "year": 2024
+    "kind": "government"
+    "url": "https://ciaaw.org/abridged-atomic-weights.htm"
+    "paywall": false
+    "licence_note": "not stated; Normdaten einer internationalen wissenschaftlichen Kommission; government ist nur die nächstliegende Kategorie des vorgegebenen Schemas"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_umn_onion"
+    "title": "Growing onions in home gardens"
+    "publisher": "University of Minnesota Extension"
+    "year": 2024
+    "kind": "extension"
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-onions"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_umn_radish"
+    "title": "Growing radishes in home gardens"
+    "publisher": "University of Minnesota Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-radishes"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_umd_onion"
+    "title": "Growing Onions in a Home Garden"
+    "publisher": "University of Maryland Extension"
+    "year": 2026
+    "kind": "extension"
+    "url": "https://extension.umd.edu/resource/growing-onions-home-garden"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_umd_radish"
+    "title": "Growing Radishes in a Home Garden"
+    "publisher": "University of Maryland Extension"
+    "year": 2026
+    "kind": "extension"
+    "url": "https://extension.umd.edu/resource/growing-radishes-home-garden"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_usu_radish"
+    "title": "How to Grow Radishes in Your Home Garden"
+    "publisher": "Utah State University Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.usu.edu/yardandgarden/research/radishes-in-the-garden"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_usu_onion"
+    "title": "Planting and Spacing — Onion"
+    "publisher": "Utah State University Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.usu.edu/vegetableguide/onion/planting-spacing"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_usu_transplants"
+    "title": "Grow Your Own Transplants At Home"
+    "publisher": "Utah State University Extension"
+    "year": 2011
+    "kind": "extension"
+    "url": "https://extension.usu.edu/yardandgarden/research/grow-your-own-transplants-at-home"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_uc_germination"
+    "title": "Seed Germination Temperature and Timing"
+    "publisher": "University of California ANR, UC Master Gardener Program"
+    "year": null
+    "kind": "extension"
+    "url": "https://ucanr.edu/program/uc-master-gardener-program/seed-germination-temperature-and-timing"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_bzfe_calendar"
+    "title": "Gemüse, Obst & Co. — Tabelle Aussaat- und Pflanzzeiten"
+    "publisher": "Bundeszentrum für Ernährung / BLE"
+    "year": null
+    "kind": "government"
+    "url": "https://www.bzfe.de/fileadmin/resources/Bildung/Tabelle_Aussaat_und_Pflanzzeiten.pdf"
+    "paywall": false
+    "licence_note": "not stated; PDF-Text geöffnet; nachträglicher Screenshotabruf schlug fehl; erneuter direkter URL-Aufruf am Rechercheende: HTTP 404, zuvor lesbarer Text erhalten"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_lwg_nachkultur"
+    "title": "Gemüsearten zur Nachkultur"
+    "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    "year": null
+    "kind": "government"
+    "url": "https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/148345/"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_bzl_onion"
+    "title": "Zwiebeln"
+    "publisher": "Bundesinformationszentrum Landwirtschaft / BLE"
+    "year": null
+    "kind": "government"
+    "url": "https://www.landwirtschaft.de/einkauf/lebensmittel/pflanzliche-lebensmittel/zwiebeln"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_ashs_2005"
+    "title": "HortScience 40(4): Abstracts 299 und 300 — Hydroponic salad crops / Allium spacing and harvest intervals"
+    "publisher": "American Society for Horticultural Science"
+    "year": 2005
+    "kind": "peer_reviewed"
+    "url": "https://journals.ashs.org/downloadpdf/journals/hortsci/40/4/article-p1050D.pdf"
+    "paywall": false
+    "licence_note": "Copyright ASHS; Kongressabstracts, keine vollständigen Versuchsberichte; URL leitet auf einen umfangreichen Abstractband um; erneuter direkter URL-Aufruf am Rechercheende: HTTP 403, zuvor lesbarer Volltext des Abstractbands erhalten"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_yamasaki_1995"
+    "title": "Effect of Photoperiod under Low Temperature on the Growth and Bolting of Japanese Bunching Onion (Allium fistulosum L.)"
+    "publisher": "Japanese Society for Horticultural Science"
+    "year": 1995
+    "kind": "peer_reviewed"
+    "url": "https://www.jstage.jst.go.jp/article/jjshs1925/63/4/63_4_805/_article/-char/en"
+    "paywall": false
+    "licence_note": "Copyright Japanese Society for Horticultural Science; freies Abstract gelesen"
+    "accessed": "2026-11-03"
+  - "id": "wz_src_lwg_sorten"
+    "title": "Biologischer Gemüseanbau im bayerischen Freizeitgartenbau — Erarbeitung eines exemplarischen Anbau- und Kommunikationssystems, Abschlussbericht"
+    "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    "year": null
+    "kind": "government"
+    "url": "https://www.lwg.bayern.de/mam/cms06/gartenakademie/dateien/abschlussbericht-internet.pdf"
+    "paywall": false
+    "licence_note": "not stated; Projektzeitraum 2014, Publikationsjahr nicht eindeutig festgestellt"
+    "accessed": "2026-11-03"
+"crops":
+  - "scientific": "Allium cepa"
+    "de": "Zwiebel"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Allium fistulosum"
+    "de": "Winterzwiebel"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Raphanus sativus"
+    "de": "Rettich/Radieschen"
+    "new": false
+    "why_suitable": null
+"values":
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "nutrient_P"
+    "min": 30.974
+    "max": 30.974
+    "unit": "mg/L"
+    "original":
+      "min": 1.0
+      "max": 1.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row P, column Modified 1/2 Hoagland’s"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 1.0 × 30.974; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "nutrient_K"
+    "min": 117.294
+    "max": 117.294
+    "unit": "mg/L"
+    "original":
+      "min": 3.0
+      "max": 3.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row K, column Modified 1/2 Hoagland’s"
+    "quote": "3.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 3.0 × 39.098; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "nutrient_Ca"
+    "min": 80.156
+    "max": 80.156
+    "unit": "mg/L"
+    "original":
+      "min": 2.0
+      "max": 2.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row Ca, column Modified 1/2 Hoagland’s"
+    "quote": "2.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 2.0 × 40.078; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "nutrient_Mg"
+    "min": 24.305
+    "max": 24.305
+    "unit": "mg/L"
+    "original":
+      "min": 1.0
+      "max": 1.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row Mg, column Modified 1/2 Hoagland’s"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 1.0 × 24.305; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "nutrient_S"
+    "min": 32.06
+    "max": 32.06
+    "unit": "mg/L"
+    "original":
+      "min": 1.0
+      "max": 1.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row S, column Modified 1/2 Hoagland’s"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 1.0 × 32.06; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "nutrient_B"
+    "min": 0.27025
+    "max": 0.27025
+    "unit": "mg/L"
+    "original":
+      "min": 25.0
+      "max": 25.0
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row B, column Modified 1/2 Hoagland’s"
+    "quote": "25.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 25.0 × 10.81 / 1000; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "ph"
+    "min": 6.5
+    "max": 6.5
+    "unit": "pH"
+    "original":
+      "min": 6.5
+      "max": 6.5
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Abstract / conclusion: preferred solution pH"
+    "quote": "6.5"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Bevorzugter Wert innerhalb der geprüften Behandlungen; kein universelles Optimum."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "propagation_duration"
+    "min": 12
+    "max": 12
+    "unit": "Tage"
+    "original":
+      "min": 12
+      "max": 12
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: flag stage at approximately 12 d"
+    "quote": "12"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Ungefähr; Aussaat bis Umsetzung in die Hydroponik."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "transplant_to_harvest"
+    "min": 30
+    "max": 30
+    "unit": "Tage"
+    "original":
+      "min": 30
+      "max": 30
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: grown for 30 d"
+    "quote": "30"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Festgelegter Versuchserntetermin; nicht nachgewiesener frühester Erntetermin."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 42
+    "max": 42
+    "unit": "Tage"
+    "original":
+      "min": 42
+      "max": 42
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: harvested at approximately 42 dap"
+    "quote": "42"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Ungefähr; Versuchsernte ab Aussaat, keine reife Lagerzwiebel."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "seeds_per_cell"
+    "min": 6
+    "max": 6
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "Samen/Zelle"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: six seeds in each Oasis puck"
+    "quote": "Six"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Oasis-Schaumstoffpuck; keine Empfehlung speziell für Steinwolle oder Kokos."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "plants_per_slot"
+    "min": 1
+    "max": 1
+    "unit": "Pflanzen/Pflanzplatz"
+    "original":
+      "min": 1
+      "max": 1
+      "unit": "Pflanzen/Pflanzplatz"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: thinned to one plant per puck"
+    "quote": "one"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Nach Vereinzeln; nur im beschriebenen Rinnensystem."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "nutrient_P"
+    "min": 30.974
+    "max": 30.974
+    "unit": "mg/L"
+    "original":
+      "min": 1.0
+      "max": 1.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row P, column Modified 1/2 Hoagland’s"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 1.0 × 30.974; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "nutrient_K"
+    "min": 117.294
+    "max": 117.294
+    "unit": "mg/L"
+    "original":
+      "min": 3.0
+      "max": 3.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row K, column Modified 1/2 Hoagland’s"
+    "quote": "3.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 3.0 × 39.098; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "nutrient_Ca"
+    "min": 80.156
+    "max": 80.156
+    "unit": "mg/L"
+    "original":
+      "min": 2.0
+      "max": 2.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row Ca, column Modified 1/2 Hoagland’s"
+    "quote": "2.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 2.0 × 40.078; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "nutrient_Mg"
+    "min": 24.305
+    "max": 24.305
+    "unit": "mg/L"
+    "original":
+      "min": 1.0
+      "max": 1.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row Mg, column Modified 1/2 Hoagland’s"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 1.0 × 24.305; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "nutrient_S"
+    "min": 32.06
+    "max": 32.06
+    "unit": "mg/L"
+    "original":
+      "min": 1.0
+      "max": 1.0
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row S, column Modified 1/2 Hoagland’s"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 1.0 × 32.06; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "nutrient_B"
+    "min": 0.27025
+    "max": 0.27025
+    "unit": "mg/L"
+    "original":
+      "min": 25.0
+      "max": 25.0
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Table 1, p. 378, row B, column Modified 1/2 Hoagland’s"
+    "quote": "25.0"
+    "confidence": "medium"
+    "comment": "Rezept: half-strength modified Hoagland’s nach Kane et al. (2006). Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Umrechnung: 25.0 × 10.81 / 1000; Atomgewicht aus wz_src_ciaaw_2024. Keine zusätzliche Rundung. Nur übereinstimmende Rezeptbestandteile übernommen; kein vollständiges Rezept."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "ph"
+    "min": 6.5
+    "max": 6.5
+    "unit": "pH"
+    "original":
+      "min": 6.5
+      "max": 6.5
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Abstract / conclusion: preferred solution pH"
+    "quote": "6.5"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Bevorzugter Wert innerhalb der geprüften Behandlungen; kein universelles Optimum."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "propagation_duration"
+    "min": 12
+    "max": 12
+    "unit": "Tage"
+    "original":
+      "min": 12
+      "max": 12
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: flag stage at approximately 12 d"
+    "quote": "12"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Ungefähr; Aussaat bis Umsetzung in die Hydroponik."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "transplant_to_harvest"
+    "min": 30
+    "max": 30
+    "unit": "Tage"
+    "original":
+      "min": 30
+      "max": 30
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: grown for 30 d"
+    "quote": "30"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Festgelegter Versuchserntetermin; nicht nachgewiesener frühester Erntetermin."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 42
+    "max": 42
+    "unit": "Tage"
+    "original":
+      "min": 42
+      "max": 42
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: harvested at approximately 42 dap"
+    "quote": "42"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Ungefähr; Versuchsernte ab Aussaat, keine reife Lagerzwiebel."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "seeds_per_cell"
+    "min": 6
+    "max": 6
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "Samen/Zelle"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: six seeds in each Oasis puck"
+    "quote": "Six"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Oasis-Schaumstoffpuck; keine Empfehlung speziell für Steinwolle oder Kokos."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "plants_per_slot"
+    "min": 1
+    "max": 1
+    "unit": "Pflanzen/Pflanzplatz"
+    "original":
+      "min": 1
+      "max": 1
+      "unit": "Pflanzen/Pflanzplatz"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_kane_2006"
+    "where": "Methods, p. 379: thinned to one plant per puck"
+    "quote": "one"
+    "confidence": "high"
+    "comment": "Frühlingszwiebelproduktion, nicht ausgereifte Lagerzwiebel. Rezirkulierende PVC-Rinnen; System nicht eindeutig als NFT beschrieben. Nach Vereinzeln; nur im beschriebenen Rinnensystem."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.2
+    "max": 1.2
+    "unit": "mS/cm"
+    "original":
+      "min": 1.2
+      "max": 1.2
+      "unit": "dS/m"
+    "basis": "unknown"
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "wz_src_won_2005"
+    "where": "English abstract, conclusion: early growth stage"
+    "quote": "1.2 dSm-1"
+    "confidence": "medium"
+    "comment": "Frühe Wachstumsphase nach Umsetzung; koreanisches Abstract beschreibt 담액식 (tiefe Wasserkultur). EC-Basis nicht explizit getrennt. dS/m = mS/cm."
+  - "crop": "Allium fistulosum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.6
+    "max": 1.7
+    "unit": "mS/cm"
+    "original":
+      "min": 1.6
+      "max": 1.7
+      "unit": "dS/m"
+    "basis": "unknown"
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "wz_src_won_2005"
+    "where": "English abstract, conclusion: later growth stage"
+    "quote": "1.6~1.7 dSm-1"
+    "confidence": "medium"
+    "comment": "Spätere vegetative Phase; koreanisches Abstract ordnet den Wechsel ungefähr dem Zeitpunkt 30 Tage nach Umsetzung zu. Nicht Blüte/Frucht. Yamazaki-Lösung; keine eindeutige mg/L-Rezeptur aus dem fehlerhaft formatierten Abstract abgeleitet."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "ph"
+    "min": 5.5
+    "max": 6.0
+    "unit": "pH"
+    "original":
+      "min": 5.5
+      "max": 6.0
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, Experiment 2, pH adjustment"
+    "quote": "5.5–6.0"
+    "confidence": "high"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Eingestellter Versuchsbereich."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "ec"
+    "min": 0.7
+    "max": 0.8
+    "unit": "mS/cm"
+    "original":
+      "min": 0.7
+      "max": 0.8
+      "unit": "dS/m"
+    "basis": "unknown"
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, Experiment 2, EC-based control"
+    "quote": "0.7–0.8"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Ungefährer EC im EC-gesteuerten Vergleich; nicht die anfänglich konzentrierte WAN-Behandlung."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "plant_spacing"
+    "min": 0.1
+    "max": 0.1
+    "unit": "m"
+    "original":
+      "min": 10
+      "max": 10
+      "unit": "cm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: pot spacing"
+    "quote": "10 cm"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Topfabstand, nicht für große Daikon-Wurzeln."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "seeds_per_cell"
+    "min": 3
+    "max": 3
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Samen/Topf"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: mesh pots"
+    "quote": "3 seeds per pot"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Netztopf mit Steinwollegranulat und verkohlten Reishülsen; keine Angabe nachträglicher Vereinzelung."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "piece_weight"
+    "min": 0.03
+    "max": 0.03
+    "unit": "kg"
+    "original":
+      "min": 30
+      "max": 30
+      "unit": "g"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Discussion, marketable thickened axis"
+    "quote": "approximately 30 g"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Ungefähres marktgängiges Knollenfrischgewicht; kein garantierter Saisonertrag."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_Fe"
+    "min": 3
+    "max": 3
+    "unit": "mg/L"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "ppm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: microelements; row Fe"
+    "quote": "3"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: Autorenlösung nach Takei et al.; Mikronährstoffe auch in Experiment 1 und 2 eingesetzt. ppm für verdünnte wässrige Lösung als mg/L übernommen; keine Dichtekorrektur."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_Mn"
+    "min": 0.5
+    "max": 0.5
+    "unit": "mg/L"
+    "original":
+      "min": 0.5
+      "max": 0.5
+      "unit": "ppm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: microelements; row Mn"
+    "quote": "0.5"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: Autorenlösung nach Takei et al.; Mikronährstoffe auch in Experiment 1 und 2 eingesetzt. ppm für verdünnte wässrige Lösung als mg/L übernommen; keine Dichtekorrektur."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_B"
+    "min": 0.5
+    "max": 0.5
+    "unit": "mg/L"
+    "original":
+      "min": 0.5
+      "max": 0.5
+      "unit": "ppm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: microelements; row B"
+    "quote": "0.5"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: Autorenlösung nach Takei et al.; Mikronährstoffe auch in Experiment 1 und 2 eingesetzt. ppm für verdünnte wässrige Lösung als mg/L übernommen; keine Dichtekorrektur."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_Zn"
+    "min": 0.05
+    "max": 0.05
+    "unit": "mg/L"
+    "original":
+      "min": 0.05
+      "max": 0.05
+      "unit": "ppm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: microelements; row Zn"
+    "quote": "0.05"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: Autorenlösung nach Takei et al.; Mikronährstoffe auch in Experiment 1 und 2 eingesetzt. ppm für verdünnte wässrige Lösung als mg/L übernommen; keine Dichtekorrektur."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_Cu"
+    "min": 0.02
+    "max": 0.02
+    "unit": "mg/L"
+    "original":
+      "min": 0.02
+      "max": 0.02
+      "unit": "ppm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: microelements; row Cu"
+    "quote": "0.02"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: Autorenlösung nach Takei et al.; Mikronährstoffe auch in Experiment 1 und 2 eingesetzt. ppm für verdünnte wässrige Lösung als mg/L übernommen; keine Dichtekorrektur."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_Mo"
+    "min": 0.01
+    "max": 0.01
+    "unit": "mg/L"
+    "original":
+      "min": 0.01
+      "max": 0.01
+      "unit": "ppm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, plant materials: microelements; row Mo"
+    "quote": "0.01"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: Autorenlösung nach Takei et al.; Mikronährstoffe auch in Experiment 1 und 2 eingesetzt. ppm für verdünnte wässrige Lösung als mg/L übernommen; keine Dichtekorrektur."
+  - "crop": "Raphanus sativus"
+    "variety": "Yukikomachi"
+    "quantity": "nutrient_NO3_N"
+    "min": 56.028
+    "max": 56.028
+    "unit": "mg/L"
+    "original":
+      "min": 4
+      "max": 4
+      "unit": "meq/L NO3−"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_takei_2014"
+    "where": "Methods, Experiment 2, first (EC-based) method"
+    "quote": "4 me·L−1"
+    "confidence": "medium"
+    "comment": "DFT: rezirkulierendes Deep Flow Technique-System, nicht NFT und kein Floß-DWC; im Schema deshalb system=null. Sorte Yukikomachi, kleines schnelles Radieschen. Rezept: EC-based control solution, Experiment 2, Table 2. 4 meq/L einwertiges Nitrat = 4 mmol/L N; 4 × 14.007 = 56.028 mg/L NO3-N, Atomgewicht aus wz_src_ciaaw_2024. Nicht 248 mg/L Nitrat als Stickstoff übernehmen."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 7
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 7
+      "unit": "pH"
+    "basis": "soil"
+    "stage": "whole_crop"
+    "system": "soil"
+    "source": "wz_src_umn_onion"
+    "where": "Soil testing and fertilizer"
+    "quote": "6.0 and 7.0"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "propagation_duration"
+    "min": 70
+    "max": 84
+    "unit": "Tage"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_umn_onion"
+    "where": "Transplanting: start seed indoors before planting outside"
+    "quote": "10 to 12 weeks"
+    "confidence": "medium"
+    "comment": "Aussaat bis Auspflanzen; Wochen × 7. Freilandziel, Minnesota, nicht automatisch hydroponische Dauer."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "plant_spacing"
+    "min": 0.1016
+    "max": 0.1016
+    "unit": "m"
+    "original":
+      "min": 4
+      "max": 4
+      "unit": "inch"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_umd_onion"
+    "where": "Planting onion facts, block planting 4 × 4 inch"
+    "quote": "4\" x 4\""
+    "confidence": "medium"
+    "comment": "Quadratischer Pflanzverband für Zwiebeln; 1 inch = 0.0254 m. Kein NFT-Lochabstand."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 7.8
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 7.8
+      "unit": "pH"
+    "basis": "soil"
+    "stage": "whole_crop"
+    "system": "soil"
+    "source": "wz_src_usu_onion"
+    "where": "First paragraph, soil pH"
+    "quote": "6.0 and 7.8"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "germination_temperature_optimum"
+    "min": 23.88888888888889
+    "max": 23.88888888888889
+    "unit": "°C"
+    "original":
+      "min": 75
+      "max": 75
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_usu_onion"
+    "where": "Planting dates, optimum soil temperature"
+    "quote": "75 °F"
+    "confidence": "medium"
+    "comment": "75 °F = 215/9 °C; periodische Dezimalzahl wird als Float repräsentiert, nicht als gerundeter Praxis-Sollwert."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "germination_temperature_min"
+    "min": 0.0
+    "max": 0.0
+    "unit": "°C"
+    "original":
+      "min": 32
+      "max": 32
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_uc_germination"
+    "where": "Soil Temperature Conditions, row Onions, Minimum (°F)"
+    "quote": "32"
+    "confidence": "medium"
+    "comment": "Boden-Keimminimum, kein Luft-Wachstumsminimum. (°F − 32) × 5/9; 40 °F = 40/9 °C, Floatdarstellung."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "germination_temperature_optimum"
+    "min": 18.333333333333332
+    "max": 29.444444444444443
+    "unit": "°C"
+    "original":
+      "min": 65
+      "max": 85
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_uc_germination"
+    "where": "Soil Temperature Conditions, row Onions, Optimum range (°F)"
+    "quote": "65-85"
+    "confidence": "medium"
+    "comment": "65–85 °F = 165/9–265/9 °C. Periodische Dezimalzahlen als Float; keine stillschweigende Praxisrundung."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "germination_temperature_min"
+    "min": 4.444444444444445
+    "max": 4.444444444444445
+    "unit": "°C"
+    "original":
+      "min": 40
+      "max": 40
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_uc_germination"
+    "where": "Soil Temperature Conditions, row Radishes, Minimum (°F)"
+    "quote": "40"
+    "confidence": "medium"
+    "comment": "Boden-Keimminimum, kein Luft-Wachstumsminimum. (°F − 32) × 5/9; 40 °F = 40/9 °C, Floatdarstellung."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "germination_temperature_optimum"
+    "min": 18.333333333333332
+    "max": 29.444444444444443
+    "unit": "°C"
+    "original":
+      "min": 65
+      "max": 85
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_uc_germination"
+    "where": "Soil Temperature Conditions, row Radishes, Optimum range (°F)"
+    "quote": "65-85"
+    "confidence": "medium"
+    "comment": "65–85 °F = 165/9–265/9 °C. Periodische Dezimalzahlen als Float; keine stillschweigende Praxisrundung."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7
+    "max": 10
+    "unit": "Tage"
+    "original":
+      "min": 7
+      "max": 10
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "wz_src_usu_transplants"
+    "where": "Table: Onion, Time from seeding to germination"
+    "quote": "7-10"
+    "confidence": "high"
+    "comment": "Boden-/Substratanzucht, keine Hydroponikdauer."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "germination_temperature_optimum"
+    "min": 18.333333333333332
+    "max": 29.444444444444443
+    "unit": "°C"
+    "original":
+      "min": 65
+      "max": 85
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_usu_transplants"
+    "where": "Table: Onion, Optimum soil temperature (F)"
+    "quote": "65-85"
+    "confidence": "medium"
+    "comment": "165/9–265/9 °C; als Float dargestellt. Die benachbarte Dauer von 8 Wochen beginnt erst ab Keimung und wird nicht als Aussaat-bis-Auspflanzen gespeichert."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 7
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 7
+      "unit": "pH"
+    "basis": "soil"
+    "stage": "whole_crop"
+    "system": "soil"
+    "source": "wz_src_umn_radish"
+    "where": "Soil testing and fertilizer"
+    "quote": "pH 6 to 7"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 21
+    "max": 35
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 5
+      "unit": "Wochen"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_umn_radish"
+    "where": "Harvest and storage: garden radishes"
+    "quote": "three to five weeks"
+    "confidence": "medium"
+    "comment": "Kleine Gartenradieschen; Wochen × 7, keine allgemeine Dauer für Daikon/Winterrettich."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "plant_spacing"
+    "min": 0.1016
+    "max": 0.1524
+    "unit": "m"
+    "original":
+      "min": 4
+      "max": 6
+      "unit": "inch"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_umn_radish"
+    "where": "Direct seeding and thinning: larger varieties, daikons"
+    "quote": "four to six inches"
+    "confidence": "medium"
+    "comment": "Große Sorten/Daikon; Reihenabstand nicht mit enthalten; inch × 0.0254."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 25
+    "max": 35
+    "unit": "Tage"
+    "original":
+      "min": 25
+      "max": 35
+      "unit": "Tage"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_umd_radish"
+    "where": "Planting radish facts: Days to maturity"
+    "quote": "25 - 35"
+    "confidence": "high"
+    "comment": "Aussaatkultur; sortenabhängig. Nicht aus Versuchsterminen abgeleitet."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "succession_interval"
+    "min": 5
+    "max": 5
+    "unit": "Tage"
+    "original":
+      "min": 5
+      "max": 5
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "field"
+    "source": "wz_src_umd_radish"
+    "where": "Planting: every five days"
+    "quote": "every five days"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 5
+    "max": 10
+    "unit": "Tage"
+    "original":
+      "min": 5
+      "max": 10
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_usu_radish"
+    "where": "Plants: days to emerge"
+    "quote": "5-10 days"
+    "confidence": "high"
+    "comment": "Auflaufen, nicht ausschließlich physiologische Keimung."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "germination_temperature_optimum"
+    "min": 12.777777777777779
+    "max": 23.88888888888889
+    "unit": "°C"
+    "original":
+      "min": 55
+      "max": 75
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "wz_src_usu_radish"
+    "where": "Plants: seeds germinate best"
+    "quote": "55-75ºF"
+    "confidence": "medium"
+    "comment": "115/9–215/9 °C; Floatdarstellung. Widerspricht teilweise dem weiteren Optimalbereich der UC-Tabelle; beide bleiben erhalten."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "succession_interval"
+    "min": 10
+    "max": 10
+    "unit": "Tage"
+    "original":
+      "min": 10
+      "max": 10
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "field"
+    "source": "wz_src_usu_radish"
+    "where": "Planting and Spacing: sowing intervals"
+    "quote": "10 day intervals"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 4
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 4
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_bzfe_calendar"
+    "where": "Tabelle Aussaat- und Pflanzzeiten, row Radieschen"
+    "quote": "E. Apr–E. Sep"
+    "confidence": "medium"
+    "comment": "Radieschen, Ende April bis Ende September. Deutscher Gartenkalender; keine Hydroponikprognose. Monatszahlen ersetzen Anfang/Mitte/Ende, Details hier bewahrt."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 6
+    "max": 7
+    "unit": "Monate"
+    "original":
+      "min": 6
+      "max": 7
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_bzfe_calendar"
+    "where": "Tabelle Aussaat- und Pflanzzeiten, row Rettich Sommer"
+    "quote": "A. Jun–E. Jul"
+    "confidence": "medium"
+    "comment": "Sommerrettich, Anfang Juni bis Ende Juli. Deutscher Gartenkalender; keine Hydroponikprognose. Monatszahlen ersetzen Anfang/Mitte/Ende, Details hier bewahrt."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 10
+    "max": 11
+    "unit": "Monate"
+    "original":
+      "min": 10
+      "max": 11
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_bzfe_calendar"
+    "where": "Tabelle Aussaat- und Pflanzzeiten, row Rettich Winter"
+    "quote": "A. Okt–E. Nov"
+    "confidence": "medium"
+    "comment": "Winterrettich, Anfang Oktober bis Ende November. Deutscher Gartenkalender; keine Hydroponikprognose. Monatszahlen ersetzen Anfang/Mitte/Ende, Details hier bewahrt."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 8
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 8
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_bzfe_calendar"
+    "where": "Tabelle Aussaat- und Pflanzzeiten, row Zwiebeln Saat"
+    "quote": "M. Aug–E. Sep"
+    "confidence": "medium"
+    "comment": "Saatzwiebeln, Mitte August bis Ende September. Deutscher Gartenkalender; keine Hydroponikprognose. Monatszahlen ersetzen Anfang/Mitte/Ende, Details hier bewahrt."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 9
+    "max": 10
+    "unit": "Monate"
+    "original":
+      "min": 9
+      "max": 10
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_lwg_nachkultur"
+    "where": "Abschnitt Radies"
+    "quote": "September bis Oktober"
+    "confidence": "medium"
+    "comment": "Nachkultur in Deutschland; keine ganzjährige Gesamtsaison. Bei Winterrettich ist November optional, nicht garantiert."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 7
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 7
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_lwg_nachkultur"
+    "where": "Abschnitt Sommerrettich"
+    "quote": "Juli bis September"
+    "confidence": "medium"
+    "comment": "Nachkultur in Deutschland; keine ganzjährige Gesamtsaison. Bei Winterrettich ist November optional, nicht garantiert."
+  - "crop": "Raphanus sativus"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 9
+    "max": 11
+    "unit": "Monate"
+    "original":
+      "min": 9
+      "max": 11
+      "unit": "Monate"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "wz_src_lwg_nachkultur"
+    "where": "Abschnitt Herbst- und Winterrettich"
+    "quote": "September bis Oktober (November)"
+    "confidence": "medium"
+    "comment": "Nachkultur in Deutschland; keine ganzjährige Gesamtsaison. Bei Winterrettich ist November optional, nicht garantiert."
+  - "crop": "Allium cepa"
+    "variety": null
+    "quantity": "per_capita_consumption"
+    "min": 10.7
+    "max": 10.7
+    "unit": "kg/Person/Jahr"
+    "original":
+      "min": 10.7
+      "max": 10.7
+      "unit": "kg/Person/Jahr"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "wz_src_bzl_onion"
+    "where": "Einleitung, jährlicher Pro-Kopf-Verzehr"
+    "quote": "10,7 Kilogramm"
+    "confidence": "medium"
+    "comment": "Speisezwiebeln einschließlich Schalotten laut Begriffsdefinition der Quelle; kein artspezifischer Verzehr nur für A. cepa Cepa-Gruppe. Bezugswirtschaftsjahr nicht genannt, deshalb für Zeitreihen nur eingeschränkt verwendbar."
+  - "crop": "Allium fistulosum"
+    "variety": "Kinka"
+    "quantity": "ppfd"
+    "min": 300
+    "max": 300
+    "unit": "µmol/m²/s"
+    "original":
+      "min": 300
+      "max": 300
+      "unit": "µmol/m²/s"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "300"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Allium fistulosum"
+    "variety": "Kinka"
+    "quantity": "photoperiod"
+    "min": 16
+    "max": 16
+    "unit": "h"
+    "original":
+      "min": 16
+      "max": 16
+      "unit": "h"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "16-hour"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Allium fistulosum"
+    "variety": "Kinka"
+    "quantity": "dark_period"
+    "min": 8
+    "max": 8
+    "unit": "h"
+    "original":
+      "min": 8
+      "max": 8
+      "unit": "h"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "8-hour"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Allium fistulosum"
+    "variety": "Kinka"
+    "quantity": "humidity"
+    "min": 50
+    "max": 50
+    "unit": "% rF"
+    "original":
+      "min": 50
+      "max": 50
+      "unit": "% rF"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "50%"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Allium fistulosum"
+    "variety": "Kinka"
+    "quantity": "dli"
+    "min": 17.28
+    "max": 17.28
+    "unit": "mol/m²/d"
+    "original":
+      "min": 300
+      "max": 300
+      "unit": "µmol/m²/s"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: PPF and photoperiod"
+    "quote": "300"
+    "confidence": "medium"
+    "comment": "Abgeleitet, nicht direkt berichtet: 300 × 16 × 3600 / 1000000 = 17.28; Photoperiode 16 h aus demselben Abstract. Konstante künstliche Beleuchtung, keine Sonnenlichtschwankungen und kein bewiesenes DLI-Optimum."
+  - "crop": "Raphanus sativus"
+    "variety": "Cherry Bomb II"
+    "quantity": "ppfd"
+    "min": 300
+    "max": 300
+    "unit": "µmol/m²/s"
+    "original":
+      "min": 300
+      "max": 300
+      "unit": "µmol/m²/s"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "300"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Raphanus sativus"
+    "variety": "Cherry Bomb II"
+    "quantity": "photoperiod"
+    "min": 16
+    "max": 16
+    "unit": "h"
+    "original":
+      "min": 16
+      "max": 16
+      "unit": "h"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "16-hour"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Raphanus sativus"
+    "variety": "Cherry Bomb II"
+    "quantity": "dark_period"
+    "min": 8
+    "max": 8
+    "unit": "h"
+    "original":
+      "min": 8
+      "max": 8
+      "unit": "h"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "8-hour"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Raphanus sativus"
+    "variety": "Cherry Bomb II"
+    "quantity": "humidity"
+    "min": 50
+    "max": 50
+    "unit": "% rF"
+    "original":
+      "min": 50
+      "max": 50
+      "unit": "% rF"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: baseline environments"
+    "quote": "50%"
+    "confidence": "medium"
+    "comment": "Hydroponischer Wachstumskammerversuch; Systemtyp nicht näher benannt. Konstant eingestellte Bedingungen, kein bewiesenes Optimum bzw. Mindestbedarf. Dunkelphase im Licht/Dunkel-Zyklus, keine physiologisch erforderliche Mindestdunkelheit."
+  - "crop": "Raphanus sativus"
+    "variety": "Cherry Bomb II"
+    "quantity": "dli"
+    "min": 17.28
+    "max": 17.28
+    "unit": "mol/m²/d"
+    "original":
+      "min": 300
+      "max": 300
+      "unit": "µmol/m²/s"
+    "basis": null
+    "stage": "vegetative"
+    "system": null
+    "source": "wz_src_ashs_2005"
+    "where": "Abstract 299, p. 1009: PPF and photoperiod"
+    "quote": "300"
+    "confidence": "medium"
+    "comment": "Abgeleitet, nicht direkt berichtet: 300 × 16 × 3600 / 1000000 = 17.28; Photoperiode 16 h aus demselben Abstract. Konstante künstliche Beleuchtung, keine Sonnenlichtschwankungen und kein bewiesenes DLI-Optimum."
+"traits":
+  - "crop": "Allium cepa"
+    "trait": "day_length_response"
+    "value": "Langtagtypen zur Bildung lagerfähiger Zwiebeln; Schwelle laut Quelle mindestens 14 Stunden Tageslicht. Sorten- und breitenabhängig, keine allgemeine LED-Beleuchtungsdauer."
+    "source": "wz_src_umn_onion"
+    "quote": "14 or more hours"
+  - "crop": "Allium cepa"
+    "trait": "propagation"
+    "value": "Vermehrung über Samen, Jungpflanzen oder Steckzwiebeln."
+    "source": "wz_src_umn_onion"
+    "quote": "seed, transplants or small bulbs"
+  - "crop": "Allium cepa"
+    "trait": "frost_sensitivity"
+    "value": "frostfest; bezieht sich auf etablierte Freilandpflanzen und Frühjahrsfröste, nicht auf das Einfrieren hydroponischer Wurzeln."
+    "source": "wz_src_umd_onion"
+    "quote": "can withstand heavy spring frosts"
+  - "crop": "Allium cepa"
+    "trait": "life_cycle"
+    "value": "Zweijährig; als Speisezwiebel üblicherweise einjährig kultiviert."
+    "source": "wz_src_umd_onion"
+    "quote": "biennials"
+  - "crop": "Raphanus sativus"
+    "trait": "frost_sensitivity"
+    "value": "frostfest; Freilandpflanzen vertragen kräftige Frühjahrs- und Herbstfröste; keine Garantie für hydroponische Wurzeln."
+    "source": "wz_src_umd_radish"
+    "quote": "withstand heavy frosts"
+  - "crop": "Raphanus sativus"
+    "trait": "propagation"
+    "value": "Direktsaat."
+    "source": "wz_src_usu_radish"
+    "quote": "grown from seed"
+  - "crop": "Allium fistulosum"
+    "trait": "day_length_response"
+    "value": "Blüteninduktion fakultativ durch Kurztag begünstigt; ausreichende Kälteeinwirkung kann die Hemmung durch Langtag überwinden. Sorten Kincho und Choetsu; keine feste tägliche Mindestdunkelzeit abgeleitet."
+    "source": "wz_src_yamasaki_1995"
+    "quote": "requires short-day facultatively"
+  - "crop": "Raphanus sativus"
+    "trait": "recommended_variety"
+    "value": "Topsi — sehr frühes rotes rundes Radieschen, Gewächshaus/Frühbeet. LWG-Sortenhinweis für Deutschland, keine nachgewiesene hydroponische Sortenempfehlung; siehe Sortentabellen Radieschen/Rettich im Abschlussbericht."
+    "source": "wz_src_lwg_sorten"
+    "quote": "Aussaat im Gewächshaus"
+  - "crop": "Raphanus sativus"
+    "trait": "recommended_variety"
+    "value": "Albena — rundes weißes Radieschen, ganzjähriger Freiland- und Gewächshausanbau. LWG-Sortenhinweis für Deutschland, keine nachgewiesene hydroponische Sortenempfehlung; siehe Sortentabellen Radieschen/Rettich im Abschlussbericht."
+    "source": "wz_src_lwg_sorten"
+    "quote": "Freiland und Gewächshaus"
+  - "crop": "Raphanus sativus"
+    "trait": "recommended_variety"
+    "value": "Roter Neckarruhm — roter Frührettich, Gewächshaus und Freiland. LWG-Sortenhinweis für Deutschland, keine nachgewiesene hydroponische Sortenempfehlung; siehe Sortentabellen Radieschen/Rettich im Abschlussbericht."
+    "source": "wz_src_lwg_sorten"
+    "quote": "roter Frührettich für Gewächshaus"
+  - "crop": "Raphanus sativus"
+    "trait": "recommended_variety"
+    "value": "Ostergruß rosa 2 — halblanger Frühsommer-/Herbstrettich, Freiland und Treiberei. LWG-Sortenhinweis für Deutschland, keine nachgewiesene hydroponische Sortenempfehlung; siehe Sortentabellen Radieschen/Rettich im Abschlussbericht."
+    "source": "wz_src_lwg_sorten"
+    "quote": "Freiland und Treiberei"
+"gaps":
+  - "crop": "Allium cepa"
+    "quantities":
+      - "ec"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+  - "crop": "Allium fistulosum"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "germination_days"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Raphanus sativus"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+"report": |
+  Umfang und Übertragbarkeit: ausschließlich die drei Kulturen der Gruppe WURZEL_ZWIEBEL; keine neuen Kulturen. Winterzwiebel bedeutet hier Allium fistulosum, nicht überwinternde Allium-cepa-Sorten. Raphanus sativus enthält sehr unterschiedliche Radieschen-, Sommerrettich- und Winterrettichtypen; Typen werden im Kommentar unterschieden. Freiland-, Boden- und Hydroponikwerte dürfen nicht zusammengeführt werden. Kalender sind deutsche Anbauhinweise, keine Berlin-spezifisch validierte Gewächshausprognose. Die Lückenliste enthält komplett unbelegte quantity-Schlüssel; auch bei vorhandenen Schlüsseln können andere Stadien, Systeme und Typen fehlen.
+
+  Zwiebelrezept: Kane et al. untersuchten als Frühlingszwiebeln geerntete Pflanzen beider Allium-Arten. Tabelle 1, Seite 378, widerspricht beim Gesamt-N der Salzbeschreibung auf Seite 379: Aus den dort genannten N-Salzen ergibt sich eine andere N-Summe als in der Tabelle. Auch Fe, Mn und Mo unterscheiden sich zwischen Tabellen- und Salzangaben. Deshalb kein Gesamt-N, keine N-Spezies und keine vollständige Rezeptur gespeichert. Übernommen sind nur konsistente Angaben für P, K, Ca, Mg, S und B der halben modifizierten Hoagland-Lösung. Zn/Cu bleiben mangels abgeschlossener Rezeptvalidierung offen. Diese Teilwerte dürfen keinesfalls als vollständiger gebrauchsfertiger Dünger interpretiert werden. Licht- oder Temperaturwerte dieser Studie sind keine ermittelten Optima. Das Schema erlaubt keinen eigenen Status für Versuchsbedingungen; entsprechende Kommentare müssen beim Import berücksichtigt werden.
+
+  Winterzwiebel: Die EC-Stufen aus Won et al. gehören zur frühen bzw. späteren vegetativen Phase der Wasserkultur. Nur die Abstracts wurden ausgewertet. Die Rezeptdarstellung dort ist typografisch beschädigt und bei Phosphat in meq/L mehrdeutig; keine stillschweigende Umrechnung. Spätes Wachstum ist keine Blüte. EC-Basis unknown bedeutet, dass Ausgangswasser und Düngerzugabe nicht explizit getrennt sind; daraus darf addition nicht abgeleitet werden.
+
+  Radieschen: Takei et al. verwenden DFT. Das Schema enthält hierfür keinen Systemschlüssel; system=null mit ausdrücklicher Beschreibung verhindert die Gleichsetzung mit NFT oder Floß-DWC. Der niedrige EC gehört nur zum EC-gesteuerten Vergleich. Die Mikronährstoffe sind eine Versuchslösung, keine allgemeine universelle Empfehlung. Nicht ausgewertete Makronährstoffe aus bildbasierten Tabellen bleiben offen. Weder kumulative Nitratgaben je Pflanze noch Nitrat-Ionenmassen wurden fälschlich als mg/L Stickstoff gespeichert. Die sehr kurze Vorkeimung im Labor wurde nicht als allgemeine Keimdauer oder Keimoptimum übernommen.
+
+  Umrechnungen: mM × Atomgewicht ergibt mg/L; µM zusätzlich durch tausend teilen. Verwendet werden die veröffentlichten abgekürzten CIAAW-Atomgewichte; deren Unsicherheit wird nicht fortgepflanzt. CIAAW ist eine internationale wissenschaftliche Kommission und keine Regierungsstelle; government ist eine technisch erzwungene Näherung im Quellenenum. ppm wird nur für verdünnte wässrige Lösungen als mg/L aufgefasst. Wochen werden mit sieben multipliziert, inch mit 0.0254, g durch tausend geteilt. Fahrenheit wird mit (F−32)×5/9 umgerechnet. Periodische Ergebnisse stehen als maschinenlesbare Floatnäherungen mit exaktem Bruch im Kommentar, ohne unkommentierte Praxisrundung. Der DLI ist eine explizite Rechnung aus PPFD und Photoperiode desselben Versuchs, keine Mittelwertbildung.
+
+  Widersprüche: Die Keimoptima der USU- und UC-Quellen unterscheiden sich bei Radieschen; beide bleiben erhalten. Bei Zwiebeln nennt UC ein niedrigeres Keimminimum als die praktische USU-Aussaatregel; die Aussaatregel wurde nicht als Kardinalminimum gespeichert. Die verschiedenen Radieschen-Ernte- und Folgesaatintervalle wurden nicht gemittelt. Saisonkalender unterscheiden sich nach Satz und Rettichtyp; insbesondere ist Winterlagerung kein Beleg für winterliche Ernte. Pro-Kopf-Verzehr der Speisezwiebeln hat in der geöffneten BZL-Seite kein ausdrücklich benanntes Wirtschaftsjahr und umfasst Schalotten.
+
+  Restlücken trotz vorhandener quantity-Einträge: keine belastbaren vollständigen Nährrezepte je Stadium; keine systematisch ermittelten Luft- oder Wurzeltemperaturoptima, VPD-Ziele, Hitzestressgrenzen oder produktiven Standjahre. PPFD, DLI, Licht- und Dunkelzeit sowie Luftfeuchte für Winterzwiebel und Radieschen sind ausschließlich konstante Bedingungen eines Kongressversuchs mit abweichender CO2-Umgebung. Keine daraus bewiesene Klimaempfehlung für Berlin. Für Zwiebeln fehlen diese Lichtgrößen. Keine validierten Ertragskennzahlen je Saison/Pflanze oder hydroponischer Fläche. Stückgewicht ist kein Saisonertrag. Keine verifizierten Pflanzplatzdichten für Turm, Dutch Bucket, NFT, DWC/Floß oder Kratky; nur das explizit als DWC eingeordnete tiefe Wasserverfahren im koreanischen Abstract liefert EC-Werte. Keine passenden deutschen Gewächshaus-Erntekalender und keine A.-fistulosum-spezifische Verbrauchsstatistik. Keine belastbare deutsche Hydroponik-Sortenempfehlung für die beiden Allium-Arten, keine belegten Intervalle für Bestäubung, Schnitt, Blütenentfernung oder weitere Pflege. Nicht ausreichende Nachweise führen zu keiner pauschalen System-Eignung, Rankhilfe- oder Bestäubungseigenschaft. Die Lagerzwiebelreife ist durch die kurzen Allium-Versuchsernten nicht abgedeckt.
+
+  Quellenprüfung: Alle gelisteten Quellen wurden im Recherchelauf geöffnet und die verwendeten Textstellen nochmals abgeglichen. Das Rezept in Kane Tabelle 1 wurde zusätzlich im PDF-Bild geprüft. Die BZfE-Tabelle ließ sich als PDF-Text öffnen; ein zusätzlicher Bildabruf scheiterte, daher reduzierte Sicherheit für die Tabellenzuordnung. Nicht abrufbare MDPI-Artikel und reine Suchausschnitte liefern keine Werte. Wörtliche Ausschnitte sind kurz gehalten, Fundstellen nennen den Kontext; reine Zahlenausschnitte müssen zusammen mit where und comment gelesen werden. Zugriff frei, soweit nicht beim Kane-Quellennachweis anders erläutert; keine paywallpflichtigen ungelesenen Inhalte übernommen.
+
+  Erneuter URL-Test am Ende: BZfE-PDF lieferte nun HTTP 404, ASHS-PDF HTTP 403; die zuvor erfolgreich geöffneten Texte wurden tatsächlich gelesen, die späteren Zugriffsstörungen sind in den Quellen vermerkt. Die übrigen Quellen ließen sich erneut öffnen. Zugriffsstörung bedeutet keine nachgewiesene Paywall.

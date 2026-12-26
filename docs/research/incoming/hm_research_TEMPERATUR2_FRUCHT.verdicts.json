@@ -1,0 +1,362 @@
+[
+ {
+  "source_id": "t2_ec_tomato",
+  "value_index": 0,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 27 7 35; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-27, absolute 7-35). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_tomato",
+  "value_index": 1,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 27 7 35; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-27, absolute 7-35). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_cucumber",
+  "value_index": 2,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 18 32 6 38; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 18-32, absolute 6-38). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_cucumber",
+  "value_index": 3,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 18 32 6 38; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 18-32, absolute 6-38). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_chili",
+  "value_index": 4,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 26 15 32; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-26, absolute 15-32). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_chili",
+  "value_index": 5,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 26 15 32; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-26, absolute 15-32). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_aubergine",
+  "value_index": 6,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 35 9 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-35, absolute 9-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_aubergine",
+  "value_index": 7,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 35 9 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-35, absolute 9-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_zucchini",
+  "value_index": 8,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 17 30 6 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 17-30, absolute 6-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_zucchini",
+  "value_index": 9,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 17 30 6 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 17-30, absolute 6-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_melon",
+  "value_index": 10,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 18 30 9 35; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 18-30, absolute 9-35). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_melon",
+  "value_index": 11,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 18 30 9 35; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 18-30, absolute 9-35). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_pea",
+  "value_index": 12,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 10 24 4 30; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 10-24, absolute 4-30). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_pea",
+  "value_index": 13,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 10 24 4 30; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 10-24, absolute 4-30). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_strawberry",
+  "value_index": 14,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 11 24 6 28; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 11-24, absolute 6-28). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_strawberry",
+  "value_index": 15,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 11 24 6 28; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 11-24, absolute 6-28). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_woodland",
+  "value_index": 16,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 12 20 5 28; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 12-20, absolute 5-28). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_woodland",
+  "value_index": 17,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 12 20 5 28; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 12-20, absolute 5-28). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_sunflower",
+  "value_index": 18,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 17 34 5 45; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 17-34, absolute 5-45). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_sunflower",
+  "value_index": 19,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 17 34 5 45; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 17-34, absolute 5-45). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_waterspinach",
+  "value_index": 20,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 15 35 10 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 15-35, absolute 10-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_optimum matches the page"
+ },
+ {
+  "source_id": "t2_ec_waterspinach",
+  "value_index": 21,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 15 35 10 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 15-35, absolute 10-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity air_temperature_min_growth matches the page"
+ },
+ {
+  "source_id": "t2_ec_cucumber_view",
+  "value_index": 22,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ec_aubergine_view",
+  "value_index": 23,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ec_aubergine_view",
+  "value_index": 24,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ab_tomato",
+  "value_index": 25,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ab_tomato",
+  "value_index": 26,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_rutgers",
+  "value_index": 27,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ab_pepper",
+  "value_index": 28,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ab_pepper",
+  "value_index": 29,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ab_pepper",
+  "value_index": 30,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ab_pepper",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ginger",
+  "value_index": 32,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ginger",
+  "value_index": 33,
+  "verdict": "verified",
+  "note": "the quoted sentence was found verbatim on the page (raw HTML, 2026-11-20); the number matches the quote"
+ },
+ {
+  "source_id": "t2_ec_tomato",
+  "value_index": 34,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 27 7 35; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-27, absolute 7-35). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_cucumber",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 18 32 6 38; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 18-32, absolute 6-38). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_chili",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 26 15 32; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-26, absolute 15-32). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_aubergine",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 20 35 9 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 20-35, absolute 9-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_zucchini",
+  "value_index": 38,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 17 30 6 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 17-30, absolute 6-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_melon",
+  "value_index": 39,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 18 30 9 35; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 18-30, absolute 9-35). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_pea",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 10 24 4 30; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 10-24, absolute 4-30). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_strawberry",
+  "value_index": 41,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 11 24 6 28; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 11-24, absolute 6-28). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_woodland",
+  "value_index": 42,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 12 20 5 28; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 12-20, absolute 5-28). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_sunflower",
+  "value_index": 43,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 17 34 5 45; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 17-34, absolute 5-45). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_ec_waterspinach",
+  "value_index": 44,
+  "verdict": "verified",
+  "note": "EcoCrop data sheet re-read from the page on 2026-11-20: row 'Temperat. requir.' is 15 35 10 40; header 'Optimal Absolute Min Max Min Max' gives the order (optimal 15-35, absolute 10-40). EcoCrop prints no unit, so the original unit degC is the maintainer's reading: degC by plausibility (an absolute minimum of 4 to 18 and an absolute maximum of 25 to 45 would be frost and scorching heat in degF) and by agreement with the Utah table, which names degF: lettuce 12-21 degC here against 15.6-18.3 degC there, broccoli 15-24 against 15.6-18.3. Quantity heat_stress_max matches the page; the mapping of the absolute maximum to the heat limit is the research's choice (low confidence)"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 45,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 46,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 47,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 48,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 49,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 50,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 51,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 52,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 53,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 54,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 55,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 56,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 57,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 58,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ },
+ {
+  "source_id": "t2_src_usu_tunnel",
+  "value_index": 59,
+  "verdict": "verified",
+  "note": "Table 3 'Cardinal temperature for growth of selected vegetables' re-read from the PDF text (pdftotext, 2026-11-20): columns Min., Opt., Max. in degF; the row lists this crop and its numbers match; conversion to degC checked"
+ }
+]

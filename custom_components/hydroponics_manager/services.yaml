@@ -1,0 +1,5933 @@
+# Names and descriptions come from translations/<language>.json (services.<action>.*).
+
+create_spot:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    container_type:
+      required: true
+      example: bucket
+      selector:
+        text:
+    x:
+      default: 0
+      selector:
+        number:
+          min: -1000
+          max: 1000
+          step: any
+          mode: box
+          unit_of_measurement: m
+    y:
+      default: 0
+      selector:
+        number:
+          min: -1000
+          max: 1000
+          step: any
+          mode: box
+          unit_of_measurement: m
+    z:
+      default: 0
+      selector:
+        number:
+          min: -100
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    heading:
+      selector:
+        number:
+          min: -360
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    compass_direction:
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+
+update_spot:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    spot:
+      required: true
+      selector:
+        text:
+    name:
+      selector:
+        text:
+    x:
+      selector:
+        number:
+          min: -1000
+          max: 1000
+          step: any
+          mode: box
+          unit_of_measurement: m
+    y:
+      selector:
+        number:
+          min: -1000
+          max: 1000
+          step: any
+          mode: box
+          unit_of_measurement: m
+    z:
+      selector:
+        number:
+          min: -100
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    heading:
+      selector:
+        number:
+          min: -360
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    compass_direction:
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+
+create_container_type:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    preset:
+      required: false
+      selector:
+        text:
+    layout:
+      required: true
+      selector:
+        select:
+          options:
+            - grid
+            - ring
+            - single
+          translation_key: layout
+    orientation_model:
+      selector:
+        select:
+          options:
+            - radial
+            - planar
+            - none
+          translation_key: orientation_model
+    count_direction:
+      selector:
+        select:
+          options:
+            - clockwise
+            - counterclockwise
+          translation_key: count_direction
+    rows:
+      selector:
+        number:
+          min: 1
+          max: 1000
+          mode: box
+    columns:
+      selector:
+        number:
+          min: 1
+          max: 1000
+          mode: box
+    row_spacing:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    column_spacing:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    levels:
+      selector:
+        number:
+          min: 1
+          max: 1000
+          mode: box
+    slots_per_level:
+      selector:
+        number:
+          min: 1
+          max: 1000
+          mode: box
+    level_spacing:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    ring_radius:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    level_offset:
+      selector:
+        number:
+          min: -360
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    sides:
+      selector:
+        number:
+          min: 1
+          max: 2
+          mode: box
+    first_slot_height:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: m
+    growing_system:
+      selector:
+        select:
+          options:
+            - tower
+            - bucket
+            - gutter
+            - table
+            - raft
+            - slab
+            - pot
+            - hydroponic
+          translation_key: growing_system
+    body_shape:
+      selector:
+        select:
+          options:
+            - cylinder
+            - box
+          translation_key: body_shape
+    body_diameter_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    body_length_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    body_width_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    body_height_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+
+create_crop:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    scientific_name:
+      required: true
+      selector:
+        text:
+    growth_height_m:
+      required: false
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: any
+          unit_of_measurement: m
+
+plant:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    slot_id:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    level:
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 1000
+          mode: box
+    slot_index:
+      default: 0
+      selector:
+        number:
+          min: 0
+          max: 1000
+          mode: box
+    side:
+      selector:
+        select:
+          options:
+            - front
+            - back
+          translation_key: side
+    plant_count:
+      selector:
+        number:
+          min: 0
+          max: 100000
+          mode: box
+    start:
+      selector:
+        datetime:
+    start_event:
+      required: true
+      selector:
+        select:
+          options:
+            - sowing
+            - direct_sowing
+            - transplanting
+          translation_key: start_event
+
+move_planting:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+    to_slot_id:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+
+end_planting:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+
+list_slots:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    spot:
+      selector:
+        text:
+
+growth_blocked_slots:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    start:
+      selector:
+        datetime:
+
+free_slots:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    start:
+      selector:
+        datetime:
+
+check_planting:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    slot_id:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    level:
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      selector:
+        text:
+    start:
+      selector:
+        datetime:
+    plant_count:
+      selector:
+        number:
+          min: 0
+          max: 100000
+          mode: box
+    start_event:
+      selector:
+        select:
+          options:
+            - sowing
+            - direct_sowing
+            - transplanting
+          translation_key: start_event
+
+growth_preview:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    slot_id:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    level:
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      selector:
+        text:
+    start:
+      selector:
+        datetime:
+
+set_crop_growth_height:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    growth_height_m:
+      required: false
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: any
+          mode: box
+          unit_of_measurement: m
+
+create_variety:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    name:
+      required: true
+      selector:
+        text:
+    growth_habit:
+      required: false
+      selector:
+        text:
+    growth_height_m:
+      required: false
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: any
+          mode: box
+          unit_of_measurement: m
+
+set_variety_growth:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: true
+      selector:
+        text:
+    growth_habit:
+      required: false
+      selector:
+        text:
+    growth_height_m:
+      required: false
+      selector:
+        number:
+          min: -10
+          max: 10
+          step: any
+          mode: box
+          unit_of_measurement: m
+    phases:
+      required: false
+      selector:
+        object:
+
+set_crop_group:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    group:
+      required: true
+      selector:
+        select:
+          options: [fruit, vegetable, herb, mushroom]
+          translation_key: crop_group
+
+list_library:
+  fields:
+    include_archived:
+      default: false
+      selector:
+        boolean:
+
+crop_details:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+
+set_crop_values:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    expected_yield_per_plant:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: any
+          mode: box
+    piece_weight:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+    portion_size:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+    harvest_begin_day:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 3650
+          step: any
+          mode: box
+    harvest_duration_days:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 3650
+          step: any
+          mode: box
+    total_growth_days:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 3650
+          step: any
+          mode: box
+    dark_phase_hours:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 24
+          step: any
+          mode: box
+    demand_per_person_per_week:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: any
+          mode: box
+    productive_years:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+    regrowth_interval_days:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 3650
+          step: any
+          mode: box
+    succession_interval_days:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 3650
+          step: any
+          mode: box
+    plant_spacing_m:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 10
+          step: any
+          mode: box
+    harvest_months:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - "10"
+            - "11"
+            - "12"
+    suitable_months:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - "10"
+            - "11"
+            - "12"
+    care_rules:
+      required: false
+      selector:
+        object:
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - expected_yield_per_plant
+            - piece_weight
+            - portion_size
+            - harvest_begin_day
+            - harvest_duration_days
+            - total_growth_days
+            - dark_phase_hours
+            - demand_per_person_per_week
+            - productive_years
+            - regrowth_interval_days
+            - succession_interval_days
+            - plant_spacing_m
+            - harvest_months
+            - suitable_months
+            - care_rules
+
+set_crop_note:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    text:
+      required: true
+      selector:
+        text:
+          multiline: true
+
+demand_suggestions:
+  fields:
+    person_count:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: any
+          mode: box
+    crop:
+      required: false
+      selector:
+        text:
+    portion_g:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100000
+          step: any
+          mode: box
+    portions_per_week:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+    months:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - "10"
+            - "11"
+            - "12"
+    year:
+      required: false
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          step: any
+          mode: box
+
+irradiance_forecast:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    tilt:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 90
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    azimuth:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    start:
+      required: false
+      selector:
+        datetime:
+    hours:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 168
+          mode: box
+
+temperature_compromise:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    start:
+      required: false
+      selector:
+        datetime:
+    end:
+      required: false
+      selector:
+        datetime:
+
+column_growth_report:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    spot:
+      required: true
+      selector:
+        text:
+    start:
+      required: false
+      selector:
+        datetime:
+
+sunlit_fraction:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    slot_id:
+      required: false
+      selector:
+        text:
+    spot:
+      required: false
+      selector:
+        text:
+    level:
+      required: false
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      required: false
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      required: false
+      selector:
+        text:
+    start:
+      required: false
+      selector:
+        datetime:
+
+relative_daily_sunlight:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    slot_id:
+      required: false
+      selector:
+        text:
+    spot:
+      required: false
+      selector:
+        text:
+    level:
+      required: false
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      required: false
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      required: false
+      selector:
+        text:
+    day:
+      required: false
+      selector:
+        date:
+
+glazing_shading:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    start:
+      required: false
+      selector:
+        datetime:
+
+set_greenhouse_location:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    latitude:
+      required: false
+      selector:
+        number:
+          min: -90
+          max: 90
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    longitude:
+      required: false
+      selector:
+        number:
+          min: -180
+          max: 180
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    elevation_m:
+      required: false
+      selector:
+        number:
+          min: -500
+          max: 9000
+          step: any
+          mode: box
+          unit_of_measurement: m
+    timezone:
+      required: false
+      selector:
+        text:
+    reset:
+      required: false
+      selector:
+        boolean:
+
+assign_sensor:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    quantity:
+      required: true
+      selector:
+        select:
+          options: [air_temperature, air_humidity, solution_temperature, outdoor_temperature, collector_temperature, par, illuminance, global_irradiance, ph, ec, wind_speed, heating_state, electricity_price, emhass_plan, emhass_status]
+          translation_key: sensor_quantity
+    entity_id:
+      required: true
+      selector:
+        entity:
+          domain: [sensor, input_number, number, switch, binary_sensor, climate, input_boolean]
+    scope_kind:
+      required: false
+      selector:
+        select:
+          options: [greenhouse, circuit, light_zone, heat_system]
+          translation_key: sensor_scope
+    scope:
+      required: false
+      selector:
+        text:
+    input_unit:
+      required: false
+      selector:
+        text:
+    valid_min:
+      required: false
+      selector:
+        number:
+          step: any
+          mode: box
+    valid_max:
+      required: false
+      selector:
+        number:
+          step: any
+          mode: box
+
+list_sensors:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+history_sources:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+influx_write_status:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+unassign_sensor:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    assignment_id:
+      required: true
+      selector:
+        text:
+
+assign_actuator:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    role:
+      required: true
+      selector:
+        select:
+          options: [pump, dosing_pump, valve, heater]
+          translation_key: actuator_role
+    entity_id:
+      required: true
+      selector:
+        entity:
+    name:
+      selector:
+        text:
+    circuit:
+      selector:
+        text:
+    spots:
+      selector:
+        object:
+    heat_consumer:
+      selector:
+        text:
+
+unassign_actuator:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    assignment_id:
+      required: true
+      selector:
+        text:
+
+list_actuators:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+technology_schematic:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+list_inventory:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+advise_tank_change:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+
+disease_risk:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    when:
+      required: false
+      selector:
+        datetime:
+
+recommend_season_mode:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    days:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 16
+          mode: box
+
+daylight_dli:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    zone:
+      required: true
+      selector:
+        text:
+    day:
+      required: false
+      selector:
+        date:
+
+plan_dli_fill:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    zone:
+      required: true
+      selector:
+        text:
+    day:
+      required: false
+      selector:
+        date:
+
+set_tank_change_settings:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    interval_days:
+      required: false
+      selector:
+        number:
+          min: 1
+          step: any
+          mode: box
+          unit_of_measurement: d
+    topup_ratio:
+      required: false
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+
+set_disease_thresholds:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    thresholds:
+      required: false
+      selector:
+        object:
+
+list_season_rules:
+  fields: {}
+
+set_season_rules:
+  fields:
+    season_mode:
+      required: true
+      selector:
+        text:
+    rules:
+      required: false
+      selector:
+        object:
+
+list_disease_thresholds:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+create_collector_type:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    design:
+      required: true
+      selector:
+        select:
+          options:
+            - flat_plate
+            - evacuated_tube
+            - other
+    reference_area_m2:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    eta0:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    a1:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    a2:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    source:
+      required: false
+      selector:
+        text:
+
+create_collector_array:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    collector_type:
+      required: false
+      selector:
+        text:
+    area_m2:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    azimuth_deg:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    tilt_deg:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+
+create_heat_storage:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    volume_l:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+
+create_heat_consumer:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    kind:
+      required: true
+      selector:
+        select:
+          options:
+            - heating_zone
+            - circuit
+            - third_party
+    priority:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    target_id:
+      required: false
+      selector:
+        text:
+    min_temperature_c:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    target_temperature_c:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    power_limit_w:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    demand_source:
+      required: false
+      selector:
+        select:
+          options:
+            - model
+            - measurement
+            - profile
+            - estimate
+    heat_loss_coefficient_w_per_k:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    demand_meter_entity:
+      required: false
+      selector:
+        entity:
+    demand_profile_kwh_per_day:
+      required: false
+      selector:
+        object:
+    demand_estimate_kwh_per_day:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+
+list_heat_system:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+heat_demand:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    consumer:
+      required: true
+      selector:
+        text:
+    outdoor_temps_c:
+      required: false
+      selector:
+        object:
+    solar_gains_w:
+      required: false
+      selector:
+        object:
+    ua_w_per_k:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    day:
+      required: false
+      selector:
+        date:
+    days:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 1
+          max: 366
+          step: 1
+
+distribute_heat:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    available_kwh:
+      required: true
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    demand_kwh:
+      required: true
+      selector:
+        object:
+
+set_demo_mode:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    enabled:
+      required: false
+      selector:
+        boolean:
+
+assign_grow_light:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    grow_light:
+      required: true
+      selector:
+        text:
+    spot:
+      required: false
+      selector:
+        text:
+    light_zone:
+      required: false
+      selector:
+        text:
+
+set_greenhouse_heights:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    eave_height_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    ridge_height_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - eave_height_m
+            - ridge_height_m
+          translation_key: height_field
+
+set_crop_phases:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    phases:
+      required: true
+      selector:
+        object:
+
+year_calendar:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+
+plan_backwards:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    harvest_week_start:
+      required: true
+      selector:
+        date:
+
+planting_windows:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+
+season_checklist:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    direction:
+      required: true
+      selector:
+        select:
+          options:
+            - "in"
+            - "out"
+
+fertilizer_stock:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    fertilizer:
+      required: true
+      selector:
+        text:
+
+recipe_doses:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    phase:
+      selector:
+        text:
+    liters:
+      required: true
+      selector:
+        number:
+          min: 0
+          mode: box
+
+zone_conflicts:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    zone:
+      required: true
+      selector:
+        text:
+
+slot_ppfd:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    grow_light:
+      required: true
+      selector:
+        text:
+    slot_id:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    level:
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      selector:
+        text:
+
+create_fertilizer:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    stock_ml:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    concentration:
+      selector:
+        text:
+    reorder_threshold_ml:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    composition:
+      selector:
+        object:
+    composition_basis:
+      selector:
+        select:
+          options:
+            - ml
+            - g
+
+create_circuit:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    volume_l:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+
+create_recipe:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    phase:
+      selector:
+        text:
+    items:
+      required: true
+      selector:
+        object:
+
+create_light_zone:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    dark_phase_hours:
+      selector:
+        number:
+          min: 0
+          max: 24
+          step: any
+          mode: box
+    dli_target_mol_m2_d:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    colour:
+      selector:
+        text:
+    dimming:
+      selector:
+        select:
+          options:
+            - none
+            - sunrise_simulation
+            - custom
+          translation_key: dimming_kind
+    ramp_minutes:
+      selector:
+        number:
+          min: 0
+          max: 1440
+          step: any
+          mode: box
+    dim_points:
+      selector:
+        object:
+
+update_light_zone:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    light_zone:
+      required: true
+      selector:
+        text:
+    dark_phase_hours:
+      selector:
+        number:
+          min: 0
+          max: 24
+          step: any
+          mode: box
+    dli_target_mol_m2_d:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    colour:
+      selector:
+        text:
+    dimming:
+      selector:
+        select:
+          options:
+            - none
+            - sunrise_simulation
+            - custom
+          translation_key: dimming_kind
+    ramp_minutes:
+      selector:
+        number:
+          min: 0
+          max: 1440
+          step: any
+          mode: box
+    dim_points:
+      selector:
+        object:
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - dark_phase_hours
+            - dli_target_mol_m2_d
+            - colour
+            - dimming_profile
+          translation_key: light_zone_field
+
+create_grow_light:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          domain: [light, switch]
+    power_w:
+      required: true
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    light_zone:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    ppf_umol_s:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    beam_angle_deg:
+      selector:
+        number:
+          min: 0
+          max: 180
+          step: any
+          mode: box
+    x:
+      selector:
+        number:
+          step: any
+          mode: box
+    y:
+      selector:
+        number:
+          step: any
+          mode: box
+    mount_height_m:
+      selector:
+        number:
+          step: any
+          mode: box
+    tilt_deg:
+      selector:
+        number:
+          step: any
+          mode: box
+    dimmable:
+      selector:
+        boolean:
+    dim_entity_id:
+      selector:
+        entity:
+          domain: [light, number, input_number]
+    min_dim_percent:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: "%"
+    efficiency_umol_j:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    heading_deg:
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: any
+          mode: box
+    spectrum_preset:
+      selector:
+        select:
+          options:
+            - full_spectrum
+            - red_blue
+            - custom
+          translation_key: spectrum_preset
+    spectrum_shares:
+      selector:
+        object:
+    standby_w:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    grow_light_type:
+      selector:
+        text:
+
+update_grow_light:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    grow_light:
+      required: true
+      selector:
+        text:
+    entity_id:
+      selector:
+        entity:
+          domain: [light, switch]
+    power_w:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    dimmable:
+      selector:
+        boolean:
+    dim_entity_id:
+      selector:
+        entity:
+          domain: [light, number, input_number]
+    min_dim_percent:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+          unit_of_measurement: "%"
+    ppf_umol_s:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    efficiency_umol_j:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    beam_angle_deg:
+      selector:
+        number:
+          min: 0
+          max: 180
+          step: any
+          mode: box
+    x:
+      selector:
+        number:
+          step: any
+          mode: box
+    y:
+      selector:
+        number:
+          step: any
+          mode: box
+    mount_height_m:
+      selector:
+        number:
+          step: any
+          mode: box
+    heading_deg:
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: any
+          mode: box
+    tilt_deg:
+      selector:
+        number:
+          step: any
+          mode: box
+    spectrum_preset:
+      selector:
+        select:
+          options:
+            - full_spectrum
+            - red_blue
+            - custom
+          translation_key: spectrum_preset
+    spectrum_shares:
+      selector:
+        object:
+    standby_w:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - dim_entity_id
+            - min_dim_percent
+            - ppf_umol_s
+            - efficiency_umol_j
+            - beam_angle_deg
+            - x
+            - y
+            - mount_height_m
+            - heading_deg
+            - tilt_deg
+            - spectrum_preset
+            - spectrum_shares
+            - standby_w
+          translation_key: grow_light_field
+    grow_light_type:
+      selector:
+        text:
+
+assign_spot:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    spot:
+      required: true
+      selector:
+        text:
+    light_zone:
+      selector:
+        text:
+    circuit:
+      selector:
+        text:
+
+create_reminder:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    interval_days:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    first_due:
+      selector:
+        datetime:
+    crop:
+      selector:
+        text:
+    phase:
+      selector:
+        text:
+    care_rule:
+      selector:
+        text:
+    notify_target:
+      selector:
+        text:
+    todo_entity_id:
+      selector:
+        entity:
+          domain: todo
+    hours_threshold:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    grow_light:
+      selector:
+        text:
+    escalation:
+      selector:
+        object:
+
+due_reminders:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+mark_reminder_done:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    reminder:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+
+deliver_reminder:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    reminder:
+      required: true
+      selector:
+        text:
+
+deliver_due:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+phase_tasks:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+
+record_phase_change:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+    phase:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+
+create_valve:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    entity_id:
+      required: true
+      selector:
+        entity:
+          domain: [switch, valve]
+    circuit:
+      required: true
+      selector:
+        text:
+    spots:
+      required: true
+      selector:
+        text:
+          multiple: true
+    interval_min:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: min
+    open_s:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: s
+    flow_entity_id:
+      selector:
+        entity:
+          domain: sensor
+    flow_unit:
+      selector:
+        text:
+    min_flow_l_min:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: l/min
+
+irrigation_check:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    spot:
+      required: true
+      selector:
+        text:
+
+overview:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+upcoming_tasks:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    limit:
+      required: false
+      default: 10
+      selector:
+        number:
+          min: 1
+          max: 100
+
+configure_maintenance_lock:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    lock_entity_id:
+      required: true
+      selector:
+        entity:
+    auto_off_min:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 1440
+          unit_of_measurement: min
+
+request_maintenance_lock:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    minutes:
+      required: true
+      selector:
+        number:
+          min: 1
+          max: 1440
+          unit_of_measurement: min
+
+release_maintenance_lock:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+
+yield_comparison:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    year:
+      required: true
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+
+ripening_correction:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+
+record_harvest:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+    weight_kg:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: any
+          unit_of_measurement: kg
+    piece_count:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100000
+          mode: box
+    final:
+      required: false
+      default: false
+      selector:
+        boolean:
+    at:
+      required: false
+      selector:
+        datetime:
+
+set_household:
+  fields:
+    person_count:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+
+set_demand:
+  fields:
+    crop:
+      required: false
+      selector:
+        text:
+    category:
+      required: false
+      selector:
+        select:
+          options: [fruit, vegetable, herb, mushroom]
+          translation_key: crop_group
+    amount_per_person_per_week:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: any
+          mode: box
+    unit:
+      required: true
+      selector:
+        select:
+          options:
+            - kg
+            - piece
+    months:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - "10"
+            - "11"
+            - "12"
+    origin:
+      required: false
+      selector:
+        select:
+          options:
+            - own_entry
+            - rule_of_thumb
+    evidence_level:
+      required: false
+      selector:
+        select:
+          options:
+            - official_statistics
+            - university_extension
+            - study
+            - database
+            - textbook
+            - vendor
+            - rule_of_thumb
+            - experience
+            - community_experience
+            - unset
+    purpose:
+      selector:
+        select:
+          options:
+            - fresh_use
+            - preserving
+            - sharing
+
+self_sufficiency:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      required: true
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+    month:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 12
+          mode: box
+    category:
+      required: false
+      selector:
+        select:
+          options: [fruit, vegetable, herb, mushroom]
+          translation_key: crop_group
+
+forecast_self_sufficiency:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      required: true
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+
+set_level_sensor:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    level_entity_id:
+      required: true
+      selector:
+        entity:
+    level_unit:
+      required: true
+      selector:
+        text:
+
+tank_forecast:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    window_days:
+      required: true
+      selector:
+        number:
+          min: 0.5
+          max: 365
+          step: any
+          unit_of_measurement: d
+
+water_uptake:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    window_days:
+      required: true
+      selector:
+        number:
+          min: 0.5
+          max: 365
+          step: any
+          unit_of_measurement: d
+
+light_plan:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    grow_light:
+      required: true
+      selector:
+        text:
+    start:
+      required: false
+      selector:
+        datetime:
+
+set_light_schedule:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    zone:
+      required: false
+      selector:
+        text:
+    grow_light:
+      required: false
+      selector:
+        text:
+    windows:
+      required: true
+      selector:
+        text:
+          multiple: true
+    dim_percent:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          unit_of_measurement: "%"
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - dim_percent
+          translation_key: light_schedule_field
+
+add_tank:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    name:
+      required: true
+      selector:
+        text:
+    volume_l:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 100000
+          step: any
+          unit_of_measurement: l
+    level_entity_id:
+      required: false
+      selector:
+        entity:
+          domain: sensor
+    level_unit:
+      required: false
+      selector:
+        text:
+
+set_supply_target:
+  fields:
+    crop:
+      required: false
+      selector:
+        text:
+    category:
+      required: false
+      selector:
+        select:
+          options: [fruit, vegetable, herb, mushroom]
+          translation_key: crop_group
+    amount_per_week:
+      required: true
+      selector:
+        number:
+          min: 0
+          step: any
+    unit:
+      required: true
+      selector:
+        select:
+          options:
+            - kg
+            - piece
+    surplus_tolerance:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 10
+          step: any
+    months:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options: ['1', '2', '3', '4', '5', '6', '7', '8', '9', '10', '11', '12']
+
+oversupply_warnings:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      required: true
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+
+cancel_planting:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+
+set_greenhouse_geometry:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    compass_angle:
+      selector:
+        number:
+          min: 0
+          max: 360
+          step: any
+          mode: box
+          unit_of_measurement: "°"
+    width:
+      selector:
+        number:
+          min: 0.1
+          max: 1000
+          step: any
+          mode: box
+          unit_of_measurement: m
+    depth:
+      selector:
+        number:
+          min: 0.1
+          max: 1000
+          step: any
+          mode: box
+          unit_of_measurement: m
+
+archive_record:
+  fields:
+    entry_id:
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    kind:
+      required: true
+      selector:
+        select:
+          options: [spot, container_type, circuit, light_zone, grow_light, grow_light_type, fertilizer, recipe, tank, valve, reminder, demand, supply_target, crop, variety, sensor_assignment, circuit_event, collector_type, collector_array, heat_storage, heat_consumer, reference_price, expense, investment, harvest_use]
+          translation_key: record_kind
+    record:
+      required: true
+      selector:
+        text:
+    crop:
+      selector:
+        text:
+
+rename_record:
+  fields:
+    entry_id:
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    kind:
+      required: true
+      selector:
+        select:
+          options: [spot, container_type, circuit, light_zone, grow_light, grow_light_type, fertilizer, recipe, tank, valve, reminder, crop, variety, collector_type, collector_array, heat_storage, heat_consumer, expense, investment]
+          translation_key: record_kind
+    record:
+      required: true
+      selector:
+        text:
+    crop:
+      selector:
+        text:
+    name:
+      required: true
+      selector:
+        text:
+
+set_season_mode:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    season_mode:
+      required: true
+      selector:
+        text:
+
+set_checklist_item:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    direction:
+      required: true
+      selector:
+        select:
+          options:
+            - "in"
+            - "out"
+    item:
+      required: true
+      selector:
+        select:
+          options:
+            - "empty_and_clean_tanks"
+            - "store_and_calibrate_probes"
+            - "test_run"
+    done:
+      required: false
+      default: true
+      selector:
+        boolean:
+
+reset_season_checklist:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    direction:
+      required: true
+      selector:
+        select:
+          options:
+            - "in"
+            - "out"
+
+get_automation_settings:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+set_automation_settings:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    enabled:
+      required: true
+      selector:
+        boolean:
+    default_channels:
+      required: false
+      selector:
+        text:
+          multiple: true
+    quiet_start:
+      required: false
+      selector:
+        text:
+    quiet_end:
+      required: false
+      selector:
+        text:
+    kinds:
+      required: false
+      selector:
+        object:
+
+automation_preview:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+send_test_notification:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    target:
+      required: true
+      selector:
+        text:
+
+set_planting_dates:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+    planned_sowing:
+      selector:
+        datetime:
+    planned_transplanting:
+      selector:
+        datetime:
+    planned_first_harvest:
+      selector:
+        datetime:
+    planned_end:
+      selector:
+        datetime:
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - planned_sowing
+            - planned_transplanting
+            - planned_first_harvest
+            - planned_end
+          translation_key: planned_field
+    derive:
+      default: false
+      selector:
+        boolean:
+
+record_circuit_event:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    kind:
+      required: true
+      selector:
+        select:
+          options:
+            - dosing
+            - tank_change
+            - refill
+          translation_key: circuit_event_kind
+    at:
+      selector:
+        datetime:
+    water_l:
+      selector:
+        number:
+          min: 0
+          max: 100000
+          step: any
+          mode: box
+          unit_of_measurement: L
+    fertilizers:
+      selector:
+        object:
+    ph_after:
+      selector:
+        number:
+          min: 0
+          max: 14
+          step: any
+          mode: box
+    ec_after:
+      selector:
+        number:
+          min: 0
+          max: 20
+          step: any
+          mode: box
+          unit_of_measurement: mS/cm
+    note:
+      selector:
+        text:
+
+record_calibration:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    assignment_id:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+    interval_days:
+      selector:
+        number:
+          min: 1
+          max: 3650
+          step: any
+          mode: box
+          unit_of_measurement: d
+    note:
+      selector:
+        text:
+
+probe_calibration:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+rotation_proposals:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    horizon_days:
+      selector:
+        number:
+          min: 1
+          max: 366
+          mode: box
+          unit_of_measurement: d
+
+supply_gaps:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+
+supply_breakdown:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+    basis:
+      required: true
+      selector:
+        select:
+          options:
+            - forecast
+            - actual
+          translation_key: supply_basis
+
+confirm_planting_start:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+    start_event:
+      selector:
+        select:
+          options:
+            - sowing
+            - direct_sowing
+            - transplanting
+          translation_key: start_event
+
+restore_record:
+  fields:
+    kind:
+      required: true
+      selector:
+        select:
+          options: [crop, variety]
+          translation_key: record_kind
+    record:
+      required: true
+      selector:
+        text:
+    crop:
+      selector:
+        text:
+
+set_greenhouse_heated:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    heated:
+      required: true
+      selector:
+        boolean:
+
+update_fertilizer:
+  fields:
+    fertilizer:
+      required: true
+      selector:
+        text:
+    stock_ml:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    at:
+      selector:
+        datetime:
+    reorder_threshold_ml:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    concentration:
+      selector:
+        text:
+    composition:
+      selector:
+        object:
+    composition_basis:
+      selector:
+        select:
+          options:
+            - ml
+            - g
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - reorder_threshold_ml
+            - concentration
+            - composition
+          translation_key: fertilizer_field
+
+set_season_auto_switch:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    enabled:
+      required: true
+      selector:
+        boolean:
+
+set_season_override:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    season_mode:
+      required: true
+      selector:
+        text:
+    heating_set_temperature_c:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: 0.1
+          mode: box
+          unit_of_measurement: "°C"
+    photoperiod_h:
+      selector:
+        number:
+          min: 0
+          max: 24
+          step: 0.25
+          mode: box
+          unit_of_measurement: "h"
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - heating_set_temperature_c
+            - photoperiod_h
+          translation_key: season_override_field
+
+assistant_wish_options:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    person_count:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+
+save_assistant_wish:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    months:
+      required: true
+      selector:
+        select:
+          multiple: true
+          options:
+            - "1"
+            - "2"
+            - "3"
+            - "4"
+            - "5"
+            - "6"
+            - "7"
+            - "8"
+            - "9"
+            - "10"
+            - "11"
+            - "12"
+    amount_per_person_per_week:
+      required: true
+      selector:
+        number:
+          min: 0
+          max: 1000
+          step: any
+          mode: box
+    unit:
+      selector:
+        select:
+          options:
+            - kg
+            - piece
+    origin:
+      selector:
+        select:
+          options:
+            - own_entry
+            - rule_of_thumb
+    evidence_level:
+      selector:
+        select:
+          options:
+            - official_statistics
+            - university_extension
+            - study
+            - database
+            - textbook
+            - vendor
+            - rule_of_thumb
+            - experience
+            - community_experience
+            - unset
+    variety:
+      selector:
+        text:
+    growing_system:
+      selector:
+        select:
+          options:
+            - tower
+            - bucket
+            - gutter
+            - table
+            - raft
+            - slab
+            - pot
+            - hydroponic
+          translation_key: growing_system
+    propagation:
+      selector:
+        select:
+          options:
+            - seed
+            - young_plant
+            - frigo_plant
+            - runners
+            - division
+            - cuttings
+            - layering
+          translation_key: propagation
+    plants_per_slot:
+      selector:
+        number:
+          min: 0
+          max: 100
+          step: any
+          mode: box
+    plant_count:
+      selector:
+        number:
+          min: 1
+          max: 10000
+          mode: box
+
+archive_assistant_wish:
+  fields:
+    wish_id:
+      required: true
+      selector:
+        text:
+
+propose_assistant_plan:
+
+accept_assistant_plan:
+  fields:
+    fingerprint:
+      selector:
+        text:
+
+archive_assistant_plan:
+  fields:
+    plan_id:
+      selector:
+        text:
+
+assistant_plan_steps:
+  fields:
+    plan_id:
+      selector:
+        text:
+
+confirm_assistant_step:
+  fields:
+    plan_id:
+      selector:
+        text:
+    step_key:
+      required: true
+      selector:
+        text:
+    at:
+      selector:
+        datetime:
+
+set_container_growing_system:
+  fields:
+    container_type:
+      required: true
+      selector:
+        text:
+    growing_system:
+      selector:
+        select:
+          options:
+            - tower
+            - bucket
+            - gutter
+            - table
+            - raft
+            - slab
+            - pot
+            - hydroponic
+          translation_key: growing_system
+    clear:
+      selector:
+        boolean:
+
+greenhouse_scene:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    at:
+      selector:
+        datetime:
+
+sky_state:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    at:
+      selector:
+        datetime:
+
+star_positions:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    at:
+      selector:
+        datetime:
+
+scene_options:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    sun:
+      selector:
+        boolean:
+    sun_path:
+      selector:
+        boolean:
+    moon:
+      selector:
+        boolean:
+    moon_path:
+      selector:
+        boolean:
+    stars:
+      selector:
+        boolean:
+    sky_colour:
+      selector:
+        boolean:
+    weather:
+      selector:
+        boolean:
+    compass:
+      selector:
+        boolean:
+    grow_light_glow:
+      selector:
+        boolean:
+    projection:
+      selector:
+        select:
+          options:
+            - perspective
+            - isometric
+            - realistic
+          translation_key: scene_projection
+    weather_entity:
+      selector:
+        entity:
+          domain: weather
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - sun
+            - sun_path
+            - moon
+            - moon_path
+            - stars
+            - sky_colour
+            - weather
+            - compass
+            - grow_light_glow
+            - projection
+            - weather_entity
+          translation_key: scene_option
+
+set_container_body:
+  fields:
+    container_type:
+      required: true
+      selector:
+        text:
+    body_shape:
+      selector:
+        select:
+          options:
+            - cylinder
+            - box
+          translation_key: body_shape
+    body_diameter_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    body_length_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    body_width_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    body_height_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - body_diameter_m
+            - body_length_m
+            - body_width_m
+            - body_height_m
+          translation_key: body_field
+
+greenhouse_envelope:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    wind_speed_m_s:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m/s
+
+set_greenhouse_envelope:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    surfaces:
+      selector:
+        object:
+    infiltration_class:
+      selector:
+        select:
+          options:
+            - very_tight
+            - tight
+            - average
+            - leaky
+            - visible_gaps
+          translation_key: infiltration_class
+    infiltration_n0:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: 1/h
+    infiltration_wind_coefficient:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    effective_heat_capacity_wh_per_k:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: Wh/K
+    heat_loss_coefficient_w_per_k:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: W/K
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - infiltration_class
+            - infiltration_n0
+            - infiltration_wind_coefficient
+            - effective_heat_capacity_wh_per_k
+            - heat_loss_coefficient_w_per_k
+          translation_key: envelope_field
+
+set_floor_build_up:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    preset:
+      selector:
+        select:
+          options:
+            - very_well_insulated
+            - owner_plan
+          translation_key: floor_preset
+    layers:
+      selector:
+        object:
+    heated_layer_index:
+      selector:
+        number:
+          min: 0
+          step: 1
+          mode: box
+    wall_thickness_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    ground_conductivity:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: W/(m K)
+    slab_area_m2:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m²
+    slab_perimeter_m:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: m
+    remove:
+      selector:
+        boolean:
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - heated_layer_index
+            - wall_thickness_m
+            - ground_conductivity
+            - slab_area_m2
+            - slab_perimeter_m
+          translation_key: floor_field
+
+envelope_calibration:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    days:
+      selector:
+        number:
+          min: 3
+          max: 120
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    include_unknown_heating:
+      selector:
+        boolean:
+    heat_capacity_wh_per_k:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+          unit_of_measurement: Wh/K
+
+set_heating_power:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    power_w:
+      selector:
+        number:
+          min: 0
+          max: 1000000
+          step: any
+          mode: box
+          unit_of_measurement: W
+    note:
+      selector:
+        text:
+    clear:
+      selector:
+        boolean:
+
+climate_check:
+  fields:
+    crop:
+      selector:
+        text:
+    variety:
+      selector:
+        text:
+    start:
+      selector:
+        date:
+    start_event:
+      selector:
+        select:
+          options:
+            - transplanting
+            - sowing
+          translation_key: start_event
+    entry_id:
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    planting_id:
+      selector:
+        text:
+    field:
+      selector:
+        boolean:
+
+set_climate_settings:
+  fields:
+    years:
+      selector:
+        number:
+          min: 1
+          max: 40
+          step: 1
+          mode: box
+          unit_of_measurement: a
+    refresh_days:
+      selector:
+        number:
+          min: 1
+          max: 365
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    window_days:
+      selector:
+        number:
+          min: 0
+          max: 30
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    cold_percentile:
+      selector:
+        number:
+          min: 1
+          max: 50
+          step: any
+          mode: box
+          unit_of_measurement: "%"
+    young_plant_days:
+      selector:
+        number:
+          min: 0
+          max: 90
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    forecast_days:
+      selector:
+        number:
+          min: 1
+          max: 16
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    germination_days:
+      selector:
+        number:
+          min: 1
+          max: 60
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    radiation_percentile:
+      selector:
+        number:
+          min: 0
+          max: 50
+          step: any
+          mode: box
+          unit_of_measurement: "%"
+    spin_up_days:
+      selector:
+        number:
+          min: 1
+          max: 14
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    vent_default_c:
+      selector:
+        number:
+          min: 10
+          max: 40
+          step: any
+          mode: box
+          unit_of_measurement: "°C"
+    growth_info_days:
+      selector:
+        number:
+          min: 0
+          max: 120
+          step: 1
+          mode: box
+          unit_of_measurement: d
+    albedo:
+      selector:
+        number:
+          min: 0
+          max: 1
+          step: any
+          mode: box
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - years
+            - refresh_days
+            - window_days
+            - cold_percentile
+            - young_plant_days
+            - forecast_days
+            - germination_days
+            - radiation_percentile
+            - spin_up_days
+            - vent_default_c
+            - growth_info_days
+            - albedo
+            - all
+          translation_key: climate_setting
+    refresh:
+      selector:
+        boolean:
+
+climate_risks:
+  fields:
+    entry_id:
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+slot_ppfd_total:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    slot_id:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    level:
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      selector:
+        text:
+
+lamp_energy:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    day:
+      selector:
+        date:
+
+light_control_status:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    log_limit:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 1000
+          mode: box
+
+calibrate_grow_light:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    grow_light:
+      required: true
+      selector:
+        text:
+    slot_id:
+      selector:
+        text:
+    spot:
+      selector:
+        text:
+    level:
+      selector:
+        number:
+          min: 0
+          mode: box
+    slot_index:
+      selector:
+        number:
+          min: 0
+          mode: box
+    side:
+      selector:
+        text:
+    ppfd_on:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    ppfd_off:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    sensor_entity_id:
+      selector:
+        entity:
+          domain: sensor
+    time_on:
+      selector:
+        datetime:
+    time_off:
+      selector:
+        datetime:
+    window_minutes:
+      selector:
+        number:
+          min: 1
+          max: 240
+          step: any
+          mode: box
+    clear:
+      selector:
+        boolean:
+
+reset_operating_hours:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    grow_light:
+      required: true
+      selector:
+        text:
+
+create_grow_light_type:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    manufacturer:
+      selector:
+        text:
+    model:
+      selector:
+        text:
+    power_w:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    ppf_umol_s:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    efficiency_umol_j:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    beam_angle_deg:
+      selector:
+        number:
+          min: 0
+          max: 180
+          step: any
+          mode: box
+    spectrum_preset:
+      selector:
+        select:
+          options: [full_spectrum, red_blue, custom]
+    spectrum_shares:
+      selector:
+        object:
+    source:
+      selector:
+        text:
+    link:
+      selector:
+        text:
+
+set_crop_attributes:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    category:
+      selector:
+        text:
+    harvest_mode:
+      selector:
+        select:
+          options:
+            - single
+            - continuous
+    light_class:
+      selector:
+        select:
+          options:
+            - high
+            - medium
+            - low
+    name_de:
+      selector:
+        text:
+    name_en:
+      selector:
+        text:
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - category
+            - harvest_mode
+            - light_class
+            - name_de
+            - name_en
+
+set_crop_climate:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    air_temperature_min:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    air_temperature_max:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    root_zone_temperature_min:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    root_zone_temperature_max:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    frost_limit:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    frost_sensitivity:
+      selector:
+        select:
+          options:
+            - sensitive
+            - moderate
+            - hardy
+    day_length_response:
+      selector:
+        select:
+          options:
+            - short_day
+            - long_day
+            - neutral
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - air_temperature_min
+            - air_temperature_max
+            - root_zone_temperature_min
+            - root_zone_temperature_max
+            - frost_limit
+            - frost_sensitivity
+            - day_length_response
+
+set_crop_names:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    scientific_name:
+      selector:
+        text:
+    common_names_de:
+      selector:
+        text:
+          multiple: true
+    common_names_en:
+      selector:
+        text:
+          multiple: true
+    former_scientific_names:
+      selector:
+        text:
+          multiple: true
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - common_names_de
+            - common_names_en
+            - former_scientific_names
+
+set_crop_propagation:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    duration_days:
+      selector:
+        number:
+          min: 0
+          max: 3650
+          step: any
+          mode: box
+    time_reference:
+      selector:
+        select:
+          options:
+            - sowing
+            - germination
+    clear:
+      selector:
+        boolean:
+
+create_season_mode:
+  fields:
+    name:
+      required: true
+      selector:
+        text:
+    from_preset:
+      selector:
+        text:
+    air_temperature_min:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    air_temperature_max:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    light_hours_target:
+      selector:
+        number:
+          min: 0
+          max: 24
+          step: any
+          mode: box
+    ventilation_note:
+      selector:
+        text:
+    setpoint_source:
+      selector:
+        text:
+
+set_season_mode_setpoints:
+  fields:
+    season_mode:
+      required: true
+      selector:
+        text:
+    air_temperature_min:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    air_temperature_max:
+      selector:
+        number:
+          min: -50
+          max: 60
+          step: any
+          mode: box
+    light_hours_target:
+      selector:
+        number:
+          min: 0
+          max: 24
+          step: any
+          mode: box
+    ventilation_note:
+      selector:
+        text:
+    setpoint_source:
+      selector:
+        text:
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - air_temperature_min
+            - air_temperature_max
+            - light_hours_target
+            - ventilation_note
+            - setpoint_source
+
+season_setpoints_status:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+update_reminder:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    reminder:
+      required: true
+      selector:
+        text:
+    name:
+      selector:
+        text:
+    interval_days:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    hours_threshold:
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    phase:
+      selector:
+        text:
+    care_rule:
+      selector:
+        text:
+    first_due:
+      selector:
+        datetime:
+    notify_target:
+      selector:
+        text:
+    todo_entity_id:
+      selector:
+        entity:
+          domain: todo
+    escalation:
+      selector:
+        object:
+    clear:
+      selector:
+        select:
+          multiple: true
+          options:
+            - notify_target
+            - todo_entity_id
+            - next_due
+            - escalation
+
+set_crop_phase_reference:
+  fields:
+    crop:
+      required: true
+      selector:
+        text:
+    phase:
+      required: true
+      selector:
+        text:
+    time_reference:
+      required: true
+      selector:
+        select:
+          options:
+            - sowing
+            - germination
+            - transplanting
+
+update_collector_type:
+  fields:
+    collector_type:
+      required: true
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    design:
+      required: false
+      selector:
+        select:
+          options:
+            - flat_plate
+            - evacuated_tube
+            - other
+    reference_area_m2:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    eta0:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1
+          step: any
+    a1:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    a2:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    iam_longitudinal:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 2
+          step: any
+    iam_transversal:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 2
+          step: any
+    iam_diffuse:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 2
+          step: any
+    iam_biaxial:
+      required: false
+      selector:
+        object:
+    source:
+      required: false
+      selector:
+        text:
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - reference_area_m2
+            - eta0
+            - a1
+            - a2
+            - iam_longitudinal
+            - iam_transversal
+            - iam_diffuse
+            - iam_biaxial
+            - source
+
+update_collector_array:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    array:
+      required: true
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    collector_type:
+      required: false
+      selector:
+        text:
+    area_m2:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    azimuth_deg:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 360
+          step: any
+    tilt_deg:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 90
+          step: any
+    horizon_profile:
+      required: false
+      selector:
+        text:
+    sensor_assignment_ids:
+      required: false
+      selector:
+        object:
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - collector_type
+            - area_m2
+            - azimuth_deg
+            - tilt_deg
+            - horizon_profile
+            - sensors
+
+set_horizon_profile:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    points:
+      required: true
+      selector:
+        object:
+    array:
+      required: false
+      selector:
+        text:
+
+update_heat_storage:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    storage:
+      required: true
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    volume_l:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    temperature_sensors:
+      required: false
+      selector:
+        object:
+    loss_coefficient:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - volume_l
+            - temperature_sensors
+            - loss_coefficient
+
+update_heat_consumer:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    consumer:
+      required: true
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    kind:
+      required: false
+      selector:
+        select:
+          options:
+            - heating_zone
+            - circuit
+            - third_party
+    priority:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    target_id:
+      required: false
+      selector:
+        text:
+    min_temperature_c:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    target_temperature_c:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    power_limit_w:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    demand_source:
+      required: false
+      selector:
+        select:
+          options:
+            - model
+            - measurement
+            - profile
+            - estimate
+    heat_loss_coefficient_w_per_k:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    demand_meter_entity:
+      required: false
+      selector:
+        entity:
+    demand_profile_kwh_per_day:
+      required: false
+      selector:
+        object:
+    demand_estimate_kwh_per_day:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - target_id
+            - min_temperature_c
+            - target_temperature_c
+            - power_limit_w
+            - demand_source
+            - heat_loss_coefficient_w_per_k
+            - demand_meter_entity
+            - demand_profile_kwh_per_day
+            - demand_estimate_kwh_per_day
+
+create_auxiliary_heater:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    name:
+      required: true
+      selector:
+        text:
+    kind:
+      required: true
+      selector:
+        select:
+          options:
+            - heat_mat
+            - fan_heater
+            - immersion_heater
+            - other
+    entity_id:
+      required: false
+      selector:
+        entity:
+    power_w:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    consumers:
+      required: false
+      selector:
+        object:
+    energy_meter_entity:
+      required: false
+      selector:
+        entity:
+
+update_auxiliary_heater:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    heater:
+      required: true
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    kind:
+      required: false
+      selector:
+        select:
+          options:
+            - heat_mat
+            - fan_heater
+            - immersion_heater
+            - other
+    entity_id:
+      required: false
+      selector:
+        entity:
+    power_w:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    consumers:
+      required: false
+      selector:
+        object:
+    energy_meter_entity:
+      required: false
+      selector:
+        entity:
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - entity_id
+            - power_w
+            - consumers
+            - energy_meter_entity
+
+collector_yield:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    array:
+      required: false
+      selector:
+        text:
+    day:
+      required: false
+      selector:
+        date:
+    days:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 1
+          max: 7
+          step: any
+    mean_collector_temp_c:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+    ambient_temp_c:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: -1000000
+          max: 1000000
+          step: any
+
+heat_energy_cost:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    day:
+      required: false
+      selector:
+        date:
+    days:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 1
+          max: 31
+          step: any
+    price_per_kwh:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+
+set_electricity_price:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    fixed_value:
+      required: false
+      selector:
+        number:
+          mode: box
+          min: 0
+          max: 1000000
+          step: any
+    price_entity_id:
+      required: false
+      selector:
+        entity:
+    clear:
+      required: false
+      selector:
+        boolean:
+
+set_heat_source_available:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    kind:
+      required: true
+      selector:
+        select:
+          mode: dropdown
+          options:
+            - collector_array
+            - auxiliary_heater
+            - heat_storage
+            - greenhouse_heating
+          translation_key: heat_source_kind
+    source:
+      required: false
+      selector:
+        text:
+    available:
+      required: true
+      selector:
+        boolean:
+    note:
+      required: false
+      selector:
+        text:
+
+run_scenario:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    scenario:
+      required: true
+      selector:
+        select:
+          options:
+            - normal_week
+            - ph_drift
+            - pump_failure
+            - heat_wave
+            - cold_night
+            - tank_runs_low
+    days:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 30
+          mode: box
+    step_minutes:
+      required: false
+      selector:
+        number:
+          min: 15
+          max: 240
+          mode: box
+
+list_scenarios:
+  fields:
+    entry_id:
+      required: false
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+check_registry:
+  fields: {}
+
+verify_registry_release:
+  fields:
+    release:
+      required: true
+      selector:
+        text:
+          multiline: true
+    signature:
+      required: false
+      selector:
+        text:
+
+control_approval_targets:
+  fields:
+    target_kind:
+      required: true
+      selector:
+        select:
+          options:
+            - circuit
+            - light_zone
+            - heater
+    crop:
+      required: true
+      selector:
+        text:
+    phase:
+      required: false
+      selector:
+        text:
+
+request_control_approval:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    target_kind:
+      required: true
+      selector:
+        select:
+          options:
+            - circuit
+            - light_zone
+            - heater
+    target:
+      required: true
+      selector:
+        text:
+    crop:
+      required: true
+      selector:
+        text:
+    phase:
+      required: false
+      selector:
+        text:
+    registry_values:
+      required: false
+      selector:
+        object:
+    own_targets:
+      required: false
+      selector:
+        object:
+    person:
+      required: false
+      selector:
+        text:
+
+grant_control_approval:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    approval_id:
+      required: true
+      selector:
+        text:
+    person:
+      required: false
+      selector:
+        text:
+
+revoke_control_approval:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    approval_id:
+      required: true
+      selector:
+        text:
+    person:
+      required: false
+      selector:
+        text:
+
+list_control_approvals:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    include_archived:
+      required: false
+      default: true
+      selector:
+        boolean:
+
+nutrient_recipes:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      selector:
+        text:
+    crop:
+      selector:
+        text:
+    stage:
+      selector:
+        text:
+    system:
+      selector:
+        text:
+
+propose_nutrient_recipe:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+    stage:
+      selector:
+        text:
+    system:
+      selector:
+        text:
+
+fertilizer_dose:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      selector:
+        text:
+    recipe:
+      selector:
+        text:
+    stage:
+      selector:
+        text:
+    system:
+      selector:
+        text:
+
+crop_conditions:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    circuit:
+      required: true
+      selector:
+        text:
+
+nutrient_grouping:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    tanks:
+      selector:
+        number:
+          min: 1
+          max: 50
+          step: 1
+          mode: box
+    crops:
+      selector:
+        text:
+          multiple: true
+
+set_nutrient_compromise_settings:
+  fields:
+    strong_percent:
+      selector:
+        number:
+          min: 0.1
+          max: 1000
+          step: 0.1
+          mode: box
+          unit_of_measurement: "%"
+    not_tolerated_percent:
+      selector:
+        number:
+          min: 0.1
+          max: 1000
+          step: 0.1
+          mode: box
+          unit_of_measurement: "%"
+    ph_strong_units:
+      selector:
+        number:
+          min: 0.01
+          max: 14
+          step: 0.01
+          mode: box
+          unit_of_measurement: "pH"
+    ph_not_tolerated_units:
+      selector:
+        number:
+          min: 0.01
+          max: 14
+          step: 0.01
+          mode: box
+          unit_of_measurement: "pH"
+    temperature_strong_kelvin:
+      selector:
+        number:
+          min: 0.1
+          max: 50
+          step: 0.1
+          mode: box
+          unit_of_measurement: "K"
+    clear:
+      selector:
+        boolean:
+
+period_report:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      required: true
+      selector:
+        number:
+          min: 1900
+          max: 2200
+          mode: box
+    month:
+      required: false
+      selector:
+        number:
+          min: 1
+          max: 12
+          mode: box
+
+export_data:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+finance_overview:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    year:
+      required: true
+      selector:
+        number:
+            min: 1900
+            max: 2200
+            step: 1
+            mode: box
+    month:
+      required: false
+      selector:
+        number:
+            min: 1
+            max: 12
+            step: 1
+            mode: box
+
+list_finance:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+add_reference_price:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    price:
+      required: true
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "EUR"
+            mode: box
+    unit:
+      required: true
+      selector:
+        select:
+          options: [kg, piece, bunch]
+          translation_key: price_unit
+    grams_per_bunch:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "g"
+            mode: box
+    observed_on:
+      required: true
+      selector:
+        date:
+    quality:
+      required: false
+      selector:
+        select:
+          options: [organic, conventional]
+          translation_key: price_quality
+    shop:
+      required: false
+      selector:
+        text:
+    origin:
+      required: false
+      selector:
+        select:
+          options: [receipt, open_food_facts]
+          translation_key: price_origin
+    origin_note:
+      required: false
+      selector:
+        text:
+    note:
+      required: false
+      selector:
+        text:
+
+record_expense:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    expense_id:
+      required: false
+      selector:
+        text:
+    category:
+      required: false
+      selector:
+        select:
+          options: [fertilizer, seeds, substrate, water, other]
+          translation_key: expense_category
+    spent_on:
+      required: false
+      selector:
+        date:
+    amount:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "EUR"
+            mode: box
+    linked:
+      required: false
+      selector:
+        text:
+    quantity:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            mode: box
+    quantity_unit:
+      required: false
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    note:
+      required: false
+      selector:
+        text:
+
+record_investment:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    investment_id:
+      required: false
+      selector:
+        text:
+    name:
+      required: false
+      selector:
+        text:
+    price:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "EUR"
+            mode: box
+    purchased_on:
+      required: false
+      selector:
+        date:
+    useful_life_years:
+      required: false
+      selector:
+        number:
+            min: 0
+            max: 200
+            step: any
+            unit_of_measurement: "a"
+            mode: box
+    linked:
+      required: false
+      selector:
+        text:
+    note:
+      required: false
+      selector:
+        text:
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options: [useful_life_years, linked]
+
+record_harvest_use:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    variety:
+      required: false
+      selector:
+        text:
+    kind:
+      required: true
+      selector:
+        select:
+          options: [sold, gifted]
+          translation_key: harvest_use_kind
+    used_on:
+      required: true
+      selector:
+        date:
+    weight_kg:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "kg"
+            mode: box
+    piece_count:
+      required: false
+      selector:
+        number:
+            min: 1
+            step: 1
+            mode: box
+    revenue:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "EUR"
+            mode: box
+    note:
+      required: false
+      selector:
+        text:
+
+set_finance_settings:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    water_price_per_m3:
+      required: false
+      selector:
+        number:
+            min: 0
+            step: any
+            unit_of_measurement: "EUR/m³"
+            mode: box
+    price_recheck_months:
+      required: false
+      selector:
+        number:
+            min: 1
+            max: 600
+            step: 1
+            mode: box
+    forecast_mean_days:
+      required: false
+      selector:
+        number:
+            min: 1
+            max: 90
+            step: 1
+            mode: box
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options: [water_price_per_m3, price_recheck_months, forecast_mean_days]
+
+price_suggestion:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    crop:
+      required: true
+      selector:
+        text:
+    unit:
+      required: false
+      selector:
+        select:
+          options: [kg, piece]
+          translation_key: price_unit
+    quality:
+      required: false
+      selector:
+        select:
+          options: [organic, conventional]
+          translation_key: price_quality
+    category_tag:
+      required: false
+      selector:
+        text:
+
+fetch_price_index:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+set_light_zone_emhass:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    light_zone:
+      required: true
+      selector:
+        text:
+    load_index:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 99
+          mode: box
+    follow:
+      required: false
+      selector:
+        boolean:
+    single_constant:
+      required: false
+      selector:
+        boolean:
+    startup_penalty:
+      required: false
+      selector:
+        number:
+          min: 0
+          step: any
+          mode: box
+    plan_entity_id:
+      required: false
+      selector:
+        entity:
+          domain: sensor
+    status_entity_id:
+      required: false
+      selector:
+        entity:
+          domain: sensor
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - emhass
+            - startup_penalty
+            - status_entity_id
+          translation_key: emhass_field
+
+emhass_overview:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+
+set_heater_emhass:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    heater:
+      required: true
+      selector:
+        text:
+    load_index:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 99
+          mode: box
+    follow:
+      required: false
+      selector:
+        boolean:
+    control_entity_id:
+      required: false
+      selector:
+        entity:
+          domain:
+            - switch
+            - climate
+    plan_entity_id:
+      required: false
+      selector:
+        entity:
+          domain: sensor
+    status_entity_id:
+      required: false
+      selector:
+        entity:
+          domain: sensor
+    temperature_entity_id:
+      required: false
+      selector:
+        entity:
+          domain: sensor
+    clear:
+      required: false
+      selector:
+        select:
+          multiple: true
+          options:
+            - emhass
+            - control_entity_id
+            - status_entity_id
+            - temperature_entity_id
+          translation_key: emhass_heater_field
+
+heater_control_status:
+  fields:
+    entry_id:
+      required: true
+      selector:
+        config_entry:
+          integration: hydroponics_manager
+    log_limit:
+      required: false
+      selector:
+        number:
+          min: 0
+          max: 500
+          mode: box

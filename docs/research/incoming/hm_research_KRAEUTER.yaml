@@ -1,0 +1,3502 @@
+"schema": "hm_research_v1"
+"group": "KRAEUTER"
+"generated_on": "2026-11-03"
+"sources":
+  - "id": "kr_src_osu_ec_ph"
+    "title": "Electrical Conductivity and pH Guide for Hydroponics"
+    "publisher": "Oklahoma State University Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_vt_dli"
+    "title": "Calculating and Using Daily Light Integral (DLI): An Introductory Guide"
+    "publisher": "Virginia Cooperative Extension / Virginia Tech"
+    "year": null
+    "kind": "extension"
+    "url": "https://www.pubs.ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-720/spes-720.html"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_resh_home_grower"
+    "title": "Hydroponics for the Home Grower, Kapitel 22, S. 230–236; frei zugänglicher Buchauszug"
+    "publisher": "Howard M. Resh / CRC Press; PDF bereitgestellt durch Purdue University"
+    "year": null
+    "kind": "book"
+    "url": "https://www.purdue.edu/hla/sites/master-gardener/wp-content/uploads/sites/9/2022/10/Pages-from-Hydroponics-for-the-Home-Grower-Howard-M-Resh-2.pdf"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_lwg_kraeuter"
+    "title": "Kräuter zum Frischverzehr aus dem eigenen Garten, Infoschrift 2166"
+    "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    "year": null
+    "kind": "government"
+    "url": "https://lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/157754/index.php"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_lwg_basilikum"
+    "title": "Basilikum – ein königliches Kraut"
+    "publisher": "Bayerische Landesanstalt für Weinbau und Gartenbau"
+    "year": null
+    "kind": "government"
+    "url": "https://www.lwg.bayern.de/gartenakademie/gartendokumente/infoschriften/063910/index.php"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_currey_2019"
+    "title": "Nutrient Solution Strength Does Not Interact with the Daily Light Integral to Affect Hydroponic Cilantro,\
+      \ Dill, and Parsley Growth and Tissue Mineral Nutrient Concentrations"
+    "publisher": "Currey, Walters und Flax / Agronomy 9, 389; Autoren-Volltext auf ResearchGate"
+    "year": 2019
+    "kind": "peer_reviewed"
+    "url": "https://www.researchgate.net/publication/334533069_Nutrient_Solution_Strength_Does_Not_Interact_with_the_Daily_Light_Integral_to_Affect_Hydroponic_Cilantro_Dill_and_Parsley_Growth_and_Tissue_Mineral_Nutrient_Concentrations/fulltext/5d3010dc458515c11c3943ac/Nutrient-Solution-Strength-Does-Not-Interact-with-the-Daily-Light-Integral-to-Affect-Hydroponic-Cilantro-Dill-and-Parsley-Growth-and-Tissue-Mineral-Nutrient-Concentrations.pdf"
+    "paywall": false
+    "licence_note": "CC BY 4.0; http://creativecommons.org/licenses/by/4.0/"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_currey_litvin_2019"
+    "title": "Improve Culinary Herb Yields"
+    "publisher": "Currey und Litvin, Iowa State University / Produce Grower, August 2019, S. 8–9"
+    "year": 2019
+    "kind": "extension"
+    "url": "https://scri-ceaherb.org/pdf/Improve-Culinary-Herb-Yields.pdf"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_safaei_2024"
+    "title": "Phytochemical and morpho-physiological response of Melissa officinalis L. to different NH4+ to NO3−\
+      \ ratios under hydroponic cultivation"
+    "publisher": "Safaei et al. / BMC Plant Biology 24, 968"
+    "year": 2024
+    "kind": "peer_reviewed"
+    "url": "https://link.springer.com/article/10.1186/s12870-024-05693-2"
+    "paywall": false
+    "licence_note": "CC BY-NC-ND 4.0; https://creativecommons.org/licenses/by-nc-nd/4.0/; insbesondere kommerzielle\
+      \ Nutzung und Bearbeitungen nicht pauschal freigegeben."
+    "accessed": "2026-11-03"
+  - "id": "kr_src_usu_lemon_balm"
+    "title": "How to Grow Lemon Balm in Your Garden"
+    "publisher": "Utah State University Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.usu.edu/yardandgarden/research/lemon-balm-in-the-garden"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_usu_mint"
+    "title": "How to Grow Mint in Your Garden"
+    "publisher": "Utah State University Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.usu.edu/yardandgarden/research/Mint-in-the-garden"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_kiepenkerl_majoran"
+    "title": "Majoran: Kulturanleitung"
+    "publisher": "Bruno Nebelung GmbH / Kiepenkerl; Saatguthersteller"
+    "year": null
+    "kind": "manufacturer"
+    "url": "https://www.kiepenkerl.de/kulturanleitungen/majoran/"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_umn_chives"
+    "title": "Growing chives in home gardens"
+    "publisher": "University of Minnesota Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-chives"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_umn_dill"
+    "title": "Growing dill in home gardens"
+    "publisher": "University of Minnesota Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-dill"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_umn_parsley"
+    "title": "Growing parsley in home gardens"
+    "publisher": "University of Minnesota Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-parsley"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_lfl_pfefferminze_2001"
+    "title": "Kulturanleitung für Pfefferminze, 4. grundlegend überarbeitete Auflage"
+    "publisher": "Bayerische Landesanstalt für Landwirtschaft / U. Bomme"
+    "year": 2001
+    "kind": "government"
+    "url": "https://www.lfl.bayern.de/mam/cms07/ipz/dateien/kulturanleitung_f__r_pfefferminze.pdf"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_lfl_melisse_2001"
+    "title": "Kulturanleitung für Zitronenmelisse, 4. grundlegend überarbeitete Auflage"
+    "publisher": "Bayerische Landesanstalt für Landwirtschaft / U. Bomme"
+    "year": 2001
+    "kind": "government"
+    "url": "https://www.lfl.bayern.de/mam/cms07/ipz/dateien/hugpf_kulturanleitung_f__r_zitronenmelisse.pdf"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_kohler_2020"
+    "title": "Influence of Daily Light Integral, Light Quality, and Root-Zone Temperature on Young Plant Production,\
+      \ Kapitel zur Kräuterstecklingsanzucht"
+    "publisher": "Annika E. Kohler / Michigan State University, Masterarbeit"
+    "year": 2020
+    "kind": "university"
+    "url": "https://d.lib.msu.edu/etd/48792/OBJ/download"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_givens_2025"
+    "title": "Air and nutrient solution temperatures influence growth, development, mineral nutrients, and storage\
+      \ of five culinary herbs"
+    "publisher": "Spencer R. Givens / University of Tennessee, Masterarbeit; ausgewerteter Repository-Abstract"
+    "year": 2025
+    "kind": "university"
+    "url": "https://trace.tennessee.edu/entities/publication/f32c4368-1057-4c6f-aa4b-241c03ba0a18"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_chrysargyris_2019"
+    "title": "Effect of phosphorus application rate on Mentha spicata L. grown in deep flow technique (DFT)"
+    "publisher": "Chrysargyris et al. / Food Chemistry 276, 84–92; institutioneller Volltext"
+    "year": 2019
+    "kind": "peer_reviewed"
+    "url": "https://bibliotecadigital.ipb.pt/server/api/core/bitstreams/d490e2c4-a907-4d05-9ec6-cf0b62206abc/content"
+    "paywall": false
+    "licence_note": "© 2018 Elsevier Ltd. All rights reserved; institutionell lesbarer Volltext, keine freie Nutzungslizenz\
+      \ ausgewiesen."
+    "accessed": "2026-11-03"
+  - "id": "kr_src_wisconsin_rosemary"
+    "title": "Rosemary, Salvia rosmarinus (= Rosemarinus officinalis)"
+    "publisher": "University of Wisconsin–Madison Division of Extension"
+    "year": 2026
+    "kind": "extension"
+    "url": "https://hort.extension.wisc.edu/articles/rosemary-rosemarinus-officinalis/"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_ncsu_thyme"
+    "title": "Thymus vulgaris – Extension Gardener Plant Toolbox"
+    "publisher": "North Carolina State University Extension"
+    "year": null
+    "kind": "extension"
+    "url": "https://plants.ces.ncsu.edu/plants/thymus-vulgaris/"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_johnnys_hydro_basil"
+    "title": "Hydroponic Basil Guide: Choosing Varieties & Production Advice"
+    "publisher": "Johnny’s Selected Seeds; Saatguthändler"
+    "year": null
+    "kind": "retailer"
+    "url": "https://www.johnnyseeds.com/growers-library/herbs/basil/hydroponic-container-basil-guide.html"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+  - "id": "kr_src_ciriello_2021"
+    "title": "Morpho-Physiological Responses and Secondary Metabolites Modulation by Preharvest Factors of Three\
+      \ Hydroponically Grown Genovese Basil Cultivars"
+    "publisher": "Ciriello et al. / Frontiers in Plant Science 12, 671026"
+    "year": 2021
+    "kind": "peer_reviewed"
+    "url": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2021.671026/full"
+    "paywall": false
+    "licence_note": "CC BY; Autoren- und Publikationsnennung erforderlich; Version im gelesenen Lizenzabsatz nicht\
+      \ spezifiziert."
+    "accessed": "2026-11-03"
+  - "id": "kr_src_nist_2024"
+    "title": "Periodic Table: Atomic Properties of the Elements, NIST SP 966, June 2024"
+    "publisher": "National Institute of Standards and Technology"
+    "year": 2024
+    "kind": "government"
+    "url": "https://www.nist.gov/document/periodic-table-2024"
+    "paywall": false
+    "licence_note": "not stated"
+    "accessed": "2026-11-03"
+"crops":
+  - "scientific": "Ocimum basilicum"
+    "de": "Basilikum"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Allium schoenoprasum"
+    "de": "Schnittlauch"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Anethum graveolens"
+    "de": "Dill"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Coriandrum sativum"
+    "de": "Koriander"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Melissa officinalis"
+    "de": "Zitronenmelisse"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Mentha × piperita"
+    "de": "Pfefferminze"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Mentha spicata"
+    "de": "Grüne Minze"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Origanum majorana"
+    "de": "Majoran"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Origanum vulgare"
+    "de": "Oregano"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Petroselinum crispum"
+    "de": "Petersilie"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Salvia officinalis"
+    "de": "Salbei"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Salvia rosmarinus"
+    "de": "Rosmarin"
+    "new": false
+    "why_suitable": null
+  - "scientific": "Thymus vulgaris"
+    "de": "Thymian"
+    "new": false
+    "why_suitable": null
+"values":
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1
+    "max": 1.6
+    "unit": "mS/cm"
+    "original":
+      "min": 1
+      "max": 1.6
+      "unit": "mS/cm"
+    "basis": "unknown"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_osu_ec_ph"
+    "where": "Table 2, Zeile Basil"
+    "quote": "1.0 to 1.6"
+    "confidence": "medium"
+    "comment": "Allgemeine Hydroponikempfehlung; keine Stadien- oder Systemdifferenzierung. EC-Wasserbasis nicht\
+      \ ausdrücklich definiert."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ph"
+    "min": 5.5
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 5.5
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_osu_ec_ph"
+    "where": "Table 2, Zeile Basil"
+    "quote": "5.5 to 6.0"
+    "confidence": "medium"
+    "comment": "Allgemeine Hydroponikempfehlung."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.8
+    "max": 2.2
+    "unit": "mS/cm"
+    "original":
+      "min": 1.8
+      "max": 2.2
+      "unit": "mS/cm"
+    "basis": "unknown"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_osu_ec_ph"
+    "where": "Table 2, Zeile Parsley"
+    "quote": "1.8 to 2.2"
+    "confidence": "medium"
+    "comment": "Allgemeine Hydroponikempfehlung; keine Stadien- oder Systemdifferenzierung. EC-Wasserbasis nicht\
+      \ ausdrücklich definiert."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6.5
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6.5
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_osu_ec_ph"
+    "where": "Table 2, Zeile Parsley"
+    "quote": "6.0 to 6.5"
+    "confidence": "medium"
+    "comment": "Allgemeine Hydroponikempfehlung."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "ec"
+    "min": 1
+    "max": 1.6
+    "unit": "mS/cm"
+    "original":
+      "min": 1
+      "max": 1.6
+      "unit": "mS/cm"
+    "basis": "unknown"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_osu_ec_ph"
+    "where": "Table 2, Zeile Sage"
+    "quote": "1.0 to 1.6"
+    "confidence": "medium"
+    "comment": "Allgemeine Hydroponikempfehlung; keine Stadien- oder Systemdifferenzierung. EC-Wasserbasis nicht\
+      \ ausdrücklich definiert."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "ph"
+    "min": 5.5
+    "max": 6.5
+    "unit": "pH"
+    "original":
+      "min": 5.5
+      "max": 6.5
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_osu_ec_ph"
+    "where": "Table 2, Zeile Sage"
+    "quote": "5.5 to 6.5"
+    "confidence": "medium"
+    "comment": "Allgemeine Hydroponikempfehlung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "dli"
+    "min": 15
+    "max": 25
+    "unit": "mol/m²/d"
+    "original":
+      "min": 15
+      "max": 25
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_vt_dli"
+    "where": "Table 3, Basil"
+    "quote": "15−25"
+    "confidence": "medium"
+    "comment": "Allgemeiner Orientierungsbereich; nicht systemspezifisch. Tabellenüberschrift hat einen Einheitenfehler;\
+      \ Spaltenkopf und Text nennen korrekt pro Tag."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "dli"
+    "min": 10
+    "max": 15
+    "unit": "mol/m²/d"
+    "original":
+      "min": 10
+      "max": 15
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_vt_dli"
+    "where": "Table 3, Parsley"
+    "quote": "10−15"
+    "confidence": "medium"
+    "comment": "Allgemeiner Orientierungsbereich; nicht systemspezifisch. Tabellenüberschrift hat einen Einheitenfehler;\
+      \ Spaltenkopf und Text nennen korrekt pro Tag."
+  - "crop": "Coriandrum sativum"
+    "variety": null
+    "quantity": "dli"
+    "min": 15
+    "max": 20
+    "unit": "mol/m²/d"
+    "original":
+      "min": 15
+      "max": 20
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_vt_dli"
+    "where": "Table 3, Cilantro"
+    "quote": "15−20"
+    "confidence": "medium"
+    "comment": "Allgemeiner Orientierungsbereich; nicht systemspezifisch. Tabellenüberschrift hat einen Einheitenfehler;\
+      \ Spaltenkopf und Text nennen korrekt pro Tag."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1
+    "max": 1.4
+    "unit": "mS/cm"
+    "original":
+      "min": 1
+      "max": 1.4
+      "unit": "mS/cm"
+    "basis": "unknown"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_johnnys_hydro_basil"
+    "where": "Production Essentials, EC"
+    "quote": "1.0–1.4mS/cm"
+    "confidence": "medium"
+    "comment": "Händlerempfehlung; saisonabhängig, im Winter höher. Kein Total-/Addition-Bezug ausdrücklich genannt."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ph"
+    "min": 5.8
+    "max": 6.2
+    "unit": "pH"
+    "original":
+      "min": 5.8
+      "max": 6.2
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "whole_crop"
+    "system": null
+    "source": "kr_src_johnnys_hydro_basil"
+    "where": "Production Essentials, pH"
+    "quote": "5.8–6.2"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Allium schoenoprasum"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7
+    "max": 14
+    "unit": "Tage"
+    "original":
+      "min": 7
+      "max": 14
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 231"
+    "quote": "7–14"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Coriandrum sativum"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7
+    "max": 10
+    "unit": "Tage"
+    "original":
+      "min": 7
+      "max": 10
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 231"
+    "quote": "7–10"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7
+    "max": 21
+    "unit": "Tage"
+    "original":
+      "min": 7
+      "max": 21
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 231"
+    "quote": "7–21"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Origanum majorana"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7
+    "max": 14
+    "unit": "Tage"
+    "original":
+      "min": 7
+      "max": 14
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "7–14"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 10
+    "max": 14
+    "unit": "Tage"
+    "original":
+      "min": 10
+      "max": 14
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "10–14"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7
+    "max": 14
+    "unit": "Tage"
+    "original":
+      "min": 7
+      "max": 14
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "7–14"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 14
+    "max": 30
+    "unit": "Tage"
+    "original":
+      "min": 14
+      "max": 30
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "14–30"
+    "confidence": "medium"
+    "comment": "Substratgefüllte Topftürme des Buchs; nicht mit wurzelnackten Sprüh-/Wassertürmen gleichsetzen."
+  - "crop": "Allium schoenoprasum"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 75
+    "max": 85
+    "unit": "Tage"
+    "original":
+      "min": 75
+      "max": 85
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 231"
+    "quote": "75–85"
+    "confidence": "medium"
+    "comment": "Ab Aussaat bis erster Blatternte bzw. bei Rosmarin erster Triebspitzenernte; internationale Buchangabe."
+  - "crop": "Coriandrum sativum"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 50
+    "max": 55
+    "unit": "Tage"
+    "original":
+      "min": 50
+      "max": 55
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 231"
+    "quote": "50–55"
+    "confidence": "medium"
+    "comment": "Ab Aussaat bis erster Blatternte bzw. bei Rosmarin erster Triebspitzenernte; internationale Buchangabe."
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 40
+    "max": 55
+    "unit": "Tage"
+    "original":
+      "min": 40
+      "max": 55
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 231"
+    "quote": "40–55"
+    "confidence": "medium"
+    "comment": "Ab Aussaat bis erster Blatternte bzw. bei Rosmarin erster Triebspitzenernte; internationale Buchangabe."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 60
+    "max": 60
+    "unit": "Tage"
+    "original":
+      "min": 60
+      "max": 60
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "60"
+    "confidence": "medium"
+    "comment": "Ab Aussaat bis erster Blatternte bzw. bei Rosmarin erster Triebspitzenernte; internationale Buchangabe."
+  - "crop": "Salvia rosmarinus"
+    "variety": null
+    "quantity": "harvest_begin_day"
+    "min": 80
+    "max": 100
+    "unit": "Tage"
+    "original":
+      "min": 80
+      "max": 100
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "80–100"
+    "confidence": "medium"
+    "comment": "Ab Aussaat bis erster Blatternte bzw. bei Rosmarin erster Triebspitzenernte; internationale Buchangabe."
+  - "crop": "Origanum majorana"
+    "variety": null
+    "quantity": "regrowth_interval"
+    "min": 21.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "3"
+    "confidence": "medium"
+    "comment": "Ungefährer Schnittabstand; beobachtbare Erntereife vor jedem Schnitt prüfen."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "regrowth_interval"
+    "min": 21.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "3"
+    "confidence": "medium"
+    "comment": "Ungefährer Schnittabstand; beobachtbare Erntereife vor jedem Schnitt prüfen."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "regrowth_interval"
+    "min": 21.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "vegetative"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "3"
+    "confidence": "medium"
+    "comment": "Ungefährer Schnittabstand; beobachtbare Erntereife vor jedem Schnitt prüfen."
+  - "crop": "Salvia rosmarinus"
+    "variety": null
+    "quantity": "propagation_duration"
+    "min": 28.0
+    "max": 35.0
+    "unit": "Tage"
+    "original":
+      "min": 4
+      "max": 5
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 233"
+    "quote": "4–5"
+    "confidence": "medium"
+    "comment": "Anzucht in Oasis-Schaumwürfeln vor Umsetzung in Substrattürme."
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "propagation_duration"
+    "min": 35.0
+    "max": 42.0
+    "unit": "Tage"
+    "original":
+      "min": 5
+      "max": 6
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 235"
+    "quote": "5–6"
+    "confidence": "medium"
+    "comment": "Oasis- oder Steinwollwürfel, vor Umsetzung in Substrattürme."
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "seeds_per_cell"
+    "min": 15
+    "max": 20
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 15
+      "max": 20
+      "unit": "Samen/Zelle"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 235"
+    "quote": "15–20"
+    "confidence": "medium"
+    "comment": "Oasis- oder Steinwollwürfel; keine Einzelsamenkultur."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 7.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 1
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "tower"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 234"
+    "quote": "1–3"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 21.0
+    "max": 28.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 4
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_resh_home_grower"
+    "where": "Kapitel 22, S. 235"
+    "quote": "3–4"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 6
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 6
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Basilikum"
+    "quote": "Juni - September"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Allium schoenoprasum"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 4
+    "max": 11
+    "unit": "Monate"
+    "original":
+      "min": 4
+      "max": 11
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Schnittlauch"
+    "quote": "April - November"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 5
+    "max": 10
+    "unit": "Monate"
+    "original":
+      "min": 5
+      "max": 10
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Dill"
+    "quote": "Mai - Oktober"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 6
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 6
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Zitronenmelisse"
+    "quote": "Juni - September"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 6
+    "max": 8
+    "unit": "Monate"
+    "original":
+      "min": 6
+      "max": 8
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Oregano"
+    "quote": "Juni - August"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 5
+    "max": 10
+    "unit": "Monate"
+    "original":
+      "min": 5
+      "max": 10
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Petersilie"
+    "quote": "Mai - Oktober"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 5
+    "max": 10
+    "unit": "Monate"
+    "original":
+      "min": 5
+      "max": 10
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Salbei"
+    "quote": "Mai - Oktober"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 5
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 5
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_lwg_kraeuter"
+    "where": "Kulturenliste, Thymian"
+    "quote": "Mai - September"
+    "confidence": "medium"
+    "comment": "Hausgartenkalender Bayern; Orientierung für Deutschland, keine Berlin-spezifische Phänologie."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "germination_temperature_min"
+    "min": 12
+    "max": 12
+    "unit": "°C"
+    "original":
+      "min": 12
+      "max": 12
+      "unit": "°C"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_lwg_basilikum"
+    "where": "Kultur, Keimtemperatur"
+    "quote": "mindestens 12 °C"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 14
+    "max": 20
+    "unit": "Tage"
+    "original":
+      "min": 14
+      "max": 20
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_lwg_basilikum"
+    "where": "Kultur, Keimdauer"
+    "quote": "14 bis 20 Tage"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "ec"
+    "min": 0.5
+    "max": 4
+    "unit": "mS/cm"
+    "original":
+      "min": 0.5
+      "max": 4
+      "unit": "dS/m"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Abstract und Materials and Methods, S. 1–4"
+    "quote": "0.5 to 4.0"
+    "confidence": "medium"
+    "comment": "Versuchsbereich aus den diskreten Stufen 0.5, 1.0, 2.0, 3.0, 4.0; kein kontinuierliches Optimum.\
+      \ Deionisiertes Wasser; EC täglich auf Gesamtmesswert korrigiert. dS/m = mS/cm."
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3, pH-Regelung"
+    "quote": "6.0"
+    "confidence": "high"
+    "comment": "Versuchssollwert, kein experimentell bestimmtes pH-Optimum."
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "seeds_per_cell"
+    "min": 2
+    "max": 2
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 2
+      "max": 2
+      "unit": "Samen/Zelle"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 2"
+    "quote": "Two"
+    "confidence": "high"
+    "comment": "Oasis Horticubes XL Multi-seed; vor Pflanzung auf einen Sämling vereinzelt."
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "propagation_duration"
+    "min": 21.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 2"
+    "quote": "Three"
+    "confidence": "medium"
+    "comment": "Vom Säen bis zum Einsetzen in NFT."
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "plant_spacing"
+    "min": 0.2
+    "max": 0.2
+    "unit": "m"
+    "original":
+      "min": 20
+      "max": 20
+      "unit": "cm"
+    "basis": null
+    "stage": "planting_out"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3"
+    "quote": "20-cm"
+    "confidence": "medium"
+    "comment": "Abstand der Pflanzlöcher; nicht aus Reihen- und Pflanzenabstand geschätzt."
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "plants_per_m2"
+    "min": 25
+    "max": 25
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 25
+      "max": 25
+      "unit": "Pflanzen/m²"
+    "basis": null
+    "stage": "planting_out"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3"
+    "quote": "25"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Anethum graveolens"
+    "variety": "Fernleaf"
+    "quantity": "ec"
+    "min": 0.5
+    "max": 4
+    "unit": "mS/cm"
+    "original":
+      "min": 0.5
+      "max": 4
+      "unit": "dS/m"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Abstract und Materials and Methods, S. 1–4"
+    "quote": "0.5 to 4.0"
+    "confidence": "medium"
+    "comment": "Versuchsbereich aus den diskreten Stufen 0.5, 1.0, 2.0, 3.0, 4.0; kein kontinuierliches Optimum.\
+      \ Deionisiertes Wasser; EC täglich auf Gesamtmesswert korrigiert. dS/m = mS/cm."
+  - "crop": "Anethum graveolens"
+    "variety": "Fernleaf"
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3, pH-Regelung"
+    "quote": "6.0"
+    "confidence": "high"
+    "comment": "Versuchssollwert, kein experimentell bestimmtes pH-Optimum."
+  - "crop": "Anethum graveolens"
+    "variety": "Fernleaf"
+    "quantity": "seeds_per_cell"
+    "min": 2
+    "max": 2
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 2
+      "max": 2
+      "unit": "Samen/Zelle"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 2"
+    "quote": "Two"
+    "confidence": "high"
+    "comment": "Oasis Horticubes XL Multi-seed; vor Pflanzung auf einen Sämling vereinzelt."
+  - "crop": "Anethum graveolens"
+    "variety": "Fernleaf"
+    "quantity": "propagation_duration"
+    "min": 21.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 2"
+    "quote": "Three"
+    "confidence": "medium"
+    "comment": "Vom Säen bis zum Einsetzen in NFT."
+  - "crop": "Anethum graveolens"
+    "variety": "Fernleaf"
+    "quantity": "plant_spacing"
+    "min": 0.2
+    "max": 0.2
+    "unit": "m"
+    "original":
+      "min": 20
+      "max": 20
+      "unit": "cm"
+    "basis": null
+    "stage": "planting_out"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3"
+    "quote": "20-cm"
+    "confidence": "medium"
+    "comment": "Abstand der Pflanzlöcher; nicht aus Reihen- und Pflanzenabstand geschätzt."
+  - "crop": "Anethum graveolens"
+    "variety": "Fernleaf"
+    "quantity": "plants_per_m2"
+    "min": 25
+    "max": 25
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 25
+      "max": 25
+      "unit": "Pflanzen/m²"
+    "basis": null
+    "stage": "planting_out"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3"
+    "quote": "25"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "ec"
+    "min": 0.5
+    "max": 4
+    "unit": "mS/cm"
+    "original":
+      "min": 0.5
+      "max": 4
+      "unit": "dS/m"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Abstract und Materials and Methods, S. 1–4"
+    "quote": "0.5 to 4.0"
+    "confidence": "medium"
+    "comment": "Versuchsbereich aus den diskreten Stufen 0.5, 1.0, 2.0, 3.0, 4.0; kein kontinuierliches Optimum.\
+      \ Deionisiertes Wasser; EC täglich auf Gesamtmesswert korrigiert. dS/m = mS/cm."
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3, pH-Regelung"
+    "quote": "6.0"
+    "confidence": "high"
+    "comment": "Versuchssollwert, kein experimentell bestimmtes pH-Optimum."
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "seeds_per_cell"
+    "min": 2
+    "max": 2
+    "unit": "Samen/Zelle"
+    "original":
+      "min": 2
+      "max": 2
+      "unit": "Samen/Zelle"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 2"
+    "quote": "Two"
+    "confidence": "high"
+    "comment": "Oasis Horticubes XL Multi-seed; vor Pflanzung auf einen Sämling vereinzelt."
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "propagation_duration"
+    "min": 21.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 2"
+    "quote": "Three"
+    "confidence": "medium"
+    "comment": "Vom Säen bis zum Einsetzen in NFT."
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "plant_spacing"
+    "min": 0.2
+    "max": 0.2
+    "unit": "m"
+    "original":
+      "min": 20
+      "max": 20
+      "unit": "cm"
+    "basis": null
+    "stage": "planting_out"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3"
+    "quote": "20-cm"
+    "confidence": "medium"
+    "comment": "Abstand der Pflanzlöcher; nicht aus Reihen- und Pflanzenabstand geschätzt."
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "plants_per_m2"
+    "min": 25
+    "max": 25
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 25
+      "max": 25
+      "unit": "Pflanzen/m²"
+    "basis": null
+    "stage": "planting_out"
+    "system": "nft"
+    "source": "kr_src_currey_2019"
+    "where": "Materials and Methods, S. 3"
+    "quote": "25"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Coriandrum sativum"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Coriandrum sativum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 6
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "6.0"
+    "confidence": "medium"
+    "comment": "Konstanter Versuchssollwert; keine pH-Optimierung."
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.5
+    "max": 1.5
+    "unit": "mS/cm"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Versuchsbeschreibung"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Täglich geregelter Gesamtmesswert im Versuch; kein EC-Optimum."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "dli"
+    "min": 15
+    "max": 16
+    "unit": "mol/m²/d"
+    "original":
+      "min": 15
+      "max": 16
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Fresh-mass response"
+    "quote": "15 to 16"
+    "confidence": "medium"
+    "comment": "Ungefährer Bereich des Frischmassemaximums im Versuch; nicht auf alle Sorten übertragbar."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "dli"
+    "min": 15
+    "max": 16
+    "unit": "mol/m²/d"
+    "original":
+      "min": 15
+      "max": 16
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "vegetative"
+    "system": "nft"
+    "source": "kr_src_currey_litvin_2019"
+    "where": "S. 8, Fresh-mass response"
+    "quote": "15 to 16"
+    "confidence": "medium"
+    "comment": "Ungefährer Bereich des Frischmassemaximums im Versuch; nicht auf alle Sorten übertragbar."
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "ppfd"
+    "min": 560
+    "max": 640
+    "unit": "µmol/m²/s"
+    "original":
+      "min": 560
+      "max": 640
+      "unit": "µmol/m²/s"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_safaei_2024"
+    "where": "Methods / Plant materials"
+    "quote": "560–640"
+    "confidence": "high"
+    "comment": "Versuchslicht im belüfteten Floßsystem, keine optimierte Lichtempfehlung; Probenahme zur Blüte."
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "humidity"
+    "min": 55
+    "max": 55
+    "unit": "% rF"
+    "original":
+      "min": 55
+      "max": 55
+      "unit": "% rF"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_safaei_2024"
+    "where": "Methods / Plant materials"
+    "quote": "55%"
+    "confidence": "high"
+    "comment": "Konstanter Versuchs-Sollwert; nicht als Feuchteoptimum geprüft."
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "plants_per_m2"
+    "min": 16
+    "max": 16
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 16
+      "max": 16
+      "unit": "Pflanzen je 100 × 100 cm"
+    "basis": null
+    "stage": "planting_out"
+    "system": "dwc"
+    "source": "kr_src_safaei_2024"
+    "where": "Methods / Plant materials"
+    "quote": "16 plants"
+    "confidence": "medium"
+    "comment": "Explizit 16 Pflanzen je Behälterfläche von einem Quadratmeter; belüftetes Floßsystem."
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "plant_spacing"
+    "min": 0.4572
+    "max": 0.6096
+    "unit": "m"
+    "original":
+      "min": 18
+      "max": 24
+      "unit": "inch"
+    "basis": null
+    "stage": "planting_out"
+    "system": "field"
+    "source": "kr_src_usu_lemon_balm"
+    "where": "Planting and Spacing"
+    "quote": "18 to 24 inches"
+    "confidence": "medium"
+    "comment": "Freilandabstand, nicht auf Hydroponik übertragen."
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "plant_height"
+    "min": 0.6096
+    "max": 0.9144
+    "unit": "m"
+    "original":
+      "min": 2
+      "max": 3
+      "unit": "ft"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "kr_src_usu_lemon_balm"
+    "where": "Planting and Spacing"
+    "quote": "2 to 3 feet"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Origanum majorana"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 10
+    "max": 15
+    "unit": "Tage"
+    "original":
+      "min": 10
+      "max": 15
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kiepenkerl_majoran"
+    "where": "Majoran aussäen bzw. vermehren"
+    "quote": "10 bis 15 Tagen"
+    "confidence": "medium"
+    "comment": "Ungefähre Dauer bei dem im Text genannten Keimtemperaturbereich; kein experimentell bestimmtes Optimum."
+  - "crop": "Origanum majorana"
+    "variety": null
+    "quantity": "plant_height"
+    "min": 0.3
+    "max": 0.5
+    "unit": "m"
+    "original":
+      "min": 30
+      "max": 50
+      "unit": "cm"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "kr_src_kiepenkerl_majoran"
+    "where": "Majoran im eigenen Garten richtig anbauen"
+    "quote": "30 bis 50 cm"
+    "confidence": "medium"
+    "comment": "cm / 100, exakt umgerechnet."
+  - "crop": "Origanum majorana"
+    "variety": null
+    "quantity": "harvest_months_field"
+    "min": 6
+    "max": 9
+    "unit": "Monate"
+    "original":
+      "min": 6
+      "max": 9
+      "unit": "Monate"
+    "basis": null
+    "stage": "vegetative"
+    "system": "field"
+    "source": "kr_src_kiepenkerl_majoran"
+    "where": "Die richtige Pflege und Ernte"
+    "quote": "Juni bis September"
+    "confidence": "medium"
+    "comment": "Abweichung von LWG (Beginn im Juli) beibehalten."
+  - "crop": "Allium schoenoprasum"
+    "variety": null
+    "quantity": "ph"
+    "min": 6
+    "max": 7
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 7
+      "unit": "pH"
+    "basis": "soil"
+    "stage": "whole_crop"
+    "system": "soil"
+    "source": "kr_src_umn_chives"
+    "where": "Soil pH and fertility"
+    "quote": "6.0 to 7.0"
+    "confidence": "high"
+    "comment": "Ausdrücklich Boden-pH; kein Nährlösungs-pH."
+  - "crop": "Allium schoenoprasum"
+    "variety": null
+    "quantity": "plant_spacing"
+    "min": 0.1524
+    "max": 0.3048
+    "unit": "m"
+    "original":
+      "min": 6
+      "max": 12
+      "unit": "inch"
+    "basis": null
+    "stage": "planting_out"
+    "system": "field"
+    "source": "kr_src_umn_chives"
+    "where": "Growing outdoors"
+    "quote": "6 to 12 inches"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "succession_interval"
+    "min": 14.0
+    "max": 21.0
+    "unit": "Tage"
+    "original":
+      "min": 2
+      "max": 3
+      "unit": "Wochen"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "kr_src_umn_dill"
+    "where": "Direct seeding"
+    "quote": "two to three weeks"
+    "confidence": "medium"
+    "comment": "Freiland-Folgesaaten bis zum Hochsommer; nicht als NFT-Satzrhythmus validiert."
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "plant_spacing"
+    "min": 0.254
+    "max": 0.3048
+    "unit": "m"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "inch"
+    "basis": null
+    "stage": "planting_out"
+    "system": "field"
+    "source": "kr_src_umn_dill"
+    "where": "Direct seeding"
+    "quote": "10-12 inches"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Anethum graveolens"
+    "variety": null
+    "quantity": "photoperiod"
+    "min": 12
+    "max": 12
+    "unit": "h"
+    "original":
+      "min": 12
+      "max": 12
+      "unit": "h"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "substrate"
+    "source": "kr_src_umn_dill"
+    "where": "Growing indoors"
+    "quote": "12 hours"
+    "confidence": "medium"
+    "comment": "Kulturhinweis für Leuchtstofflampen; kein Beleg einer photoperiodischen Mindestlänge und kein PPFD\
+      \ genannt."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 14.0
+    "max": 35.0
+    "unit": "Tage"
+    "original":
+      "min": 2
+      "max": 5
+      "unit": "Wochen"
+    "basis": null
+    "stage": "seedling"
+    "system": "soil"
+    "source": "kr_src_umn_parsley"
+    "where": "Direct seeding"
+    "quote": "two to five weeks"
+    "confidence": "medium"
+    "comment": "Abhängig von Saatgutfrische; nicht mit Buchspanne verrechnet."
+  - "crop": "Petroselinum crispum"
+    "variety": null
+    "quantity": "plant_spacing"
+    "min": 0.254
+    "max": 0.3048
+    "unit": "m"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "inch"
+    "basis": null
+    "stage": "planting_out"
+    "system": "field"
+    "source": "kr_src_umn_parsley"
+    "where": "Direct seeding"
+    "quote": "10 to 12 inches"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Melissa officinalis"
+    "variety": null
+    "quantity": "productive_years"
+    "min": 1
+    "max": 3
+    "unit": "Jahre"
+    "original":
+      "min": 1
+      "max": 3
+      "unit": "Jahre"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "kr_src_lfl_melisse_2001"
+    "where": "Boden- und Klimaansprüche"
+    "quote": "ein- bis dreijährig"
+    "confidence": "medium"
+    "comment": "Wirtschaftliche Feldkulturdauer, nicht botanische Lebensdauer oder Hydroponik-Standzeit."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "dli"
+    "min": 10
+    "max": 12
+    "unit": "mol/m²/d"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Kapitel Kräuterstecklinge, Conclusion, S. 113"
+    "quote": "10 to 12"
+    "confidence": "high"
+    "comment": "Empfehlung für bewurzelnde Kopfstecklinge, nicht für Blatterntebestände; höchste Jungpflanzenqualität\
+      \ ohne unnötig hohe Lichtmenge."
+  - "crop": "Origanum vulgare"
+    "variety": null
+    "quantity": "vpd"
+    "min": 0.3
+    "max": 0.3
+    "unit": "kPa"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "kPa"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Materials and methods, Callusing environment, S. 103"
+    "quote": "0.3"
+    "confidence": "high"
+    "comment": "Versuchssollwert nur während der Kallusphase der Stecklinge; kein VPD-Optimum der späteren Kultur."
+  - "crop": "Salvia rosmarinus"
+    "variety": "Arp"
+    "quantity": "dli"
+    "min": 10
+    "max": 12
+    "unit": "mol/m²/d"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Kapitel Kräuterstecklinge, Conclusion, S. 113"
+    "quote": "10 to 12"
+    "confidence": "high"
+    "comment": "Empfehlung für bewurzelnde Kopfstecklinge, nicht für Blatterntebestände; höchste Jungpflanzenqualität\
+      \ ohne unnötig hohe Lichtmenge."
+  - "crop": "Salvia rosmarinus"
+    "variety": "Arp"
+    "quantity": "vpd"
+    "min": 0.3
+    "max": 0.3
+    "unit": "kPa"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "kPa"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Materials and methods, Callusing environment, S. 103"
+    "quote": "0.3"
+    "confidence": "high"
+    "comment": "Versuchssollwert nur während der Kallusphase der Stecklinge; kein VPD-Optimum der späteren Kultur."
+  - "crop": "Salvia officinalis"
+    "variety": "Extrakta"
+    "quantity": "dli"
+    "min": 10
+    "max": 12
+    "unit": "mol/m²/d"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Kapitel Kräuterstecklinge, Conclusion, S. 113"
+    "quote": "10 to 12"
+    "confidence": "high"
+    "comment": "Empfehlung für bewurzelnde Kopfstecklinge, nicht für Blatterntebestände; höchste Jungpflanzenqualität\
+      \ ohne unnötig hohe Lichtmenge."
+  - "crop": "Salvia officinalis"
+    "variety": "Extrakta"
+    "quantity": "vpd"
+    "min": 0.3
+    "max": 0.3
+    "unit": "kPa"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "kPa"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Materials and methods, Callusing environment, S. 103"
+    "quote": "0.3"
+    "confidence": "high"
+    "comment": "Versuchssollwert nur während der Kallusphase der Stecklinge; kein VPD-Optimum der späteren Kultur."
+  - "crop": "Mentha spicata"
+    "variety": "Spanish"
+    "quantity": "dli"
+    "min": 10
+    "max": 12
+    "unit": "mol/m²/d"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Kapitel Kräuterstecklinge, Conclusion, S. 113"
+    "quote": "10 to 12"
+    "confidence": "high"
+    "comment": "Empfehlung für bewurzelnde Kopfstecklinge, nicht für Blatterntebestände; höchste Jungpflanzenqualität\
+      \ ohne unnötig hohe Lichtmenge."
+  - "crop": "Mentha spicata"
+    "variety": "Spanish"
+    "quantity": "vpd"
+    "min": 0.3
+    "max": 0.3
+    "unit": "kPa"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "kPa"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Materials and methods, Callusing environment, S. 103"
+    "quote": "0.3"
+    "confidence": "high"
+    "comment": "Versuchssollwert nur während der Kallusphase der Stecklinge; kein VPD-Optimum der späteren Kultur."
+  - "crop": "Thymus vulgaris"
+    "variety": "German Winter"
+    "quantity": "dli"
+    "min": 10
+    "max": 12
+    "unit": "mol/m²/d"
+    "original":
+      "min": 10
+      "max": 12
+      "unit": "mol/m²/d"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Kapitel Kräuterstecklinge, Conclusion, S. 113"
+    "quote": "10 to 12"
+    "confidence": "high"
+    "comment": "Empfehlung für bewurzelnde Kopfstecklinge, nicht für Blatterntebestände; höchste Jungpflanzenqualität\
+      \ ohne unnötig hohe Lichtmenge."
+  - "crop": "Thymus vulgaris"
+    "variety": "German Winter"
+    "quantity": "vpd"
+    "min": 0.3
+    "max": 0.3
+    "unit": "kPa"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "kPa"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_kohler_2020"
+    "where": "Materials and methods, Callusing environment, S. 103"
+    "quote": "0.3"
+    "confidence": "high"
+    "comment": "Versuchssollwert nur während der Kallusphase der Stecklinge; kein VPD-Optimum der späteren Kultur."
+  - "crop": "Ocimum basilicum"
+    "variety": "Nufar"
+    "quantity": "root_zone_temperature_optimum"
+    "min": 25
+    "max": 30
+    "unit": "°C"
+    "original":
+      "min": 25
+      "max": 30
+      "unit": "°C"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_givens_2025"
+    "where": "Repository-Abstract, Ergebnisse"
+    "quote": "25-30"
+    "confidence": "medium"
+    "comment": "Größte Biomasse im beschriebenen Versuch; Basilikum bei Lufttemperatur 30 °C. Nur Abstract ausgewertet,\
+      \ kein universelles Wurzeltemperaturoptimum."
+  - "crop": "Ocimum basilicum"
+    "variety": "Red Rubin"
+    "quantity": "root_zone_temperature_optimum"
+    "min": 25
+    "max": 30
+    "unit": "°C"
+    "original":
+      "min": 25
+      "max": 30
+      "unit": "°C"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_givens_2025"
+    "where": "Repository-Abstract, Ergebnisse"
+    "quote": "25-30"
+    "confidence": "medium"
+    "comment": "Größte Biomasse im beschriebenen Versuch; Basilikum bei Lufttemperatur 30 °C. Nur Abstract ausgewertet,\
+      \ kein universelles Wurzeltemperaturoptimum."
+  - "crop": "Coriandrum sativum"
+    "variety": "Santo"
+    "quantity": "root_zone_temperature_optimum"
+    "min": 25
+    "max": 25
+    "unit": "°C"
+    "original":
+      "min": 25
+      "max": 25
+      "unit": "°C"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_givens_2025"
+    "where": "Repository-Abstract, Ergebnisse"
+    "quote": "25"
+    "confidence": "medium"
+    "comment": "Größte Biomasse im beschriebenen Versuch; Basilikum bei Lufttemperatur 30 °C. Nur Abstract ausgewertet,\
+      \ kein universelles Wurzeltemperaturoptimum."
+  - "crop": "Salvia officinalis"
+    "variety": null
+    "quantity": "root_zone_temperature_optimum"
+    "min": 25
+    "max": 25
+    "unit": "°C"
+    "original":
+      "min": 25
+      "max": 25
+      "unit": "°C"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_givens_2025"
+    "where": "Repository-Abstract, Ergebnisse"
+    "quote": "25"
+    "confidence": "medium"
+    "comment": "Größte Biomasse im beschriebenen Versuch; Basilikum bei Lufttemperatur 30 °C. Nur Abstract ausgewertet,\
+      \ kein universelles Wurzeltemperaturoptimum."
+  - "crop": "Petroselinum crispum"
+    "variety": "Giant of Italy"
+    "quantity": "root_zone_temperature_optimum"
+    "min": 25
+    "max": 25
+    "unit": "°C"
+    "original":
+      "min": 25
+      "max": 25
+      "unit": "°C"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_givens_2025"
+    "where": "Repository-Abstract, Ergebnisse"
+    "quote": "25"
+    "confidence": "medium"
+    "comment": "Größte Biomasse im beschriebenen Versuch; Basilikum bei Lufttemperatur 30 °C. Nur Abstract ausgewertet,\
+      \ kein universelles Wurzeltemperaturoptimum."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "nutrient_N"
+    "min": 200
+    "max": 200
+    "unit": "mg/L"
+    "original":
+      "min": 200
+      "max": 200
+      "unit": "mg/L"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_chrysargyris_2019"
+    "where": "S. 85, Materials and methods, §2.1"
+    "quote": "200"
+    "confidence": "high"
+    "comment": "Rezept: Chrysargyris et al. 2019, DFT-P-Versuch; konstanter N-/K-Sollwert bis zur Blüte, kein eigenständiger\
+      \ Optimierungsversuch dieser Elemente."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "nutrient_K"
+    "min": 375
+    "max": 375
+    "unit": "mg/L"
+    "original":
+      "min": 375
+      "max": 375
+      "unit": "mg/L"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_chrysargyris_2019"
+    "where": "S. 85, Materials and methods, §2.1"
+    "quote": "375"
+    "confidence": "high"
+    "comment": "Rezept: Chrysargyris et al. 2019, DFT-P-Versuch; konstanter N-/K-Sollwert bis zur Blüte, kein eigenständiger\
+      \ Optimierungsversuch dieser Elemente."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "ph"
+    "min": 5.8
+    "max": 5.8
+    "unit": "pH"
+    "original":
+      "min": 5.8
+      "max": 5.8
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_chrysargyris_2019"
+    "where": "S. 85, §2.1"
+    "quote": "5.8"
+    "confidence": "high"
+    "comment": "Rezept Chrysargyris et al. 2019; DFT, im erlaubten Schema unter dwc geführt; alle zwei Tage korrigiert."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "ec"
+    "min": 2.1
+    "max": 2.1
+    "unit": "mS/cm"
+    "original":
+      "min": 2.1
+      "max": 2.1
+      "unit": "mS/cm"
+    "basis": "total"
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_chrysargyris_2019"
+    "where": "S. 85, §2.1"
+    "quote": "2.1"
+    "confidence": "high"
+    "comment": "Gemessener Lösungs-EC im DFT-Versuch, alle zwei Tage korrigiert; kein EC-Optimum."
+  - "crop": "Mentha spicata"
+    "variety": null
+    "quantity": "plants_per_m2"
+    "min": 16
+    "max": 16
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 16
+      "max": 16
+      "unit": "Pflanzen/m²"
+    "basis": null
+    "stage": "planting_out"
+    "system": "dwc"
+    "source": "kr_src_chrysargyris_2019"
+    "where": "S. 85, §2.1"
+    "quote": "16"
+    "confidence": "high"
+    "comment": "DFT: einzelne Pflanzen in Behältern, nicht Turmbelegung."
+  - "crop": "Salvia rosmarinus"
+    "variety": null
+    "quantity": "germination_temperature_optimum"
+    "min": 15.555555555555555
+    "max": 15.555555555555555
+    "unit": "°C"
+    "original":
+      "min": 60
+      "max": 60
+      "unit": "°F"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_wisconsin_rosemary"
+    "where": "Propagating Rosemary"
+    "quote": "60 °F"
+    "confidence": "medium"
+    "comment": "(60 − 32) × 5/9 = 140/9 °C; Dezimaldarstellung auf 15 Nachkommastellen gerundet, keine zusätzliche\
+      \ agronomische Genauigkeit. Samenvermehrung laut Quelle unregelmäßig und nicht bevorzugt."
+  - "crop": "Salvia rosmarinus"
+    "variety": null
+    "quantity": "germination_days"
+    "min": 14
+    "max": 21
+    "unit": "Tage"
+    "original":
+      "min": 14
+      "max": 21
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_wisconsin_rosemary"
+    "where": "Propagating Rosemary"
+    "quote": "14 to 21 days"
+    "confidence": "high"
+    "comment": null
+  - "crop": "Thymus vulgaris"
+    "variety": null
+    "quantity": "plant_height"
+    "min": 0.1524
+    "max": 0.3048
+    "unit": "m"
+    "original":
+      "min": 6
+      "max": 12
+      "unit": "inch"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "field"
+    "source": "kr_src_ncsu_thyme"
+    "where": "Description"
+    "quote": "6 to 12 inches"
+    "confidence": "medium"
+    "comment": null
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_NO3_N"
+    "min": 196.098
+    "max": 196.098
+    "unit": "mg/L"
+    "original":
+      "min": 14
+      "max": 14
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "14"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 14.007 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_NH4_N"
+    "min": 14.007
+    "max": 14.007
+    "unit": "mg/L"
+    "original":
+      "min": 1
+      "max": 1
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "1.0"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 14.007 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_S"
+    "min": 56.105
+    "max": 56.105
+    "unit": "mg/L"
+    "original":
+      "min": 1.75
+      "max": 1.75
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "1.75"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 32.06 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_P"
+    "min": 46.461
+    "max": 46.461
+    "unit": "mg/L"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 30.974 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_K"
+    "min": 117.294
+    "max": 117.294
+    "unit": "mg/L"
+    "original":
+      "min": 3
+      "max": 3
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "3.0"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 39.098 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Ca"
+    "min": 180.351
+    "max": 180.351
+    "unit": "mg/L"
+    "original":
+      "min": 4.5
+      "max": 4.5
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "4.5"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 40.078 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Mg"
+    "min": 36.4575
+    "max": 36.4575
+    "unit": "mg/L"
+    "original":
+      "min": 1.5
+      "max": 1.5
+      "unit": "mM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "1.5"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ mM × 24.305 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Fe"
+    "min": 0.837675
+    "max": 0.837675
+    "unit": "mg/L"
+    "original":
+      "min": 15
+      "max": 15
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "15"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ µM × 0.055845 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine\
+      \ sortenunabhängige Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Mn"
+    "min": 0.494442
+    "max": 0.494442
+    "unit": "mg/L"
+    "original":
+      "min": 9
+      "max": 9
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "9"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ µM × 0.054938 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine\
+      \ sortenunabhängige Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Cu"
+    "min": 0.0190638
+    "max": 0.0190638
+    "unit": "mg/L"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "0.3"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ µM × 0.063546 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine\
+      \ sortenunabhängige Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Zn"
+    "min": 0.104608
+    "max": 0.104608
+    "unit": "mg/L"
+    "original":
+      "min": 1.6
+      "max": 1.6
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "1.6"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ µM × 0.06538 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_B"
+    "min": 0.2162
+    "max": 0.2162
+    "unit": "mg/L"
+    "original":
+      "min": 20
+      "max": 20
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "20"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ µM × 0.01081 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "nutrient_Mo"
+    "min": 0.028785
+    "max": 0.028785
+    "unit": "mg/L"
+    "original":
+      "min": 0.3
+      "max": 0.3
+      "unit": "µM"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods / Plant Material, Experimental Design, and Harvest, Nährlösungsabsatz"
+    "quote": "0.3"
+    "confidence": "medium"
+    "comment": "Rezept: Modified Hoagland, Ciriello et al. 2021; belüftetes Floating Raft System. Elementbasis;\
+      \ µM × 0.09595 = mg/L. Molmasse aus kr_src_nist_2024. Für Eleonora, Aroma 2 und Italiano Classico; keine sortenunabhängige\
+      \ Optimierung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ec"
+    "min": 1.9
+    "max": 2.1
+    "unit": "mS/cm"
+    "original":
+      "min": 2
+      "max": 2
+      "unit": "dS/m"
+    "basis": "total"
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Nährlösung"
+    "quote": "2.0 ± 0.1"
+    "confidence": "medium"
+    "comment": "Sollwert 2.0 ± 0.1 dS/m als Toleranzintervall wiedergegeben; Umkehrosmosewasser. dS/m = mS/cm."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "ph"
+    "min": 5.7
+    "max": 6.3
+    "unit": "pH"
+    "original":
+      "min": 6
+      "max": 6
+      "unit": "pH"
+    "basis": "nutrient_solution"
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, pH-Regelung"
+    "quote": "6.0 ± 0.3"
+    "confidence": "medium"
+    "comment": "Original-Sollwert 6.0 ± 0.3; min/max geben das ausdrücklich genannte Regelintervall wieder."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "propagation_duration"
+    "min": 15
+    "max": 15
+    "unit": "Tage"
+    "original":
+      "min": 15
+      "max": 15
+      "unit": "Tage"
+    "basis": null
+    "stage": "seedling"
+    "system": "substrate"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Jungpflanzen"
+    "quote": "Fifteen"
+    "confidence": "high"
+    "comment": "Ab Aussaat bis Floßkultur; Anzuchtsubstrat nicht angegeben."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "transplant_to_harvest"
+    "min": 18
+    "max": 18
+    "unit": "Tage"
+    "original":
+      "min": 18
+      "max": 18
+      "unit": "Tage"
+    "basis": null
+    "stage": "vegetative"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Ernten"
+    "quote": "18"
+    "confidence": "high"
+    "comment": "Erster Schnitt des dichten Genovese-Basilikum-Versuchs; zweite Ernte separat im Bericht erläutert."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "humidity"
+    "min": 55
+    "max": 55
+    "unit": "% rF"
+    "original":
+      "min": 55
+      "max": 55
+      "unit": "% rF"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Gewächshausklima"
+    "quote": "55%"
+    "confidence": "high"
+    "comment": "Beobachtete relative Feuchte bei Tag; keine optimierte Empfehlung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "humidity"
+    "min": 79
+    "max": 79
+    "unit": "% rF"
+    "original":
+      "min": 79
+      "max": 79
+      "unit": "% rF"
+    "basis": null
+    "stage": "whole_crop"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Gewächshausklima"
+    "quote": "79%"
+    "confidence": "high"
+    "comment": "Beobachtete relative Feuchte bei Nacht; keine optimierte Empfehlung."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "plants_per_m2"
+    "min": 159
+    "max": 159
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 159
+      "max": 159
+      "unit": "Pflanzen/m²"
+    "basis": null
+    "stage": "planting_out"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Pflanzdichte"
+    "quote": "159"
+    "confidence": "high"
+    "comment": "Diskrete Versuchsdichte bei dichtem Schnittbasilikum; keine Empfehlung für große, dauerhaft beerntete\
+      \ Einzelpflanzen."
+  - "crop": "Ocimum basilicum"
+    "variety": null
+    "quantity": "plants_per_m2"
+    "min": 317
+    "max": 317
+    "unit": "Pflanzen/m²"
+    "original":
+      "min": 317
+      "max": 317
+      "unit": "Pflanzen/m²"
+    "basis": null
+    "stage": "planting_out"
+    "system": "dwc"
+    "source": "kr_src_ciriello_2021"
+    "where": "Materials and Methods, Pflanzdichte"
+    "quote": "317"
+    "confidence": "high"
+    "comment": "Diskrete Versuchsdichte bei dichtem Schnittbasilikum; keine Empfehlung für große, dauerhaft beerntete\
+      \ Einzelpflanzen."
+"traits":
+  - "crop": "Anethum graveolens"
+    "trait": "recommended_variety"
+    "value": "Fernleaf; kompakter, langsam schossender Dill; Empfehlung des Buchs für Gefäße und Substrattürme,\
+      \ keine deutsche Sortenprüfung."
+    "source": "kr_src_resh_home_grower"
+    "quote": "Fernleaf"
+  - "crop": "Coriandrum sativum"
+    "trait": "recommended_variety"
+    "value": "Calypso und Santo; langsam schossend, im Buch für Gewächshaushydroponik empfohlen; keine deutsche\
+      \ Sortenprüfung."
+    "source": "kr_src_resh_home_grower"
+    "quote": "Calypso"
+  - "crop": "Ocimum basilicum"
+    "trait": "frost_sensitivity"
+    "value": "empfindlich; leichter Frost schädigt Pflanzen. Die genannte Wachstumsstockung unter kühlen Bedingungen\
+      \ ist kein gemessenes Kardinalminimum."
+    "source": "kr_src_lwg_basilikum"
+    "quote": "bereits leichter Frost schadet"
+  - "crop": "Ocimum basilicum"
+    "trait": "plant_out_rule"
+    "value": "Nach Ende der Nachtfrostgefahr auspflanzen."
+    "source": "kr_src_lwg_basilikum"
+    "quote": "wenn keine Nachtfröste mehr zu erwarten sind"
+  - "crop": "Ocimum basilicum"
+    "trait": "propagation"
+    "value": "Lichtkeimer; auch Stecklingsvermehrung möglich."
+    "source": "kr_src_lwg_basilikum"
+    "quote": "Lichtkeimer"
+  - "crop": "Melissa officinalis"
+    "trait": "growing_system_suitable"
+    "value": "Belüftetes Floßsystem in einer Gewächshausstudie erfolgreich eingesetzt; kein Nachweis für unbelüftetes\
+      \ Kratky."
+    "source": "kr_src_safaei_2024"
+    "quote": "floating culture system"
+  - "crop": "Melissa officinalis"
+    "trait": "frost_sensitivity"
+    "value": "frostfest im etablierten Freilandbestand; kein Beleg für frostfeste Wurzeln in Hydroponikbehältern."
+    "source": "kr_src_usu_lemon_balm"
+    "quote": "hardy perennial"
+  - "crop": "Mentha × piperita"
+    "trait": "frost_sensitivity"
+    "value": "frostfest im etablierten Freilandbestand; nicht auf exponierte Hydroponikwurzeln übertragen."
+    "source": "kr_src_usu_mint"
+    "quote": "very hardy"
+  - "crop": "Mentha × piperita"
+    "trait": "propagation"
+    "value": "Sortenecht durch Stecklinge oder Teilung; Sämlinge können abweichen."
+    "source": "kr_src_usu_mint"
+    "quote": "take cuttings"
+  - "crop": "Mentha spicata"
+    "trait": "frost_sensitivity"
+    "value": "frostfest im etablierten Freilandbestand; nicht auf exponierte Hydroponikwurzeln übertragen."
+    "source": "kr_src_usu_mint"
+    "quote": "very hardy"
+  - "crop": "Mentha spicata"
+    "trait": "propagation"
+    "value": "Sortenecht durch Stecklinge oder Teilung; Sämlinge können abweichen."
+    "source": "kr_src_usu_mint"
+    "quote": "take cuttings"
+  - "crop": "Origanum majorana"
+    "trait": "frost_sensitivity"
+    "value": "empfindlich; in Deutschland im Freiland üblicherweise einjährig kultiviert."
+    "source": "kr_src_kiepenkerl_majoran"
+    "quote": "Frostempfindlichkeit"
+  - "crop": "Origanum majorana"
+    "trait": "propagation"
+    "value": "Lichtkeimer; Stecklinge oder Teilung von überwinterten Pflanzen möglich."
+    "source": "kr_src_kiepenkerl_majoran"
+    "quote": "Lichtkeimer"
+  - "crop": "Allium schoenoprasum"
+    "trait": "life_cycle"
+    "value": "Mehrjährig."
+    "source": "kr_src_umn_chives"
+    "quote": "perennial"
+  - "crop": "Allium schoenoprasum"
+    "trait": "frost_sensitivity"
+    "value": "frostfest als etablierte Gartenstaude; keine Hydroponik-Wurzelgrenze belegt."
+    "source": "kr_src_umn_chives"
+    "quote": "cold hardiness"
+  - "crop": "Allium schoenoprasum"
+    "trait": "propagation"
+    "value": "Teilung etablierter Horste möglich."
+    "source": "kr_src_umn_chives"
+    "quote": "Divide established plants"
+  - "crop": "Anethum graveolens"
+    "trait": "support"
+    "value": "Ja, bei Innenkultur; hohe, lichtarm gewachsene Pflanzen stützen."
+    "source": "kr_src_umn_dill"
+    "quote": "Stake dill grown indoors"
+  - "crop": "Petroselinum crispum"
+    "trait": "life_cycle"
+    "value": "Zweijährig; Blatternte häufig als einjährige Kultur geführt."
+    "source": "kr_src_umn_parsley"
+    "quote": "biennial life cycle"
+  - "crop": "Mentha × piperita"
+    "trait": "propagation"
+    "value": "Ausschließlich vegetativ über bewurzelte Kopfstecklinge oder geteilte Stolonen; keine artspezifischen\
+      \ Keim-/Saatwerte angesetzt."
+    "source": "kr_src_lfl_pfefferminze_2001"
+    "quote": "generative Vermehrung"
+  - "crop": "Mentha × piperita"
+    "trait": "day_length_response"
+    "value": "Langtagspflanze; oberhalb der beschriebenen Tageslänge aufrechter Wuchs und Blüte, im Kurztag verstärkt\
+      \ Ausläufer. Quelle nennt über 14 Stunden; dies ist keine Beleuchtungsempfehlung."
+    "source": "kr_src_lfl_pfefferminze_2001"
+    "quote": "über 14"
+  - "crop": "Salvia rosmarinus"
+    "trait": "propagation"
+    "value": "Bevorzugt Kopfstecklinge in durchlässigem Bewurzelungssubstrat."
+    "source": "kr_src_wisconsin_rosemary"
+    "quote": "Cuttings"
+  - "crop": "Salvia rosmarinus"
+    "trait": "life_cycle"
+    "value": "Mehrjähriger, immergrüner Halbstrauch; ältere Literatur unter Rosmarinus officinalis."
+    "source": "kr_src_wisconsin_rosemary"
+    "quote": "perennial evergreen shrub"
+  - "crop": "Thymus vulgaris"
+    "trait": "frost_sensitivity"
+    "value": "frostfest im Freiland; Schutz von Wurzeln und Versorgung in Hydroponik gesondert erforderlich."
+    "source": "kr_src_ncsu_thyme"
+    "quote": "frost and drought-tolerant"
+  - "crop": "Thymus vulgaris"
+    "trait": "life_cycle"
+    "value": "Mehrjähriger, verholzender Halbstrauch."
+    "source": "kr_src_ncsu_thyme"
+    "quote": "evergreen perennial"
+"gaps":
+  - "crop": "Ocimum basilicum"
+    "quantities":
+      - "nutrient_N"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Allium schoenoprasum"
+    "quantities":
+      - "ec"
+      - "ph"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Anethum graveolens"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "productive_years"
+      - "plants_per_slot"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Coriandrum sativum"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_slot"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Melissa officinalis"
+    "quantities":
+      - "ec"
+      - "ph"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "vpd"
+      - "germination_days"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Mentha × piperita"
+    "quantities":
+      - "ec"
+      - "ph"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "germination_days"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Mentha spicata"
+    "quantities":
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Origanum majorana"
+    "quantities":
+      - "ec"
+      - "ph"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "dli"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Origanum vulgare"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Petroselinum crispum"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "vpd"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plants_per_slot"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Salvia officinalis"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "propagation_duration"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Salvia rosmarinus"
+    "quantities":
+      - "ec"
+      - "ph"
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "transplant_to_harvest"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "seeds_per_cell"
+      - "plant_height"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_field"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+  - "crop": "Thymus vulgaris"
+    "quantities":
+      - "nutrient_N"
+      - "nutrient_NO3_N"
+      - "nutrient_NH4_N"
+      - "nutrient_P"
+      - "nutrient_K"
+      - "nutrient_Ca"
+      - "nutrient_Mg"
+      - "nutrient_S"
+      - "nutrient_Fe"
+      - "nutrient_Mn"
+      - "nutrient_Zn"
+      - "nutrient_B"
+      - "nutrient_Cu"
+      - "nutrient_Mo"
+      - "ppfd"
+      - "photoperiod"
+      - "dark_period"
+      - "air_temperature_min_growth"
+      - "day_temperature_optimum"
+      - "night_temperature_optimum"
+      - "plant_out_night_min"
+      - "heat_stress_max"
+      - "germination_temperature_min"
+      - "germination_temperature_optimum"
+      - "root_zone_temperature_min"
+      - "root_zone_temperature_optimum"
+      - "root_zone_temperature_max"
+      - "humidity"
+      - "transplant_to_harvest"
+      - "harvest_begin_day"
+      - "harvest_duration"
+      - "total_growth_days"
+      - "regrowth_interval"
+      - "succession_interval"
+      - "productive_years"
+      - "plant_spacing"
+      - "plants_per_m2"
+      - "plants_per_slot"
+      - "yield_per_plant"
+      - "yield_per_area"
+      - "piece_weight"
+      - "harvest_months_greenhouse"
+      - "per_capita_consumption"
+"report": |
+  Umfang und Status: Ausschließlich die dreizehn vorhandenen Kulturen der Gruppe KRAEUTER. Keine neuen Kulturen aus Gruppe B. Alle Zahlen wurden in geöffneten Quelltexten gelesen; Tabellenzeilen, Abschnitte und Buchseiten stehen bei den Werten. Bewusst kurze, wörtliche Belegfragmente begrenzen den übernommenen Quellentext; die Fundstelle liefert den Kontext. Ein fehlender Wert bedeutet fehlenden belastbaren Beleg in diesem Lauf, nicht biologische Unmöglichkeit. Dies ist ein Recherchebestand mit erheblichen Lücken, kein vollständiger Satz sofort einsetzbarer Software-Sollwerte.
+
+  Schema und Grenzen: stage seedling umfasst auch vegetative Stecklingsanzucht. Substrat bezeichnet jeweils das tatsächlich genannte Material in comment, nicht automatisch Steinwolle oder Kokos. Reshs tower ist ein perlit-/substratgefüllter Topfturm, kein Nachweis für jeden handelsüblichen Wasserturm. DFT ist im aufgezählten Schema nicht vorgesehen und wird, als belüftete Tiefwassertechnik, unter dwc mit ausdrücklicher Erläuterung geführt. null bei system oder stage bedeutet nicht angegeben. Nur nach unten begrenzte Lichtangaben wurden nicht als geschlossene Intervalle ausgegeben. Samen/Zelle, Jahre und Monate sind semantisch nötige Einheiten der explizit angeforderten Größen, obwohl sie in der abschließenden Einheitenliste teilweise fehlen.
+
+  Sollwerte versus Versuch: Die EC- und pH-Werte aus Extensiontabellen sind allgemeine Empfehlungen; Versuchs-Sollwerte sind im Kommentar als solche bezeichnet. Der EC-Bereich von Currey et al. ist die Hülle diskreter Behandlungen und kein nachgewiesenes kontinuierliches Optimum. Bei täglich korrigierter Lösung wuchsen die untersuchten Arten in diesem Bereich, ohne dass höhere Konzentrationen zwangsläufig mehr Biomasse brachten. Für Schnittlauch, Majoran, Rosmarin und Pfefferminze fehlen kulturbezogene Hydroponik-EC-/pH-Empfehlungen. Bei Zitronenmelisse konnte die Nährlösungstabelle im verwendeten Volltext nicht zuverlässig ausgelesen werden; daraus wurden keine Rezeptzahlen übernommen. Der allgemeine Modified-Sonneveld-Kräutermix von Penn State wurde geöffnet, aber nicht ohne artspezifische Validierung auf alle Kulturen übertragen.
+
+  Nährstoffe und Umrechnungen: Das Basilikumrezept ist ausdrücklich der modifizierte Hoagland-Ansatz von Ciriello et al., kein behauptetes physiologisches Optimum. Die dort zusammen untersuchten Genovese-Sorten heißen Eleonora, Aroma 2 und Italiano Classico; die Rezeptwerte werden nur einmal mit variety null gespeichert. Nitrat und Ammonium sind als N-Masse, alle anderen Nährstoffe als Elementmasse angegeben. Umrechnung mM × g/mol = mg/L, µM × g/mol / 1000 = mg/L; verwendete Atomgewichte aus kr_src_nist_2024: N 14.007, P 30.974, K 39.098, Ca 40.078, Mg 24.305, S 32.06, Fe 55.845, Mn 54.938, Zn 65.38, B 10.81, Cu 63.546 und Mo 95.95. Die zusätzliche Dezimalstellenzahl ist ausschließlich Rechengenauigkeit. N gesamt wurde nicht als eigener Quellensollwert erfunden. Im Minzeversuch sind nur die konstanten N- und K-Sollwerte aufgenommen, keine experimentellen P-Behandlungen als Optimum. Wochen × 7, inch × 0.0254, ft × 0.3048 und cm / 100 wurden ohne Zwischenrundung umgerechnet. Nur die periodische Fahrenheitumrechnung bei Rosmarin ist ausdrücklich gerundet. Toleranzangaben um EC/pH sind als solche in comment erhalten; original speichert deren genannten Zentralwert.
+
+  Widersprüche und Übertragbarkeit: Für Basilikum differieren OSU, Johnny’s und das konkrete Floßrezept bei EC und pH. Alle bleiben getrennt; es wird kein Mittelwert gebildet. Petersilien-Keimzeiten unterscheiden sich zwischen Buch und Minnesota-Extension. Majoran wird von LWG ab Juli, vom Saatguthersteller ab Juni als erntbar geführt. Deutsche Freilandkalender sind keine Gewächshauskalender für Berlin. Givens beschreibt Biomassemaxima der getesteten DWC-Temperaturen, mit erheblicher Sorten- und Lufttemperaturabhängigkeit; seine Repository-Zusammenfassung ersetzt keinen vollständigen Temperatur-Kardinalversuch. Konstant gehaltene Tages-/Nachttemperaturen anderer Versuche wurden nicht fälschlich als Optimum eingetragen. Der als 24 °C beschriebene Stecklings-Heizungssollwert bei Kohler wurde deshalb nicht im Feld root_zone_temperature_optimum gespeichert. Der VPD-Datensatz betrifft ausschließlich die Kallusphase; er bleibt eine dokumentierte Versuchsbedingung.
+
+  Arten und Pflege: Pfefferminze ist als Mentha × piperita strikt von Mentha spicata getrennt. LfL nennt für Pfefferminze vegetative Vermehrung und Langtagverhalten; Saatgut-, Keimdauer- oder Minze-Sammelwerte wurden nicht übertragen. Kohlers Stecklingsdaten gelten für die genannten Sorten; Schnittintervalle bei Resh sind Arbeitsrhythmen und keine Garantie einer erntereifen Masse. Resh beschreibt für Majoran, Grüne Minze und Oregano wiederholtes Schneiden (jeweils belegte Datensätze). Wisconsin empfiehlt bei Rosmarin kleine Bedarfsschnitte und Zurückhaltung bei verholzten Trieben; NCSU empfiehlt bei Thymian Rückschnitt bei Vergeilung und Schonung des alten Holzes. Minnesota nennt für Schnittlauch Teilung bei alternden Horsten und Entfernen abgeblühter Stiele, für Petersilie Ernte äußerer Blattstiele. Dafür fehlen im erlaubten Schema separate Pflege-/Intervallfelder; es wurden keine erfundenen trait-Namen hinzugefügt. Bestäubung und Blütenbesucher wurden nicht als Voraussetzung der Blatternte verwechselt. Bestäubungsdaten zur Saatgutproduktion sind nicht belegt und werden nicht ergänzt.
+
+  Lücken: Die gaps-Liste nennt je Kultur jeden erlaubten quantity-Schlüssel ohne passenden Datensatz; Boden-pH zählt nicht als Beleg für Nährlösungs-pH. Ein vorhandener Schlüssel bedeutet noch keine vollständige Abdeckung aller Stadien, Systeme oder Sorten. Besonders fehlen artspezifische vollständige Nährstoff-Sollrezepte außer dem dokumentierten Basilikumansatz, Dunkelperioden, echte Kardinaltemperaturen, Frostgrenzen der Hydroponikwurzeln, repräsentative Saisonerträge je Pflanze oder geschützter Fläche, Stückgewichte, ganzjährige Berliner Gewächshaus-Erntefenster und deutscher Pro-Kopf-Verbrauch pro einzelner Kräuterart. Häufig fehlende trait-Belege zu Bestäubung, Rankhilfe und Tageslängenreaktion sind hier zusätzlich offengelegt, da gaps nur quantity-Schlüssel zulässt. Sortenempfehlungen für Deutschland im geschützten oder hydroponischen Anbau fehlen fast vollständig; die wenigen Buchhinweise sind ausdrücklich internationale Empfehlungen. Im Versuch verwendete Sorten werden nicht automatisch als empfohlene Sorten ausgegeben. Mehrjährigkeit ist nicht gleich wirtschaftlich produktive Jahre. Für echte Pfefferminze sind Keim-/Saatgrößen nicht anwendbar; sie stehen in gaps trotzdem als ohne Datensatz, weil das Schema keinen not_applicable-Status kennt.
+
+  Quellenzugang und Nutzungsrechte: Nur tatsächlich zugängliche Inhalte wurden verwendet. Gescheiterte Abrufe der MDPI- und ASHS-Verlagsvolltexte wurden nicht als gelesen ausgegeben; Currey wurde im geöffneten Autoren-PDF gelesen. Die frei lesbaren Inhalte sind nicht automatisch frei lizenziert; licence_note not stated ist keine Nutzungserlaubnis. Beim Buchauszug wurden S. 231–235 gezielt ausgewertet, kein Erscheinungsjahr aus dem Downloadpfad geraten. Givens wurde ausschließlich als Repository-Abstract verwendet. Hersteller-/Händlerquellen sind als solche gekennzeichnet. Alle Quellen-URLs wurden zum Abschluss erneut geöffnet; technische Abrufprobleme stehen gegebenenfalls in diesem Bericht.
+
+  Ergebnis der abschließenden URL-Prüfung: Alle Inhalte waren in diesem Lauf zunächst vollständig bzw. im jeweils benannten Abstract lesbar. Beim erneuten Direktaufruf lieferten der Purdue-Buchauszug sowie beide LfL-PDFs HTTP 404; Improve-Culinary-Herb-Yields HTTP 400; die Kohler-Masterarbeit einen Timeout; der institutionelle Minze-Volltext einen Weiterleitungsfehler auf bibliotecadigital.unipb.pt. Die gelesenen Fundstellen wurden beibehalten und diese spätere Erreichbarkeitsunsicherheit nicht verschwiegen. Es wird keine dauerhaft funktionierende Download-URL dieser sechs Quellen behauptet.

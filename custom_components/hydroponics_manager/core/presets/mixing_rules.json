@@ -1,0 +1,73 @@
+{
+  "schema_version": 1,
+  "registry_version": "offline-11",
+  "rules": [
+    {
+      "id": "tz_rule_separate_ca_phosphate",
+      "key": "ca_phosphate",
+      "kind": "separate_concentrates",
+      "text_de": "Calciumnitrat und Monokaliumphosphat nicht gemeinsam als hochkonzentrierte Stamml\u00f6sung ansetzen: Calcium in Tank A, Phosphat in Tank B; erst separat in viel Wasser verd\u00fcnnen.",
+      "applies_to": [
+        "calcium nitrate",
+        "monopotassium phosphate"
+      ],
+      "separate_first": [
+        "nutrient_ca"
+      ],
+      "separate_second": [
+        "nutrient_p"
+      ],
+      "second_anion": "phosphate",
+      "source": {
+        "id": "tz_src_cornell_lettuce_2013",
+        "title": "Cornell Controlled Environment Agriculture: Hydroponic Lettuce Handbook",
+        "publisher": "Cornell University, Controlled Environment Agriculture Program",
+        "year": 2013,
+        "url": "https://cea.cals.cornell.edu/files/2019/06/Cornell-CEA-Lettuce-Handbook-.pdf",
+        "licence_note": "\u00a9 Cornell University CEA Program 2013; weitere Nachnutzungsrechte not stated",
+        "accessed": "2026-11-04"
+      },
+      "where": "Appendix, Stock Solutions, STOCK A and STOCK B",
+      "quote": "Two stock solutions are prepared to prevent certain chemical reactions. These chemical reactions will cause some of the chemicals to form a precipitate and become inactive.",
+      "verification": {
+        "verdict": "verified",
+        "note": "Appendix 'Stock Solutions': Stock A has calcium nitrate (plus KNO3, NH4NO3, Fe-DTPA), Stock B has monopotassium phosphate (plus KNO3, K2SO4, MgSO4, micro salts); source says the two stocks 'will be added separately to RO water'. Quote in yaml is not verbatim: it joins two sentences and omits the word 'separate' ('Two separate stock solutions are prepared to prevent certain chemical reactions'), meaning unchanged. Source does not name Ca-phosphate as the reacting pair (says only 'certain chemical reactions'); the partition itself is as stated",
+        "checked_on": "2026-11-04"
+      }
+    },
+    {
+      "id": "tz_rule_separate_ca_sulfate",
+      "key": "ca_sulfate",
+      "kind": "separate_concentrates",
+      "text_de": "Calciumnitrat und Magnesiumsulfat/Kaliumsulfat nicht zusammen im selben D\u00fcnger-Konzentrat lagern: Calcium in A, Sulfate in B; Verd\u00fcnnung in der N\u00e4hrl\u00f6sung vor dem Zusammenf\u00fchren.",
+      "applies_to": [
+        "calcium nitrate",
+        "magnesium sulfate",
+        "potassium sulfate"
+      ],
+      "separate_first": [
+        "nutrient_ca"
+      ],
+      "separate_second": [
+        "nutrient_s"
+      ],
+      "second_anion": "sulfate",
+      "source": {
+        "id": "tz_src_cornell_lettuce_2013",
+        "title": "Cornell Controlled Environment Agriculture: Hydroponic Lettuce Handbook",
+        "publisher": "Cornell University, Controlled Environment Agriculture Program",
+        "year": 2013,
+        "url": "https://cea.cals.cornell.edu/files/2019/06/Cornell-CEA-Lettuce-Handbook-.pdf",
+        "licence_note": "\u00a9 Cornell University CEA Program 2013; weitere Nachnutzungsrechte not stated",
+        "accessed": "2026-11-04"
+      },
+      "where": "Appendix, Stock Solutions, STOCK A and STOCK B",
+      "quote": "The precipitates will not form if mixed one after another with a large volume of RO water.",
+      "verification": {
+        "verdict": "verified",
+        "note": "quote verbatim ('The precipitates will not form if mixed one after another with a large volume of RO water.'); Appendix 'Stock Solutions': Stock A has calcium nitrate, Stock B has potassium sulfate and magnesium sulfate (and sulfate micro salts); source does not name the reacting pair, only 'certain chemical reactions' forming precipitates",
+        "checked_on": "2026-11-04"
+      }
+    }
+  ]
+}

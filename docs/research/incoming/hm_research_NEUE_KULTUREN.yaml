@@ -1,0 +1,3139 @@
+schema: hm_research_v1
+group: NEUE_KULTUREN
+generated_on: "2026-11-03"
+sources:
+  - id: "nk_src_osu_2017"
+    title: "Electrical Conductivity and pH Guide for Hydroponics, HLA-6722"
+    publisher: "Oklahoma State University Extension"
+    year: 2017
+    kind: "extension"
+    url: "https://extension.okstate.edu/fact-sheets/electrical-conductivity-and-ph-guide-for-hydroponics"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_nsw_2011"
+    title: "Leafy Asian vegetables and their nutrition in hydroponics"
+    publisher: "Industry & Investment NSW; Sophie Parks und Carly Murray"
+    year: 2011
+    kind: "government"
+    url: "https://www.dpi.nsw.gov.au/__data/assets/pdf_file/0007/385576/Leafy-Asian-veg-final-Low-Res.pdf"
+    paywall: false
+    licence_note: "© State of New South Wales 2011; unveränderte persönliche bzw. organisationsinterne nichtkommerzielle Nutzung gestattet; weitere Bearbeitung und Veröffentlichung genehmigungspflichtig laut Impressum."
+    accessed: "2026-11-03"
+  - id: "nk_src_usu_microgreens_2025"
+    title: "Grow Your Own Microgreens"
+    publisher: "Utah State University Extension; Stephen Beck"
+    year: 2025
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/grow-your-own-microgreens"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_fao_2013"
+    title: "Good Agricultural Practices for greenhouse vegetable crops: Principles for Mediterranean climate areas, Paper 217"
+    publisher: "FAO; Kapitel 12 von D. Savvas, G. Gianquinto, Y. Tuzel und N. Gruda"
+    year: 2013
+    kind: "government"
+    url: "https://www.fao.org/4/i3284e/i3284e.pdf"
+    paywall: false
+    licence_note: "© FAO 2013; nichtkommerzielle Nutzung mit Quellenangabe erlaubt; Anpassungen und kommerzielle Rechte nach Impressum gesondert anzufragen."
+    accessed: "2026-11-03"
+  - id: "nk_src_vce_nft_2023"
+    title: "Hydroponic Production of Edible Crops: Nutrient Film Technique (NFT) Systems, SPES-463NP"
+    publisher: "Virginia Cooperative Extension"
+    year: 2023
+    kind: "extension"
+    url: "https://ext.vt.edu/content/pubs_ext_vt_edu/en/SPES/spes-463/spes-463.html"
+    paywall: false
+    licence_note: "Öffentliche Nutzung, Nachdruck und Zitat bei Nennung von Autoren, VCE, Virginia Tech und Virginia State University laut Seitenfuß gestattet."
+    accessed: "2026-11-03"
+  - id: "nk_src_walters_lopez_2021"
+    title: "Modeling growth and development of hydroponically grown dill, parsley, and watercress in response to photosynthetic daily light integral and mean daily temperature"
+    publisher: "PLOS ONE; Walters und Lopez"
+    year: 2021
+    kind: "peer_reviewed"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7993832/"
+    paywall: false
+    licence_note: "Creative Commons Attribution License; Autoren und Originalquelle nennen."
+    accessed: "2026-11-03"
+  - id: "nk_src_phong_watercress_2019"
+    title: "Optimizing Plant Spacing and Harvest Time for Yield and Glucosinolate Accumulation in Watercress (Nasturtium officinale L.) Grown in a Hydroponic System"
+    publisher: "Horticultural Science and Technology; Phong et al."
+    year: 2019
+    kind: "peer_reviewed"
+    url: "https://www.hst-j.org/articles/xml/Rm0o/"
+    paywall: false
+    licence_note: "Creative Commons Attribution Non-Commercial License laut Artikel; Versionsnummer dort nicht genannt."
+    accessed: "2026-11-03"
+  - id: "nk_src_kratky_watercress_2015"
+    title: "Growing Direct-Seeded Watercress by Two Non-Circulating Hydroponic Methods, VC-7"
+    publisher: "University of Hawaii at Manoa, CTAHR; B. A. Kratky"
+    year: 2015
+    kind: "university"
+    url: "https://www.ctahr.hawaii.edu/oc/freepubs/pdf/vc-7.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_usu_kohlrabi_2020"
+    title: "How to Grow Kohlrabi in Your Garden"
+    publisher: "Utah State University Extension; Dan Drost und Michael Johnson"
+    year: 2020
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/kohlrabi-in-the-garden"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_usu_celery"
+    title: "How to Grow Celery in Your Garden"
+    publisher: "Utah State University Extension"
+    year: null
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/celery-in-the-garden"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_usu_peas"
+    title: "How to Grow Peas in Your Garden"
+    publisher: "Utah State University Extension"
+    year: null
+    kind: "extension"
+    url: "https://extension.usu.edu/yardandgarden/research/peas-in-the-garden"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_msu_peas"
+    title: "How to grow peas"
+    publisher: "Michigan State University Extension"
+    year: null
+    kind: "extension"
+    url: "https://www.canr.msu.edu/uploads/resources/pdfs/peas2011.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_prosea_chervil"
+    title: "Anthriscus cerefolium (PROSEA), Online-Fachmonographie"
+    publisher: "PROSEA / Pl@ntUse"
+    year: null
+    kind: "book"
+    url: "https://plantuse.plantnet.org/en/Anthriscus_cerefolium_(PROSEA)"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_dlr_zucchini"
+    title: "Zucchini (Cucurbita pepo L.) – Kürbisgewächs"
+    publisher: "DLR Rheinpfalz, Gartenakademie Rheinland-Pfalz"
+    year: null
+    kind: "government"
+    url: "https://www.gartenakademie.rlp.de/Internet/global/Themen.nsf/%28Web_P_GA_XP_Kat_UKat%29/0D3DAA71DEFE80FCC12576E2004F48F8/%24FILE/Zucchin.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_physalis_phenology_2021"
+    title: "Phenology of four varieties of uchuva (Physalis peruviana L.) in greenhouse and hydroponics for commercial production in Mexico"
+    publisher: "Agro Productividad; Orozco-Balbuena et al."
+    year: 2021
+    kind: "peer_reviewed"
+    url: "https://revista-agroproductividad.org/index.php/agroproductividad/en/article/view/1747"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_aelf_physalis"
+    title: "Nischenprodukte: Physalis"
+    publisher: "Amt für Ernährung, Landwirtschaft und Forsten Abensberg-Landshut"
+    year: null
+    kind: "government"
+    url: "https://aelf-al.bayern.de/gartenbau/erzeugung/273338/index.php"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_mizuna_light_2021"
+    title: "Canopy Size and Light Use Efficiency Explain Growth Differences between Lettuce and Mizuna in Vertical Farms"
+    publisher: "Plants; Originalartikel in PMC"
+    year: 2021
+    kind: "peer_reviewed"
+    url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC8067451/"
+    paywall: false
+    licence_note: "Creative Commons Attribution License laut PMC-Artikel."
+    accessed: "2026-11-03"
+  - id: "nk_src_lwg_ginger_2025"
+    title: "Optimierung des Anbaues von Ingwer im hydroponischen Anbau"
+    publisher: "LWG Bayern, Versuchsbetrieb Gemüsebau Bamberg; Martin Schulz und Wolfgang Hollmach"
+    year: 2025
+    kind: "government"
+    url: "https://lwg.bayern.de/mam/cms06/gartenbau/dateien/ingwer_in_deep-water-culture_2025.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_hortipendium_kohlrabi"
+    title: "Kohlrabi Erwerbsanbau, Seitenfassung oldid 89332"
+    publisher: "Hortipendium; Autoren aus DLR Rheinpfalz, LWK NRW und weiteren Beratungsstellen"
+    year: null
+    kind: "extension"
+    url: "https://hortipendium.de/Kohlrabi_im_Erwerbsanbau"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_bzfe_endive"
+    title: "Salate: Vom Einkauf in die Küche, Abschnitt Endivie und Frisée"
+    publisher: "Bundeszentrum für Ernährung / BLE"
+    year: null
+    kind: "government"
+    url: "https://www.bzfe.de/kueche-und-alltag/vom-acker-bis-zum-teller/salate/salate-vom-einkauf-in-die-kueche"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_rodriguez_melon_2006"
+    title: "Soilless Media and Containers for Greenhouse Production of 'Galia' Type Muskmelon, HortScience 41(5):1200–1205"
+    publisher: "American Society for Horticultural Science; Rodriguez et al."
+    year: 2006
+    kind: "peer_reviewed"
+    url: "https://journals.ashs.org/downloadpdf/journals/hortsci/41/5/article-p1200.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_umass_endive"
+    title: "Lettuce, Endive, and Escarole, New England Vegetable Management Guide"
+    publisher: "UMass Amherst und New England Cooperative Extension"
+    year: null
+    kind: "extension"
+    url: "https://nevegetable.org/crops/lettuce-endive-and-escarole"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_lvg_melon_2024"
+    title: "Melonen in Substratkultur – Demonstrationsversuch"
+    publisher: "LVG Heidelberg; Regin Kolell, Thorsten Bornwaßer, Heike Sauer"
+    year: 2024
+    kind: "government"
+    url: "https://lvg.landwirtschaft-bw.de/site/pbs-bw-rebrush2024/get/documents_E2041974186/MLR.LEL/PB5Documents/lvg/Versuchswesen/Gemuesebau/Versuchsberichte/2024_Melone_13092024_end%20.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_lvg_endive_2017"
+    title: "Eignung verschiedener Endivien-Sorten für den ökologischen Anbau im frostfreien Folienhaus im Herbst/Winter"
+    publisher: "LVG Heidelberg; Natalie Becker und Heike Sauer"
+    year: 2017
+    kind: "government"
+    url: "https://lvg.landwirtschaft-bw.de/site/pbs-bw-rebrush2024/get/documents_E-1573878653/MLR.LEL/PB5Documents/lvg/Versuchswesen/Gemuesebau/Versuchsberichte/2016_Versuchsbericht_Endivie.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_lvg_chervil_2013"
+    title: "Neigung zur Blütenbildung von Kerbel in Topfkultur"
+    publisher: "LVG Heidelberg; Miriam Becker und Heike Sauer"
+    year: 2013
+    kind: "government"
+    url: "https://lvg.landwirtschaft-bw.de/site/pbs-bw-rebrush2024/get/documents_E-536349763/MLR.LEL/PB5Documents/lvg/Versuchswesen/Gemuesebau/Versuchsberichte/2013_Kerbelsorten%20Topf.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+  - id: "nk_src_lvg_asia_2014"
+    title: "Asia- und Babyleafsalate für den Anbau im kalten Folienhaus"
+    publisher: "LVG Heidelberg; Miriam Becker und Heike Sauer"
+    year: 2014
+    kind: "government"
+    url: "https://lvg.landwirtschaft-bw.de/site/pbs-bw-rebrush2024/get/documents_E535890847/MLR.LEL/PB5Documents/lvg/Versuchswesen/Gemuesebau/Versuchsberichte/2014_Versuchsbericht%20Asiasalate.pdf"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-03"
+crops:
+  - scientific: "Cucurbita pepo"
+    de: "Zucchini"
+    new: true
+    why_suitable: "Substrathydroponik ist belegt; im kleinen Haus bevorzugt eine parthenokarpe Sorte und einen eigenen ausreichend großen Kulturplatz vorsehen."
+  - scientific: "Cucumis melo"
+    de: "Zuckermelone"
+    new: true
+    why_suitable: "Deutsche Steinwollversuche belegen die geschützte Substratkultur; als aufgeleitete Sommerkultur mit guter Belichtung und Bestäubung einplanen."
+  - scientific: "Pisum sativum"
+    de: "Erbse / Zuckerschote"
+    new: true
+    why_suitable: "Als junge Erbsentriebe auf Hydroponikmatten direkt belegt; Hülsenproduktion ist eine gesonderte, hier nur mit Freilanddaten beschriebene Option."
+  - scientific: "Brassica oleracea var. gongylodes"
+    de: "Kohlrabi"
+    new: true
+    why_suitable: "Die FAO beschreibt erfolgreiche erdelose Kultur einschließlich flacher Wassersysteme; als kompakte Ergänzung zur Frühjahrskultur geeignet."
+  - scientific: "Brassica rapa var. nipposinica"
+    de: "Mizuna"
+    new: true
+    why_suitable: "Für Hydroponik und geschützten Blattanbau belegt; kann als Babyleaf geerntet werden und ergänzt die vorhandenen Salatkulturen."
+  - scientific: "Brassica rapa subsp. narinosa"
+    de: "Tatsoi"
+    new: true
+    why_suitable: "Direkte NFT-Versuche liegen vor; der deutsche geschützte Winteranbau bietet zusätzlich Anhaltspunkte zur Sortenwahl."
+  - scientific: "Cichorium endivia"
+    de: "Endivie / Frisée / Eskariol"
+    new: true
+    why_suitable: "NFT und Floßkultur sind fachlich beschrieben; deutsche Versuche belegen außerdem die geschützte Herbst- und Winterkultur."
+  - scientific: "Apium graveolens var. dulce"
+    de: "Stangensellerie"
+    new: true
+    why_suitable: "In einer universitären Hydroponik-Kulturtabelle aufgeführt und damit eine Ergänzung zum Blattgemüse; benötigt einen eigenen länger belegten Platz."
+  - scientific: "Anthriscus cerefolium"
+    de: "Kerbel"
+    new: true
+    why_suitable: "Die Fachmonographie beschreibt hydroponische Gewächshausproduktion; deutsche Topfversuche ermöglichen eine Auswahl weniger blühfreudiger Herkünfte."
+  - scientific: "Nasturtium officinale"
+    de: "Brunnenkresse"
+    new: true
+    why_suitable: "Direkt belegt für belüftete Tiefwasserkultur und nicht zirkulierende Kratky-Systeme, einschließlich Nachschnitt."
+  - scientific: "Physalis peruviana"
+    de: "Andenbeere / Physalis"
+    new: true
+    why_suitable: "Gewächshaus-Hydroponik ist in Primärversuchen belegt; als anspruchsvollere Sommeroption mit ausreichend Platz und langer Kulturzeit einplanen."
+  - scientific: "Brassica oleracea var. italica"
+    de: "Brokkoli, vorrangig Microgreens"
+    new: true
+    why_suitable: "Als Microgreen auf Kokos oder Hydroponikmatte beschrieben; ausgewachsene Köpfe sind eine getrennte, deutlich platzintensivere Nutzung."
+  - scientific: "Helianthus annuus"
+    de: "Sonnenblume, Microgreens"
+    new: true
+    why_suitable: "Die Nutzung als Microgreen auf Kokos oder Hydroponikmatte ist ausdrücklich beschrieben und ergänzt die schnelle Junggrünproduktion."
+  - scientific: "Zingiber officinale"
+    de: "Ingwer"
+    new: true
+    why_suitable: "Deutsche Versuche belegen DWC mit Substratkisten; geeignet als wärmebedürftige Langzeitkultur bei bewusster Belegung der Grundfläche."
+  - scientific: "Ipomoea aquatica"
+    de: "Wasserspinat / Kang Kong"
+    new: true
+    why_suitable: "Eine direkte Kratky-Fallstudie belegt Ernte und Nachschnitt; als wärmebedürftige Spezialkultur in einem separaten Behälter geeignet."
+values:
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "ec"
+    min: 1.8
+    max: 2.4
+    unit: "mS/cm"
+    original: {min: 1.8, max: 2.4, unit: "mS/cm"}
+    basis: "unknown"
+    stage: null
+    system: null
+    source: "nk_src_osu_2017"
+    where: "Table 2; Zeile Courgettes"
+    quote: "1.8 to 2.4"
+    confidence: "medium"
+    comment: "Allgemeine Kulturangabe; nicht für Microgreens validiert."
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6
+    unit: "pH"
+    original: {min: 6, max: 6, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "nk_src_osu_2017"
+    where: "Table 2; Zeile Courgettes"
+    quote: "6"
+    confidence: "medium"
+    comment: null
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "ec"
+    min: 1.8
+    max: 2.4
+    unit: "mS/cm"
+    original: {min: 1.8, max: 2.4, unit: "mS/cm"}
+    basis: "unknown"
+    stage: null
+    system: null
+    source: "nk_src_osu_2017"
+    where: "Table 2; Zeile Celery"
+    quote: "1.8 to 2.4"
+    confidence: "medium"
+    comment: "Allgemeine Kulturangabe; nicht für Microgreens validiert."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "ph"
+    min: 6.5
+    max: 6.5
+    unit: "pH"
+    original: {min: 6.5, max: 6.5, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "nk_src_osu_2017"
+    where: "Table 2; Zeile Celery"
+    quote: "6.5"
+    confidence: "medium"
+    comment: null
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "ec"
+    min: 2.8
+    max: 3.5
+    unit: "mS/cm"
+    original: {min: 2.8, max: 3.5, unit: "mS/cm"}
+    basis: "unknown"
+    stage: null
+    system: null
+    source: "nk_src_osu_2017"
+    where: "Table 2; Zeile Broccoli"
+    quote: "2.8 to 3.5"
+    confidence: "medium"
+    comment: "Allgemeine Kulturangabe; nicht für Microgreens validiert."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "ph"
+    min: 6.0
+    max: 6.8
+    unit: "pH"
+    original: {min: 6.0, max: 6.8, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "nk_src_osu_2017"
+    where: "Table 2; Zeile Broccoli"
+    quote: "6.0 to 6.8"
+    confidence: "medium"
+    comment: null
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "germination_temperature_min"
+    min: 18
+    max: 18
+    unit: "°C"
+    original: {min: 18, max: 18, unit: "°C"}
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "nk_src_dlr_zucchini"
+    where: "S. 1; Keimtemperatur"
+    quote: "18°"
+    confidence: "high"
+    comment: null
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 25
+    max: 25
+    unit: "°C"
+    original: {min: 25, max: 25, unit: "°C"}
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "nk_src_dlr_zucchini"
+    where: "S. 1; Keimtemperatur"
+    quote: "25°C"
+    confidence: "high"
+    comment: null
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.8
+    max: 0.8
+    unit: "m"
+    original: {min: 0.8, max: 0.8, unit: "m"}
+    basis: null
+    stage: "planting_out"
+    system: "soil"
+    source: "nk_src_dlr_zucchini"
+    where: "S. 1; Pflanzabstand"
+    quote: "0,80X1,00m"
+    confidence: "high"
+    comment: "Abstand in einer Richtung; zweite Richtung 1,00 m; keine Turmempfehlung."
+  - crop: "Cucurbita pepo"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 1.25
+    max: 1.25
+    unit: "Pflanzen/m²"
+    original: {min: 0.8, max: 1.0, unit: "m × m"}
+    basis: null
+    stage: "whole_crop"
+    system: "soil"
+    source: "nk_src_dlr_zucchini"
+    where: "S. 1; Pflanzabstand"
+    quote: "0,80X1,00m"
+    confidence: "medium"
+    comment: "Berechnet als 1/(0,80 × 1,00); Beetfläche ohne Wege."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_N"
+    min: 200
+    max: 200
+    unit: "mg/L"
+    original: {min: 200, max: 200, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/N"
+    quote: "200"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_P"
+    min: 50
+    max: 50
+    unit: "mg/L"
+    original: {min: 50, max: 50, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/P"
+    quote: "50"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_K"
+    min: 165
+    max: 165
+    unit: "mg/L"
+    original: {min: 165, max: 165, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/K"
+    quote: "165"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Ca"
+    min: 152
+    max: 152
+    unit: "mg/L"
+    original: {min: 152, max: 152, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Ca"
+    quote: "152"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Mg"
+    min: 40
+    max: 40
+    unit: "mg/L"
+    original: {min: 40, max: 40, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Mg"
+    quote: "40"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_S"
+    min: 65
+    max: 65
+    unit: "mg/L"
+    original: {min: 65, max: 65, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/S"
+    quote: "65"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Fe"
+    min: 2.8
+    max: 2.8
+    unit: "mg/L"
+    original: {min: 2.8, max: 2.8, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Fe"
+    quote: "2.8"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Mn"
+    min: 0.8
+    max: 0.8
+    unit: "mg/L"
+    original: {min: 0.8, max: 0.8, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Mn"
+    quote: "0.8"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Zn"
+    min: 0.3
+    max: 0.3
+    unit: "mg/L"
+    original: {min: 0.3, max: 0.3, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Zn"
+    quote: "0.3"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_B"
+    min: 0.7
+    max: 0.7
+    unit: "mg/L"
+    original: {min: 0.7, max: 0.7, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/B"
+    quote: "0.7"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Cu"
+    min: 0.2
+    max: 0.2
+    unit: "mg/L"
+    original: {min: 0.2, max: 0.2, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Cu"
+    quote: "0.2"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_Mo"
+    min: 0.06
+    max: 0.06
+    unit: "mg/L"
+    original: {min: 0.06, max: 0.06, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/Phase3/Mo"
+    quote: "0.06"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtphase."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_N"
+    min: 120
+    max: 120
+    unit: "mg/L"
+    original: {min: 120, max: 120, unit: "mg/L"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/N/Fußnote"
+    quote: "120"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Etablierung nach Umpflanzen."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_N"
+    min: 160
+    max: 160
+    unit: "mg/L"
+    original: {min: 160, max: 160, unit: "mg/L"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/N/Fußnote"
+    quote: "160"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Vegetativ bis Blütenbeginn."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "nutrient_N"
+    min: 170
+    max: 170
+    unit: "mg/L"
+    original: {min: 170, max: 170, unit: "mg/L"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S.1202/T1/N/Fußnote"
+    quote: "170"
+    confidence: "high"
+    comment: "Rezept Rodriguez; Fruchtreife bis Kulturende."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 28
+    max: 28
+    unit: "°C"
+    original: {min: 28, max: 28, unit: "°C"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S. 1201; Jungpflanzenanzucht"
+    quote: "28"
+    confidence: "high"
+    comment: "Für optimale Jungpflanzenentwicklung eingesetztes Protokoll."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 22
+    max: 22
+    unit: "°C"
+    original: {min: 22, max: 22, unit: "°C"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S. 1201; Jungpflanzenanzucht"
+    quote: "22"
+    confidence: "high"
+    comment: null
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.3
+    max: 0.3
+    unit: "m"
+    original: {min: 0.3, max: 0.3, unit: "m"}
+    basis: null
+    stage: "planting_out"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S. 1201; Materials and Methods"
+    quote: "0.30"
+    confidence: "high"
+    comment: "In der Reihe; Reihenabstand in Quelle separat angegeben."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 84
+    max: 84
+    unit: "Tage"
+    original: {min: 12, max: 12, unit: "Wochen"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S. 1202; Erntebeginn"
+    quote: "12 weeks"
+    confidence: "medium"
+    comment: "12 × 7; Versuchsernte, kein allgemeiner Berlin-Termin."
+  - crop: "Cucumis melo"
+    variety: "Gal-152"
+    quantity: "yield_per_area"
+    min: 25.5
+    max: 25.5
+    unit: "kg/m²"
+    original: {min: 25.5, max: 25.5, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_rodriguez_melon_2006"
+    where: "S. 1200 Abstract und S. 1202; Frühjahr 2001"
+    quote: "25.5"
+    confidence: "high"
+    comment: "Florida; beobachteter Versuchsertrag."
+  - crop: "Cucumis melo"
+    variety: "Albizu F1"
+    quantity: "piece_weight"
+    min: 1.101
+    max: 1.101
+    unit: "kg"
+    original: {min: 1101, max: 1101, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2, Tabelle 1; Albizu F1"
+    quote: "1101"
+    confidence: "medium"
+    comment: "Deutscher Steinwollversuch; g durch 1000; beobachteter Marktertrag."
+  - crop: "Cucumis melo"
+    variety: "Albizu F1"
+    quantity: "yield_per_plant"
+    min: 10.899
+    max: 10.899
+    unit: "kg"
+    original: {min: 10899, max: 10899, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2, Tabelle 1; Albizu F1"
+    quote: "10899"
+    confidence: "medium"
+    comment: "Deutscher Steinwollversuch; g durch 1000; beobachteter Marktertrag."
+  - crop: "Cucumis melo"
+    variety: "Albizu F1"
+    quantity: "yield_per_area"
+    min: 16.999
+    max: 16.999
+    unit: "kg/m²"
+    original: {min: 16999, max: 16999, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2, Tabelle 1; Albizu F1"
+    quote: "16999"
+    confidence: "medium"
+    comment: "Deutscher Steinwollversuch; g durch 1000; beobachteter Marktertrag."
+  - crop: "Cucumis melo"
+    variety: "Impero F1"
+    quantity: "piece_weight"
+    min: 0.905
+    max: 0.905
+    unit: "kg"
+    original: {min: 905, max: 905, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2, Tabelle 1; Impero F1"
+    quote: "905"
+    confidence: "medium"
+    comment: "Deutscher Steinwollversuch; g durch 1000; beobachteter Marktertrag."
+  - crop: "Cucumis melo"
+    variety: "Impero F1"
+    quantity: "yield_per_plant"
+    min: 5.883
+    max: 5.883
+    unit: "kg"
+    original: {min: 5883, max: 5883, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2, Tabelle 1; Impero F1"
+    quote: "5883"
+    confidence: "medium"
+    comment: "Deutscher Steinwollversuch; g durch 1000; beobachteter Marktertrag."
+  - crop: "Cucumis melo"
+    variety: "Impero F1"
+    quantity: "yield_per_area"
+    min: 9.186
+    max: 9.186
+    unit: "kg/m²"
+    original: {min: 9186, max: 9186, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2, Tabelle 1; Impero F1"
+    quote: "9186"
+    confidence: "medium"
+    comment: "Deutscher Steinwollversuch; g durch 1000; beobachteter Marktertrag."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 1.56
+    max: 1.56
+    unit: "Pflanzen/m²"
+    original: {min: 1.56, max: 1.56, unit: "Pflanzen/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 2; Pflanzung"
+    quote: "1,56"
+    confidence: "high"
+    comment: "Zweitriebiger Steinwollanbau."
+  - crop: "Cucumis melo"
+    variety: "Albizu F1"
+    quantity: "transplant_to_harvest"
+    min: 70
+    max: 70
+    unit: "Tage"
+    original: {min: 10, max: 10, unit: "Wochen"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 1; Ergebnisse im Detail"
+    quote: "10 Wochen"
+    confidence: "medium"
+    comment: "10 × 7; Pflanzwoche bis erste Ernte."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 7
+    max: 9
+    unit: "Monate"
+    original: {min: "Ende Juli", max: "September", unit: "Monate"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 1; Versuchshintergrund"
+    quote: "Ende Juli bis September"
+    confidence: "medium"
+    comment: "Saisonbeschreibung der Quelle; kein Berliner Terminkalender."
+  - crop: "Cucumis melo"
+    variety: null
+    quantity: "harvest_months_greenhouse"
+    min: 5
+    max: 8
+    unit: "Monate"
+    original: {min: "Ende Mai", max: "Mitte August", unit: "Monate"}
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "nk_src_lvg_melon_2024"
+    where: "S. 1; Ergebnisse im Detail"
+    quote: "Ende Mai"
+    confidence: "medium"
+    comment: "Versuch: Beginn Ende Mai, Ende Mitte August; beheizte Steinwollkultur, nicht ganzjähriger Saisonstandard."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "germination_days"
+    min: 7
+    max: 10
+    unit: "Tage"
+    original: {min: 7, max: 10, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "nk_src_usu_peas"
+    where: "Plants"
+    quote: "7-10 days"
+    confidence: "high"
+    comment: "Auflaufen bei den in Quelle genannten kühlen Bodentemperaturen."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "heat_stress_max"
+    min: 26.666667
+    max: 26.666667
+    unit: "°C"
+    original: {min: 80, max: 80, unit: "°F"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_usu_peas"
+    where: "Plants"
+    quote: "80ºF"
+    confidence: "medium"
+    comment: "Leistungsabnahme oberhalb dieses Wertes; °F-Umrechnung auf sechs Nachkommastellen gerundet; keine absolute Letalgrenze."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 60
+    max: 70
+    unit: "Tage"
+    original: {min: 60, max: 70, unit: "Tage"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_usu_peas"
+    where: "Planting and Spacing"
+    quote: "60-70 days"
+    confidence: "medium"
+    comment: "Reife ab Direktsaat; sortenabhängig."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "succession_interval"
+    min: 14
+    max: 21
+    unit: "Tage"
+    original: {min: 14, max: 21, unit: "Tage"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_usu_peas"
+    where: "Planting and Spacing"
+    quote: "14-21 days"
+    confidence: "high"
+    comment: "Für Garten- und Trockenerbsen; nicht pauschal für alle Zuckererbsentypen."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "harvest_duration"
+    min: 21
+    max: 28
+    unit: "Tage"
+    original: {min: 3, max: 4, unit: "Wochen"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_usu_peas"
+    where: "Harvest and Storage"
+    quote: "3-4 weeks"
+    confidence: "medium"
+    comment: "Snap peas; 3–4 × 7."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "germination_temperature_min"
+    min: 4.444444
+    max: 4.444444
+    unit: "°C"
+    original: {min: 40, max: 40, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "nk_src_msu_peas"
+    where: "S. 1; Seed facts"
+    quote: "40°F"
+    confidence: "medium"
+    comment: "Untere Grenze des angegebenen Keimbereiches, kein experimentell bestimmtes absolutes Minimum; auf sechs Nachkommastellen gerundet."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "germination_days"
+    min: 6
+    max: 17
+    unit: "Tage"
+    original: {min: 6, max: 17, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "field"
+    source: "nk_src_msu_peas"
+    where: "S. 1; Seed facts"
+    quote: "6 to 17 days"
+    confidence: "high"
+    comment: null
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 50
+    max: 70
+    unit: "Tage"
+    original: {min: 50, max: 70, unit: "Tage"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_msu_peas"
+    where: "S. 1; Planning facts"
+    quote: "50 to 70 days"
+    confidence: "medium"
+    comment: "Ab Direktsaat; unterschiedliche Sorten gegenüber USU."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "succession_interval"
+    min: 14
+    max: 28
+    unit: "Tage"
+    original: {min: 2, max: 4, unit: "Wochen"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_msu_peas"
+    where: "S. 1; Planning facts"
+    quote: "2 to 4 weeks"
+    confidence: "medium"
+    comment: "2–4 × 7."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "ec"
+    min: 1.3
+    max: 1.3
+    unit: "mS/cm"
+    original: {min: 1.3, max: 1.3, unit: "dS/m"}
+    basis: "unknown"
+    stage: null
+    system: null
+    source: "nk_src_fao_2013"
+    where: "Kapitel 12, Other edible crops; Absatz nach Lettuce"
+    quote: "1.3"
+    confidence: "medium"
+    comment: "Ungefährer Literatur-Richtwert; 1 dS/m = 1 mS/cm; keine Stadiumsangabe."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "propagation_duration"
+    min: 35
+    max: 42
+    unit: "Tage"
+    original: {min: 5, max: 6, unit: "Wochen"}
+    basis: null
+    stage: "seedling"
+    system: "soil"
+    source: "nk_src_usu_kohlrabi_2020"
+    where: "Plants"
+    quote: "5-6 weeks"
+    confidence: "medium"
+    comment: "5–6 × 7; bis pflanzfähige Jungpflanze."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 18
+    max: 20
+    unit: "°C"
+    original: {min: 18, max: 20, unit: "°C"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Pflanzenanzucht; Empfehlung"
+    quote: "18-20°C"
+    confidence: "medium"
+    comment: null
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_days"
+    min: 5
+    max: 5
+    unit: "Tage"
+    original: {min: 5, max: 5, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Saatgut und Keimung; Tabelle; bei 20°C"
+    quote: "05 Tage"
+    confidence: "medium"
+    comment: "Tabellenangabe; widerspricht Fließtext derselben Seite."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_days"
+    min: 6
+    max: 6
+    unit: "Tage"
+    original: {min: 6, max: 6, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Pflanzenanzucht; Fließtext; bei 20°C"
+    quote: "6 Tage"
+    confidence: "medium"
+    comment: "Ungefährangabe; Tabelle nennt fünf Tage."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_days"
+    min: 20
+    max: 20
+    unit: "Tage"
+    original: {min: 20, max: 20, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Pflanzenanzucht; bei 10°C"
+    quote: "20 Tage"
+    confidence: "medium"
+    comment: null
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "germination_days"
+    min: 10
+    max: 10
+    unit: "Tage"
+    original: {min: 10, max: 10, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: null
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Pflanzenanzucht; bei 15°C"
+    quote: "10 Tage"
+    confidence: "medium"
+    comment: null
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 1
+    max: 1
+    unit: "Samen/Zelle"
+    original: {min: 1, max: 1, unit: "Samen/Topf"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Pflanzenanzucht; Erdpresstopf"
+    quote: "ein Kohlrabi Samen"
+    confidence: "medium"
+    comment: "Präzisionssaat im Erdpresstopf; nicht für Bündel-Microgreens."
+  - crop: "Brassica oleracea var. gongylodes"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 5
+    max: 10
+    unit: "Monate"
+    original: {min: "Mai", max: "Oktober", unit: "Monate"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_hortipendium_kohlrabi"
+    where: "Anbauplanung Freiland Frischmarkt-Versorgung"
+    quote: "Mai bis Oktober"
+    confidence: "medium"
+    comment: null
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "ppfd"
+    min: 53
+    max: 53
+    unit: "µmol/m²/s"
+    original: {min: 53, max: 53, unit: "µmol/m²/s"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; PPFD"
+    quote: "53"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 2; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 3.1
+    max: 3.1
+    unit: "mol/m²/d"
+    original: {min: 3.1, max: 3.1, unit: "mol/m²/d"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; DLI"
+    quote: "3.1"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 0.1; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "ppfd"
+    min: 128
+    max: 128
+    unit: "µmol/m²/s"
+    original: {min: 128, max: 128, unit: "µmol/m²/s"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; PPFD"
+    quote: "128"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 6; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 7.4
+    max: 7.4
+    unit: "mol/m²/d"
+    original: {min: 7.4, max: 7.4, unit: "mol/m²/d"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; DLI"
+    quote: "7.4"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 0.3; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "ppfd"
+    min: 210
+    max: 210
+    unit: "µmol/m²/s"
+    original: {min: 210, max: 210, unit: "µmol/m²/s"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; PPFD"
+    quote: "210"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 9; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 12.1
+    max: 12.1
+    unit: "mol/m²/d"
+    original: {min: 12.1, max: 12.1, unit: "mol/m²/d"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; DLI"
+    quote: "12.1"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 0.5; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "ppfd"
+    min: 281
+    max: 281
+    unit: "µmol/m²/s"
+    original: {min: 281, max: 281, unit: "µmol/m²/s"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; PPFD"
+    quote: "281"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 14; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 16.2
+    max: 16.2
+    unit: "mol/m²/d"
+    original: {min: 16.2, max: 16.2, unit: "mol/m²/d"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; DLI"
+    quote: "16.2"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 0.8; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "ppfd"
+    min: 345
+    max: 345
+    unit: "µmol/m²/s"
+    original: {min: 345, max: 345, unit: "µmol/m²/s"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; PPFD"
+    quote: "345"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 15; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 19.9
+    max: 19.9
+    unit: "mol/m²/d"
+    original: {min: 19.9, max: 19.9, unit: "mol/m²/d"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; DLI"
+    quote: "19.9"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 0.8; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "ppfd"
+    min: 410
+    max: 410
+    unit: "µmol/m²/s"
+    original: {min: 410, max: 410, unit: "µmol/m²/s"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; PPFD"
+    quote: "410"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 16; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "dli"
+    min: 23.6
+    max: 23.6
+    unit: "mol/m²/d"
+    original: {min: 23.6, max: 23.6, unit: "mol/m²/d"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "Table 1; DLI"
+    quote: "23.6"
+    confidence: "high"
+    comment: "Versuchsbehandlung; Mittelwert, SD 1.0; kein Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "photoperiod"
+    min: 16
+    max: 16
+    unit: "h"
+    original: {min: 16, max: 16, unit: "h"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "4.2 Seeding and Plant Management"
+    quote: "16 hours"
+    confidence: "high"
+    comment: "Versuchsprotokoll."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "nutrient_N"
+    min: 100
+    max: 100
+    unit: "mg/L"
+    original: {min: 100, max: 100, unit: "mg/L"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "4.2 Seeding and Plant Management"
+    quote: "100"
+    confidence: "high"
+    comment: "Peters Excel Cal-Mag Special; Versuchsrezept, kein optimierter Sollwert."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "vpd"
+    min: 1.4
+    max: 1.4
+    unit: "kPa"
+    original: {min: 1.4, max: 1.4, unit: "kPa"}
+    basis: null
+    stage: "vegetative"
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "4.1; gemessenes Wachstumskammerklima"
+    quote: "1.4"
+    confidence: "high"
+    comment: "Beobachteter Mittelwert; SD 0,12 kPa; kein VPD-Optimum."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 27
+    max: 27
+    unit: "Tage"
+    original: {min: 27, max: 27, unit: "Tage"}
+    basis: null
+    stage: null
+    system: "substrate"
+    source: "nk_src_mizuna_light_2021"
+    where: "4.3 Data Collection and Calculations"
+    quote: "27 days"
+    confidence: "high"
+    comment: "Versuchsernte ab Aussaat, keine allgemeine Marktreife."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: null
+    quantity: "ec"
+    min: 1.5
+    max: 2.5
+    unit: "mS/cm"
+    original: {min: 1.5, max: 2.5, unit: "dS/m"}
+    basis: "total"
+    stage: null
+    system: "nft"
+    source: "nk_src_nsw_2011"
+    where: "S. 11; Controlling nutrient solution concentration"
+    quote: "1.5-2.5"
+    confidence: "medium"
+    comment: "Bestes Wachstum im NFT-Versuch; Einheit identisch umgerechnet."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.5
+    unit: "pH"
+    original: {min: 5.5, max: 6.5, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: null
+    system: null
+    source: "nk_src_nsw_2011"
+    where: "S. 11; Controlling nutrient solution pH"
+    quote: "5.5-6.5"
+    confidence: "medium"
+    comment: "Leitfadenbereich für asiatisches Blattgemüse, nicht separat auf Tatsoi optimiert."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: "Tatsoi"
+    quantity: "yield_per_area"
+    min: 1.755
+    max: 1.755
+    unit: "kg/m²"
+    original: {min: 1755, max: 1755, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Tatsoi"
+    quote: "1755"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: "Tama"
+    quantity: "yield_per_area"
+    min: 1.459
+    max: 1.459
+    unit: "kg/m²"
+    original: {min: 1459, max: 1459, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Tama"
+    quote: "1459"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: "Fuego"
+    quantity: "yield_per_area"
+    min: 0.728
+    max: 0.728
+    unit: "kg/m²"
+    original: {min: 728, max: 728, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Fuego"
+    quote: "728"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: "Red Baby"
+    quantity: "yield_per_area"
+    min: 0.772
+    max: 0.772
+    unit: "kg/m²"
+    original: {min: 772, max: 772, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Red Baby"
+    quote: "772"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: "Deep Red"
+    quantity: "yield_per_area"
+    min: 1.363
+    max: 1.363
+    unit: "kg/m²"
+    original: {min: 1363, max: 1363, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Deep Red"
+    quote: "1363"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: "Mizuna"
+    quantity: "yield_per_area"
+    min: 1.358
+    max: 1.358
+    unit: "kg/m²"
+    original: {min: 1358, max: 1358, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Mizuna"
+    quote: "1358"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: "Mandovi"
+    quantity: "yield_per_area"
+    min: 1.334
+    max: 1.334
+    unit: "kg/m²"
+    original: {min: 1334, max: 1334, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Mandovi"
+    quote: "1334"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: "Arun"
+    quantity: "yield_per_area"
+    min: 1.265
+    max: 1.265
+    unit: "kg/m²"
+    original: {min: 1265, max: 1265, unit: "g/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Arun"
+    quote: "1265"
+    confidence: "medium"
+    comment: "Gesamtertrag mehrerer Schnitte; Bodenkultur im frostfreien Folienhaus; g/1000."
+  - crop: "Brassica rapa var. nipposinica"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 5
+    max: 6
+    unit: "Samen/Zelle"
+    original: {min: 5, max: 6, unit: "Korn/EPT"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Korn/EPT"
+    quote: "5-6"
+    confidence: "medium"
+    comment: "Mehrkornsaat für Babyleaf; kein Nachweis für Turm-Pflanzplätze."
+  - crop: "Brassica rapa subsp. narinosa"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 5
+    max: 6
+    unit: "Samen/Zelle"
+    original: {min: 5, max: 6, unit: "Korn/EPT"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_lvg_asia_2014"
+    where: "S. 2, Tabelle 1; Korn/EPT"
+    quote: "5-6"
+    confidence: "medium"
+    comment: "Mehrkornsaat für Babyleaf; kein Nachweis für Turm-Pflanzplätze."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "ph"
+    min: 6.5
+    max: 6.8
+    unit: "pH"
+    original: {min: 6.5, max: 6.8, unit: "pH"}
+    basis: "soil"
+    stage: null
+    system: "soil"
+    source: "nk_src_umass_endive"
+    where: "Soil Fertility"
+    quote: "6.5–6.8"
+    confidence: "high"
+    comment: null
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 23.888889
+    max: 23.888889
+    unit: "°C"
+    original: {min: 75, max: 75, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "soil"
+    source: "nk_src_umass_endive"
+    where: "Planting"
+    quote: "75ºF"
+    confidence: "medium"
+    comment: "°F umgerechnet; auf sechs Nachkommastellen gerundet."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.3048
+    max: 0.4572
+    unit: "m"
+    original: {min: 12, max: 18, unit: "inch"}
+    basis: null
+    stage: "planting_out"
+    system: "soil"
+    source: "nk_src_umass_endive"
+    where: "Planting; final spacing for endives"
+    quote: "12\"–18\""
+    confidence: "medium"
+    comment: "Exakt mit 0,0254 m/inch; nur in der Reihe."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "propagation_duration"
+    min: 21
+    max: 28
+    unit: "Tage"
+    original: {min: 3, max: 4, unit: "Wochen"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_umass_endive"
+    where: "Planting; hardened transplants"
+    quote: "3–4 weeks"
+    confidence: "medium"
+    comment: "3–4 × 7; allgemeines Protokoll dieser Kulturgruppe."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "harvest_months_field"
+    min: 5
+    max: 11
+    unit: "Monate"
+    original: {min: "Mitte Mai", max: "Ende November", unit: "Monate"}
+    basis: null
+    stage: null
+    system: "field"
+    source: "nk_src_bzfe_endive"
+    where: "Endivie und Frisée"
+    quote: "Mitte Mai bis Ende November"
+    confidence: "medium"
+    comment: null
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 5.8
+    max: 5.8
+    unit: "Pflanzen/m²"
+    original: {min: 5.8, max: 5.8, unit: "Pflanzen/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 1; Kultur- und Versuchshinweise"
+    quote: "5,8"
+    confidence: "high"
+    comment: "Bodenkultur im frostfreien Folienhaus."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "propagation_duration"
+    min: 28
+    max: 28
+    unit: "Tage"
+    original: {min: 4, max: 4, unit: "Wochen"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 1; Versuchshintergrund"
+    quote: "vier Wochen"
+    confidence: "medium"
+    comment: "4 × 7; Winterversuch."
+  - crop: "Cichorium endivia"
+    variety: "Eliance"
+    quantity: "piece_weight"
+    min: 0.21
+    max: 0.21
+    unit: "kg"
+    original: {min: 210, max: 210, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 1 und 2; mittleres Einzelkopfgewicht; Eliance"
+    quote: "210"
+    confidence: "medium"
+    comment: "Quellenmittelwert; geringe Winterkopfgröße, hohe Streuung; g/1000."
+  - crop: "Cichorium endivia"
+    variety: "Géante Maraîchère"
+    quantity: "piece_weight"
+    min: 0.198
+    max: 0.198
+    unit: "kg"
+    original: {min: 198, max: 198, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 1 und 2; mittleres Einzelkopfgewicht; Géante Maraîchère"
+    quote: "198"
+    confidence: "medium"
+    comment: "Quellenmittelwert; geringe Winterkopfgröße, hohe Streuung; g/1000."
+  - crop: "Cichorium endivia"
+    variety: "Anconi"
+    quantity: "piece_weight"
+    min: 0.143
+    max: 0.143
+    unit: "kg"
+    original: {min: 143, max: 143, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 1 und 2; mittleres Einzelkopfgewicht; Anconi"
+    quote: "143"
+    confidence: "medium"
+    comment: "Quellenmittelwert; geringe Winterkopfgröße, hohe Streuung; g/1000."
+  - crop: "Cichorium endivia"
+    variety: "Eliance"
+    quantity: "yield_per_area"
+    min: 1.22
+    max: 1.22
+    unit: "kg/m²"
+    original: {min: 1.22, max: 1.22, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 3; marktfähiger Ertrag; Eliance"
+    quote: "1,22"
+    confidence: "high"
+    comment: "Boden-Winterversuch; Sortenunterschiede nicht signifikant."
+  - crop: "Cichorium endivia"
+    variety: "Géante Maraîchère"
+    quantity: "yield_per_area"
+    min: 1.15
+    max: 1.15
+    unit: "kg/m²"
+    original: {min: 1.15, max: 1.15, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 3; marktfähiger Ertrag; Géante Maraîchère"
+    quote: "1,15"
+    confidence: "high"
+    comment: "Boden-Winterversuch; Sortenunterschiede nicht signifikant."
+  - crop: "Cichorium endivia"
+    variety: "Nuance"
+    quantity: "yield_per_area"
+    min: 1.04
+    max: 1.04
+    unit: "kg/m²"
+    original: {min: 1.04, max: 1.04, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 3; marktfähiger Ertrag; Nuance"
+    quote: "1,04"
+    confidence: "high"
+    comment: "Boden-Winterversuch; Sortenunterschiede nicht signifikant."
+  - crop: "Cichorium endivia"
+    variety: null
+    quantity: "harvest_months_greenhouse"
+    min: 1
+    max: 2
+    unit: "Monate"
+    original: {min: "16.01.2017", max: "03.02.2017", unit: "Datum"}
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "nk_src_lvg_endive_2017"
+    where: "S. 1; Ernte"
+    quote: "16.01. - 17.01.2017"
+    confidence: "medium"
+    comment: "Nur Erntemonate dieses Winterversuchs; kein vollständiger Saisonkalender."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "plant_height"
+    min: 0.4572
+    max: 0.6096
+    unit: "m"
+    original: {min: 18, max: 24, unit: "inch"}
+    basis: null
+    stage: null
+    system: "soil"
+    source: "nk_src_usu_celery"
+    where: "Introduction"
+    quote: "18 to 24 inches"
+    confidence: "medium"
+    comment: "Exakt × 0,0254; ausgewachsene Stangenselleriepflanze."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.3048
+    max: 0.3048
+    unit: "m"
+    original: {min: 12, max: 12, unit: "inch"}
+    basis: null
+    stage: "planting_out"
+    system: "field"
+    source: "nk_src_usu_celery"
+    where: "Planting and Spacing"
+    quote: "12 inches"
+    confidence: "medium"
+    comment: "In der Reihe; Quelle nennt zusätzlich Reihenabstand. Zusammenfassung nennt abweichende Abstände."
+  - crop: "Anthriscus cerefolium"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 42
+    max: 42
+    unit: "Tage"
+    original: {min: 6, max: 6, unit: "Wochen"}
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "nk_src_prosea_chervil"
+    where: "Growth and development; Online-Monographie ohne Seitenzählung"
+    quote: "6 weeks"
+    confidence: "medium"
+    comment: "Frühestangabe ab Aussaat; 6 × 7; genaue Klimaführung fehlt."
+  - crop: "Anthriscus cerefolium"
+    variety: null
+    quantity: "yield_per_area"
+    min: 2.3
+    max: 2.3
+    unit: "kg/m²"
+    original: {min: 2.3, max: 2.3, unit: "kg/m²"}
+    basis: null
+    stage: null
+    system: "greenhouse"
+    source: "nk_src_prosea_chervil"
+    where: "Yield; Online-Monographie ohne Seitenzählung"
+    quote: "2.3"
+    confidence: "medium"
+    comment: "Berichteter Hydroponikertrag nach 42 Tagen; ursprüngliche Versuchsarbeit nicht geöffnet."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_N"
+    min: 100
+    max: 100
+    unit: "mg/L"
+    original: {min: 100, max: 100, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/N"
+    quote: "100"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_P"
+    min: 15
+    max: 15
+    unit: "mg/L"
+    original: {min: 15, max: 15, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/P"
+    quote: "15"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_K"
+    min: 112
+    max: 112
+    unit: "mg/L"
+    original: {min: 112, max: 112, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/K"
+    quote: "112"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Ca"
+    min: 58
+    max: 58
+    unit: "mg/L"
+    original: {min: 58, max: 58, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Ca"
+    quote: "58"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Mg"
+    min: 32
+    max: 32
+    unit: "mg/L"
+    original: {min: 17, max: 17, unit: "mg/L; zusätzlich 15 mg/L Mg aus MgSO4"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Mg"
+    quote: "17"
+    confidence: "medium"
+    comment: "RO Hydro FeED + MgSO4; Summe 17 + 15 mg/L = 32 mg/L."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_S"
+    min: 22
+    max: 22
+    unit: "mg/L"
+    original: {min: 2, max: 2, unit: "mg/L; zusätzlich 20 mg/L S aus MgSO4"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/S"
+    quote: "2"
+    confidence: "medium"
+    comment: "RO Hydro FeED + MgSO4; Summe 2 + 20 mg/L = 22 mg/L."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Fe"
+    min: 1.4
+    max: 1.4
+    unit: "mg/L"
+    original: {min: 1.4, max: 1.4, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Fe"
+    quote: "1.4"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Mn"
+    min: 0.4
+    max: 0.4
+    unit: "mg/L"
+    original: {min: 0.4, max: 0.4, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Mn"
+    quote: "0.4"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Zn"
+    min: 0.5
+    max: 0.5
+    unit: "mg/L"
+    original: {min: 0.5, max: 0.5, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Zn"
+    quote: "0.5"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_B"
+    min: 0.1
+    max: 0.1
+    unit: "mg/L"
+    original: {min: 0.1, max: 0.1, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/B"
+    quote: "0.1"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Cu"
+    min: 0.4
+    max: 0.4
+    unit: "mg/L"
+    original: {min: 0.4, max: 0.4, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Cu"
+    quote: "0.4"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "nutrient_Mo"
+    min: 0.1
+    max: 0.1
+    unit: "mg/L"
+    original: {min: 0.1, max: 0.1, unit: "mg/L"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Plant-production/Mo"
+    quote: "0.1"
+    confidence: "high"
+    comment: "RO-Hydro-FeED/MgSO4-Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "dli"
+    min: 10
+    max: 10
+    unit: "mol/m²/d"
+    original: {min: 10, max: 10, unit: "mol/m²/d"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Anzucht"
+    quote: "10"
+    confidence: "high"
+    comment: "Ziel-DLI im Versuch, kein bestimmtes Optimum."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "photoperiod"
+    min: 16
+    max: 16
+    unit: "h"
+    original: {min: 16, max: 16, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Plant production"
+    quote: "16"
+    confidence: "high"
+    comment: "Versuchsprotokoll."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ec"
+    min: 1.56
+    max: 1.56
+    unit: "mS/cm"
+    original: {min: 1.56, max: 1.56, unit: "mS/cm"}
+    basis: "total"
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Deep-flow-System"
+    quote: "1.56"
+    confidence: "high"
+    comment: "Gemessener und nachgeregelter Lösungswert im Versuch."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ph"
+    min: 6
+    max: 6
+    unit: "pH"
+    original: {min: 6, max: 6, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Deep-flow-System"
+    quote: "6.0"
+    confidence: "high"
+    comment: null
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.2
+    max: 0.2
+    unit: "m"
+    original: {min: 20, max: 20, unit: "cm"}
+    basis: null
+    stage: "planting_out"
+    system: "dwc"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/Lochplatten"
+    quote: "20-cm-apart"
+    confidence: "medium"
+    comment: "20/100; Abstand der Pflanzlöcher."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "propagation_duration"
+    min: 21
+    max: 21
+    unit: "Tage"
+    original: {min: 3, max: 3, unit: "Wochen"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_walters_lopez_2021"
+    where: "Methods/watercress three weeks after sowing"
+    quote: "three"
+    confidence: "medium"
+    comment: "3 × 7; Wasser- und Nährstoffrezept des Versuchs."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ec"
+    min: 0.6
+    max: 0.6
+    unit: "mS/cm"
+    original: {min: 0.6, max: 0.6, unit: "dS/m"}
+    basis: "total"
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_phong_watercress_2019"
+    where: "Materials and Methods; Hoagland ab einer Woche"
+    quote: "0.6"
+    confidence: "medium"
+    comment: "Hoagland-Versuch; Einheit identisch umgerechnet."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "propagation_duration"
+    min: 14
+    max: 14
+    unit: "Tage"
+    original: {min: 14, max: 14, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_phong_watercress_2019"
+    where: "Materials and Methods"
+    quote: "14-day-old"
+    confidence: "high"
+    comment: null
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ec"
+    min: 2.06
+    max: 2.06
+    unit: "mS/cm"
+    original: {min: 2.06, max: 2.06, unit: "dS/m"}
+    basis: "total"
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_phong_watercress_2019"
+    where: "Materials and Methods; Hoagland im DFT"
+    quote: "2.06"
+    confidence: "medium"
+    comment: "DFT als dwc abgebildet; Versuchsrezept."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ph"
+    min: 6.03
+    max: 6.03
+    unit: "pH"
+    original: {min: 6.03, max: 6.03, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_phong_watercress_2019"
+    where: "Materials and Methods; Hoagland im DFT"
+    quote: "6.03"
+    confidence: "high"
+    comment: null
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "humidity"
+    min: 65
+    max: 65
+    unit: "% rF"
+    original: {min: 65, max: 65, unit: "% rF"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_phong_watercress_2019"
+    where: "Plant Materials and Growth Conditions; Tag"
+    quote: "65"
+    confidence: "high"
+    comment: "Tagesmittelvorgabe mit Toleranz ±10 Prozentpunkten; kein ermitteltes Optimum."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "humidity"
+    min: 75
+    max: 75
+    unit: "% rF"
+    original: {min: 75, max: 75, unit: "% rF"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_phong_watercress_2019"
+    where: "Plant Materials and Growth Conditions; Nacht"
+    quote: "75"
+    confidence: "high"
+    comment: "Nachtvorgabe mit Toleranz ±10 Prozentpunkten; kein ermitteltes Optimum."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "humidity"
+    min: 63.5
+    max: 63.5
+    unit: "% rF"
+    original: {min: 63.5, max: 63.5, unit: "% rF"}
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_phong_watercress_2019"
+    where: "Plant Materials and Growth Conditions; Gewächshaus"
+    quote: "63.5"
+    confidence: "high"
+    comment: "Beobachteter Versuchsmittelwert."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ppfd"
+    min: 180
+    max: 180
+    unit: "µmol/m²/s"
+    original: {min: 180, max: 180, unit: "µmol/m²/s"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_phong_watercress_2019"
+    where: "Plant Materials and Growth Conditions; Anzuchtraum"
+    quote: "180"
+    confidence: "high"
+    comment: "Versuchsvorgabe ±10 µmol/m²/s."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "plant_spacing"
+    min: 0.14
+    max: 0.14
+    unit: "m"
+    original: {min: 14, max: 14, unit: "cm"}
+    basis: null
+    stage: "planting_out"
+    system: "dwc"
+    source: "nk_src_phong_watercress_2019"
+    where: "Abstract und Conclusions; ertragsorientierte Behandlung"
+    quote: "14-cm"
+    confidence: "medium"
+    comment: "Mit Versuchsernte nach 35 Tagen gekoppelt; kein Bereich zwischen diskreten Behandlungen."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 35
+    max: 35
+    unit: "Tage"
+    original: {min: 35, max: 35, unit: "Tage"}
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_phong_watercress_2019"
+    where: "Abstract und Conclusions; Ertragsoptimierung"
+    quote: "35 DAT"
+    confidence: "high"
+    comment: "Mit engem Pflanzabstand gekoppelte Versuchsernte."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ec"
+    min: 1.7
+    max: 2.2
+    unit: "mS/cm"
+    original: {min: 1.7, max: 2.2, unit: "mS"}
+    basis: "total"
+    stage: null
+    system: "kratky"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 10; Mixing the nutrient solution"
+    quote: "1.7 to 2.2"
+    confidence: "medium"
+    comment: "Quelle verkürzt Einheit auf mS; als Lösungsleitfähigkeit interpretiert, nicht als absoluter Leitwert."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ec"
+    min: 2.0
+    max: 2.5
+    unit: "mS/cm"
+    original: {min: 2.0, max: 2.5, unit: "mS"}
+    basis: "total"
+    stage: null
+    system: "kratky"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 11; kühle Witterung"
+    quote: "2.0 to 2.5"
+    confidence: "medium"
+    comment: "Für kühle Witterung; Einheitenverkürzung der Quelle."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "ph"
+    min: 5.5
+    max: 6.5
+    unit: "pH"
+    original: {min: 5.5, max: 6.5, unit: "pH"}
+    basis: "nutrient_solution"
+    stage: null
+    system: "kratky"
+    source: "nk_src_kratky_watercress_2015"
+    where: "PDF-S. 12; pH"
+    quote: "5.5 to 6.5"
+    confidence: "medium"
+    comment: "Allgemeiner Leitfadenbereich für nicht zirkulierende Hydroponik."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "seeds_per_cell"
+    min: 10
+    max: 20
+    unit: "Samen/Zelle"
+    original: {min: 10, max: 20, unit: "Samen/Netztopf"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 13; Sowing watercress seeds"
+    quote: "10–20 seeds"
+    confidence: "medium"
+    comment: "Netztopf, keine kleine Einzel-Steinwollzelle."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "propagation_duration"
+    min: 14
+    max: 21
+    unit: "Tage"
+    original: {min: 2, max: 3, unit: "Wochen"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 14; Figure 16"
+    quote: "2 to 3 weeks"
+    confidence: "medium"
+    comment: "2–3 × 7."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 35
+    max: 49
+    unit: "Tage"
+    original: {min: 5, max: 7, unit: "Wochen"}
+    basis: null
+    stage: null
+    system: "kratky"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 16; normal growing time from seeding to harvest"
+    quote: "5 to 7 weeks"
+    confidence: "medium"
+    comment: "5–7 × 7; Hawaii, nicht direkt auf Berlin übertragbar."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "regrowth_interval"
+    min: 28
+    max: 28
+    unit: "Tage"
+    original: {min: 28, max: 28, unit: "Tage"}
+    basis: null
+    stage: null
+    system: "kratky"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 17; Ratoon Crops; Mealani"
+    quote: "28"
+    confidence: "high"
+    comment: "Beobachteter Quellenmittelwert für ersten Nachschnitt."
+  - crop: "Nasturtium officinale"
+    variety: null
+    quantity: "regrowth_interval"
+    min: 35
+    max: 35
+    unit: "Tage"
+    original: {min: 35, max: 35, unit: "Tage"}
+    basis: null
+    stage: null
+    system: "kratky"
+    source: "nk_src_kratky_watercress_2015"
+    where: "S. 17; Ratoon Crops; Volcano"
+    quote: "35"
+    confidence: "high"
+    comment: "Beobachteter Quellenmittelwert eines anderen Standortes."
+  - crop: "Physalis peruviana"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 99
+    max: 99
+    unit: "Tage"
+    original: {min: 99, max: 99, unit: "Tage"}
+    basis: null
+    stage: "flowering_fruiting"
+    system: "substrate"
+    source: "nk_src_physalis_phenology_2021"
+    where: "Abstract; Conclusions"
+    quote: "99 dat"
+    confidence: "medium"
+    comment: "Steiner-Versuch; frühe Herkünfte Chiclayo, Colombia und Sacha; Konzentrationen im Abstract gruppiert, kein allgemeiner Sollwert."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 8
+    max: 12
+    unit: "Tage"
+    original: {min: 8, max: 12, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "Table 1; Broccoli"
+    quote: "8-12 days"
+    confidence: "high"
+    comment: "Nur Microgreens; Aussaat bis Schnitt."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 23.333333
+    max: 23.333333
+    unit: "°C"
+    original: {min: 74, max: 74, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "74"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 22.222222
+    max: 22.222222
+    unit: "°C"
+    original: {min: 72, max: 72, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "72"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 20.0
+    max: 20.0
+    unit: "°C"
+    original: {min: 68, max: 68, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "68"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "photoperiod"
+    min: 18
+    max: 18
+    unit: "h"
+    original: {min: 18, max: 18, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "18"
+    confidence: "high"
+    comment: "Nur Microgreens; nach Dunkelabdeckung."
+  - crop: "Brassica oleracea var. italica"
+    variety: null
+    quantity: "dark_period"
+    min: 6
+    max: 6
+    unit: "h"
+    original: {min: 6, max: 6, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "6"
+    confidence: "high"
+    comment: "Tägliche Dunkelphase; nicht die Abdeckung zur Keimung."
+  - crop: "Helianthus annuus"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 9
+    max: 10
+    unit: "Tage"
+    original: {min: 9, max: 10, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "Table 1; Sunflower"
+    quote: "9-10 days"
+    confidence: "high"
+    comment: "Nur Microgreens; Aussaat bis Schnitt."
+  - crop: "Helianthus annuus"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 23.333333
+    max: 23.333333
+    unit: "°C"
+    original: {min: 74, max: 74, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "74"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Helianthus annuus"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 22.222222
+    max: 22.222222
+    unit: "°C"
+    original: {min: 72, max: 72, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "72"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Helianthus annuus"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 20.0
+    max: 20.0
+    unit: "°C"
+    original: {min: 68, max: 68, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "68"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Helianthus annuus"
+    variety: null
+    quantity: "photoperiod"
+    min: 18
+    max: 18
+    unit: "h"
+    original: {min: 18, max: 18, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "18"
+    confidence: "high"
+    comment: "Nur Microgreens; nach Dunkelabdeckung."
+  - crop: "Helianthus annuus"
+    variety: null
+    quantity: "dark_period"
+    min: 6
+    max: 6
+    unit: "h"
+    original: {min: 6, max: 6, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "6"
+    confidence: "high"
+    comment: "Tägliche Dunkelphase; nicht die Abdeckung zur Keimung."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "harvest_begin_day"
+    min: 8
+    max: 10
+    unit: "Tage"
+    original: {min: 8, max: 10, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "Table 1; Pea"
+    quote: "8-10 days"
+    confidence: "high"
+    comment: "Nur Microgreens; Aussaat bis Schnitt."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "germination_temperature_optimum"
+    min: 23.333333
+    max: 23.333333
+    unit: "°C"
+    original: {min: 74, max: 74, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "74"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "day_temperature_optimum"
+    min: 22.222222
+    max: 22.222222
+    unit: "°C"
+    original: {min: 72, max: 72, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "72"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "night_temperature_optimum"
+    min: 20.0
+    max: 20.0
+    unit: "°C"
+    original: {min: 68, max: 68, unit: "°F"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "68"
+    confidence: "medium"
+    comment: "Microgreens-Protokoll; °F→°C, gerundet (6 Nachkommastellen)."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "photoperiod"
+    min: 18
+    max: 18
+    unit: "h"
+    original: {min: 18, max: 18, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "18"
+    confidence: "high"
+    comment: "Nur Microgreens; nach Dunkelabdeckung."
+  - crop: "Pisum sativum"
+    variety: null
+    quantity: "dark_period"
+    min: 6
+    max: 6
+    unit: "h"
+    original: {min: 6, max: 6, unit: "h"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_usu_microgreens_2025"
+    where: "General Guidelines"
+    quote: "6"
+    confidence: "high"
+    comment: "Tägliche Dunkelphase; nicht die Abdeckung zur Keimung."
+  - crop: "Zingiber officinale"
+    variety: null
+    quantity: "humidity"
+    min: 80
+    max: 80
+    unit: "% rF"
+    original: {min: 80, max: 80, unit: "% rF"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 1; Anzucht"
+    quote: "80 %"
+    confidence: "high"
+    comment: "Zielwert im Anzuchttunnel; keine allgemeine Krankheits- oder Optimalgrenze."
+  - crop: "Zingiber officinale"
+    variety: null
+    quantity: "humidity"
+    min: 80
+    max: 80
+    unit: "% rF"
+    original: {min: 80, max: 80, unit: "% rF"}
+    basis: null
+    stage: "vegetative"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 7; Kultur- und Versuchshinweise"
+    quote: "80 %"
+    confidence: "high"
+    comment: "Zielwert; im Sommer häufig nicht erreicht."
+  - crop: "Zingiber officinale"
+    variety: null
+    quantity: "propagation_duration"
+    min: 64
+    max: 64
+    unit: "Tage"
+    original: {min: 64, max: 64, unit: "Tage"}
+    basis: null
+    stage: "seedling"
+    system: "substrate"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 2; Umpflanzung"
+    quote: "64 Tage"
+    confidence: "high"
+    comment: "Ab Auslegen der Rhizomstücke, nicht ab Aussaat."
+  - crop: "Zingiber officinale"
+    variety: null
+    quantity: "plants_per_m2"
+    min: 8.4
+    max: 8.4
+    unit: "Pflanzen/m²"
+    original: {min: 8.4, max: 8.4, unit: "Pflanzen/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 7; Pflanzdichte"
+    quote: "8,4"
+    confidence: "high"
+    comment: "DWC mit Substratkisten."
+  - crop: "Zingiber officinale"
+    variety: "Peru"
+    quantity: "yield_per_area"
+    min: 8.7
+    max: 8.7
+    unit: "kg/m²"
+    original: {min: 8.7, max: 8.7, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5, Tabelle 1; Rhizom (Ernte); Peru; Kokos"
+    quote: "8,7"
+    confidence: "medium"
+    comment: "Nettoproduktionsfläche; Kokos; Tastversuch ohne Randomisierung."
+  - crop: "Zingiber officinale"
+    variety: "Tari"
+    quantity: "yield_per_area"
+    min: 6.0
+    max: 6.0
+    unit: "kg/m²"
+    original: {min: 6.0, max: 6.0, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5, Tabelle 1; Rhizom (Ernte); Tari; Kokos"
+    quote: "6,0"
+    confidence: "medium"
+    comment: "Nettoproduktionsfläche; Kokos; Tastversuch ohne Randomisierung."
+  - crop: "Zingiber officinale"
+    variety: "Peru"
+    quantity: "yield_per_area"
+    min: 9.2
+    max: 9.2
+    unit: "kg/m²"
+    original: {min: 9.2, max: 9.2, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5, Tabelle 1; Rhizom (Ernte); Peru; Holzfaser-Perlit"
+    quote: "9,2"
+    confidence: "medium"
+    comment: "Nettoproduktionsfläche; Holzfaser-Perlit; Tastversuch ohne Randomisierung."
+  - crop: "Zingiber officinale"
+    variety: "Tari"
+    quantity: "yield_per_area"
+    min: 6.3
+    max: 6.3
+    unit: "kg/m²"
+    original: {min: 6.3, max: 6.3, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5, Tabelle 1; Rhizom (Ernte); Tari; Holzfaser-Perlit"
+    quote: "6,3"
+    confidence: "medium"
+    comment: "Nettoproduktionsfläche; Holzfaser-Perlit; Tastversuch ohne Randomisierung."
+  - crop: "Zingiber officinale"
+    variety: "Peru"
+    quantity: "yield_per_area"
+    min: 7.5
+    max: 7.5
+    unit: "kg/m²"
+    original: {min: 7.5, max: 7.5, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5, Tabelle 1; Rhizom (Ernte); Peru; Blähton"
+    quote: "7,5"
+    confidence: "medium"
+    comment: "Nettoproduktionsfläche; Blähton; Tastversuch ohne Randomisierung."
+  - crop: "Zingiber officinale"
+    variety: "Tari"
+    quantity: "yield_per_area"
+    min: 7.9
+    max: 7.9
+    unit: "kg/m²"
+    original: {min: 7.9, max: 7.9, unit: "kg/m²"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5, Tabelle 1; Rhizom (Ernte); Tari; Blähton"
+    quote: "7,9"
+    confidence: "medium"
+    comment: "Nettoproduktionsfläche; Blähton; Tastversuch ohne Randomisierung."
+  - crop: "Zingiber officinale"
+    variety: null
+    quantity: "total_growth_days"
+    min: 352
+    max: 352
+    unit: "Tage"
+    original: {min: 352, max: 352, unit: "Tage"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5; Erntezeitpunkt"
+    quote: "352"
+    confidence: "medium"
+    comment: "Ab Auslegen der Rhizomstücke; Blähton und Holzfaser-Perlit; Quelle hat widersprüchliche Datums-/Tagesangaben."
+  - crop: "Zingiber officinale"
+    variety: null
+    quantity: "total_growth_days"
+    min: 355
+    max: 355
+    unit: "Tage"
+    original: {min: 355, max: 355, unit: "Tage"}
+    basis: null
+    stage: "whole_crop"
+    system: "dwc"
+    source: "nk_src_lwg_ginger_2025"
+    where: "S. 5; Erntezeitpunkt"
+    quote: "355"
+    confidence: "medium"
+    comment: "Ab Auslegen der Rhizomstücke; Kokos; Quelle hat widersprüchliche Datums-/Tagesangaben."
+  - crop: "Ipomoea aquatica"
+    variety: null
+    quantity: "ec"
+    min: 1.6
+    max: 1.6
+    unit: "mS/cm"
+    original: {min: 1.6, max: 1.6, unit: "dS/m"}
+    basis: "total"
+    stage: "planting_out"
+    system: "kratky"
+    source: "nk_src_nsw_2011"
+    where: "S. 3; Kang Kong case study; Startlösung"
+    quote: "1.6"
+    confidence: "medium"
+    comment: "Ungefährer Startwert einer Salatrezeptur, kein ermitteltes Optimum."
+  - crop: "Ipomoea aquatica"
+    variety: null
+    quantity: "yield_per_plant"
+    min: 0.5
+    max: 0.7
+    unit: "kg"
+    original: {min: 500, max: 700, unit: "g"}
+    basis: null
+    stage: "whole_crop"
+    system: "kratky"
+    source: "nk_src_nsw_2011"
+    where: "S. 3; Kang Kong case study"
+    quote: "500-700g"
+    confidence: "medium"
+    comment: "Triebertrag der Winter-Fallstudie; g/1000."
+  - crop: "Ipomoea aquatica"
+    variety: null
+    quantity: "transplant_to_harvest"
+    min: 20
+    max: 30
+    unit: "Tage"
+    original: {min: 20, max: 30, unit: "Tage"}
+    basis: null
+    stage: "vegetative"
+    system: "kratky"
+    source: "nk_src_nsw_2011"
+    where: "S. 3; frühere mögliche Schnittnutzung"
+    quote: "20-30 days"
+    confidence: "medium"
+    comment: "Von Autoren vorgeschlagene frühere Schnittnutzung; nicht der tatsächlich gemessene Enderntetermin."
+traits:
+  - crop: "Cucurbita pepo"
+    trait: "pollination"
+    value: "Parthenokarpe Sorten benötigen keine Bestäubung; andere Sorten benötigen Pollenübertragung."
+    source: "nk_src_dlr_zucchini"
+    quote: "Parthenokarpe (jungfernfrüchtige) Sorten brauchen keine Bestäubung"
+  - crop: "Cucurbita pepo"
+    trait: "recommended_variety"
+    value: "Partenon: grünfrüchtig und parthenokarp; deutsche Gartenakademie, deshalb Kandidat für den geschützten Anbau; keine spezielle Hydroponik-Sortenprüfung."
+    source: "nk_src_dlr_zucchini"
+    quote: "'Partenon'"
+  - crop: "Cucurbita pepo"
+    trait: "recommended_variety"
+    value: "Black Forest: kletternder Wuchs für Gitter; Rangier- und Aufleitungsplatz berücksichtigen."
+    source: "nk_src_dlr_zucchini"
+    quote: "'Black Forest'"
+  - crop: "Cucumis melo"
+    trait: "support"
+    value: "Rankhilfe und Erziehung wurden im Substratversuch eingesetzt."
+    source: "nk_src_rodriguez_melon_2006"
+    quote: "trellised"
+  - crop: "Cucumis melo"
+    trait: "pollination"
+    value: "Hummeln wurden zur Bestäubung eingesetzt."
+    source: "nk_src_rodriguez_melon_2006"
+    quote: "bumble bees"
+  - crop: "Cucumis melo"
+    trait: "recommended_variety"
+    value: "Albizu F1: Galia; früher Erntebeginn und höchster Stückertrag im deutschen Substratversuch."
+    source: "nk_src_lvg_melon_2024"
+    quote: "Albizu"
+  - crop: "Cucumis melo"
+    trait: "recommended_variety"
+    value: "Impero F1: Harper-Typ; ebenfalls im deutschen Steinwollversuch geprüft, später als Albizu."
+    source: "nk_src_lvg_melon_2024"
+    quote: "Impero"
+  - crop: "Pisum sativum"
+    trait: "frost_sensitivity"
+    value: "bedingt frostfest; die Quelle beschreibt Erbsen als frosttolerante Kultur."
+    source: "nk_src_usu_peas"
+    quote: "frost tolerant"
+  - crop: "Brassica oleracea var. gongylodes"
+    trait: "growing_system_suitable"
+    value: "Flache Hydroponik, Floßsysteme und NFT werden für diese Gruppe einschließlich Kohlrabi beschrieben."
+    source: "nk_src_fao_2013"
+    quote: "float systems and NFT"
+  - crop: "Cichorium endivia"
+    trait: "growing_system_suitable"
+    value: "FAO nennt Endivie unter den erfolgreich erdelos angebauten Kulturen."
+    source: "nk_src_fao_2013"
+    quote: "kohlrabi, radish, endive"
+  - crop: "Brassica oleracea var. gongylodes"
+    trait: "frost_sensitivity"
+    value: "bedingt; junge Pflanzen können durch starken Frost geschädigt werden."
+    source: "nk_src_usu_kohlrabi_2020"
+    quote: "damaged by hard frosts"
+  - crop: "Brassica oleracea var. gongylodes"
+    trait: "life_cycle"
+    value: "Zweijährig, zur Knollenernte einjährig kultiviert."
+    source: "nk_src_hortipendium_kohlrabi"
+    quote: "zweijährige Pflanze"
+  - crop: "Brassica rapa subsp. narinosa"
+    trait: "growing_system_suitable"
+    value: "NFT ist direkt erprobt; Eignung auch im VCE-Leitfaden genannt."
+    source: "nk_src_vce_nft_2023"
+    quote: "tatsoi"
+  - crop: "Cichorium endivia"
+    trait: "growing_system_suitable"
+    value: "Frisée wird ausdrücklich als NFT-Kultur genannt."
+    source: "nk_src_vce_nft_2023"
+    quote: "frisee"
+  - crop: "Brassica rapa subsp. narinosa"
+    trait: "recommended_variety"
+    value: "Tatsoi, Herkunft ReinSaat: im deutschen frostfreien Folienhaus ertragreich; Boden-Babyleafversuch, keine Hydroponik-Sortenprüfung."
+    source: "nk_src_lvg_asia_2014"
+    quote: "Tatsoi ReinSaat"
+  - crop: "Brassica rapa var. nipposinica"
+    trait: "recommended_variety"
+    value: "Mandovi, Herkunft Hild: im deutschen geschützten Babyleafversuch geprüft; Kandidat für eigene Hydroponikprüfung."
+    source: "nk_src_lvg_asia_2014"
+    quote: "Mandovi"
+  - crop: "Cichorium endivia"
+    trait: "recommended_variety"
+    value: "Nuance: Eskariol, für Gewächshaus/Herbst in Tabelle ausgewiesen; deutsche Sortensichtung, Beschreibungen teilweise vom Züchter."
+    source: "nk_src_lvg_endive_2017"
+    quote: "Nuance"
+  - crop: "Cichorium endivia"
+    trait: "recommended_variety"
+    value: "Performance: Eskariol, für Herbst und Gewächshaus in Tabelle ausgewiesen; deutsche Sortensichtung."
+    source: "nk_src_lvg_endive_2017"
+    quote: "Performance"
+  - crop: "Apium graveolens var. dulce"
+    trait: "life_cycle"
+    value: "Zweijährige Art; zur Stängelernte im vegetativen Stadium."
+    source: "nk_src_usu_celery"
+    quote: "biennial vegetable"
+  - crop: "Apium graveolens var. dulce"
+    trait: "frost_sensitivity"
+    value: "empfindlich; laut Quelle besonders anfällig für frühe und späte Fröste."
+    source: "nk_src_usu_celery"
+    quote: "very susceptible"
+  - crop: "Anthriscus cerefolium"
+    trait: "growing_system_suitable"
+    value: "Hydroponischer Gewächshausanbau wird in der Fachmonographie beschrieben; konkretes System fehlt."
+    source: "nk_src_prosea_chervil"
+    quote: "hydroponic system year-round"
+  - crop: "Anthriscus cerefolium"
+    trait: "frost_sensitivity"
+    value: "empfindlich laut Fachmonographie."
+    source: "nk_src_prosea_chervil"
+    quote: "susceptible to frost"
+  - crop: "Anthriscus cerefolium"
+    trait: "life_cycle"
+    value: "Einjähriges Kraut."
+    source: "nk_src_prosea_chervil"
+    quote: "Annual"
+  - crop: "Anthriscus cerefolium"
+    trait: "day_length_response"
+    value: "Langtagsbedingungen fördern frühe Blüte; Schwellen-Tageslänge nicht angegeben."
+    source: "nk_src_lvg_chervil_2013"
+    quote: "Unter Langtagsbedingungen kommt Kerbel schnell zur Blüte"
+  - crop: "Anthriscus cerefolium"
+    trait: "recommended_variety"
+    value: "Massa, Herkunft Graines Voltz: geringste Blütenstielzahl im deutschen Gewächshaus-Topfversuch; nicht automatisch auf andere Herkünfte übertragbar."
+    source: "nk_src_lvg_chervil_2013"
+    quote: "'Massa'"
+  - crop: "Nasturtium officinale"
+    trait: "growing_system_suitable"
+    value: "Belüftete Tiefwasser-/Floßkultur ist direkt im Versuch beschrieben."
+    source: "nk_src_walters_lopez_2021"
+    quote: "deep-flow"
+  - crop: "Nasturtium officinale"
+    trait: "life_cycle"
+    value: "Ausdauernde Wasserpflanze; produktive Nutzungsjahre nicht quantifiziert."
+    source: "nk_src_phong_watercress_2019"
+    quote: "aquatic perennial plant"
+  - crop: "Nasturtium officinale"
+    trait: "growing_system_suitable"
+    value: "Nicht zirkulierende Kultur nach Kratky, mit freiem Luftraum oder schwimmender Abdeckung."
+    source: "nk_src_kratky_watercress_2015"
+    quote: "Non-Circulating"
+  - crop: "Physalis peruviana"
+    trait: "growing_system_suitable"
+    value: "Getopfte Hydroponik im Gewächshaus mit Steiner-Nährlösung wurde direkt untersucht."
+    source: "nk_src_physalis_phenology_2021"
+    quote: "potted plant"
+  - crop: "Physalis peruviana"
+    trait: "growing_system_suitable"
+    value: "Deutsche Beobachtungen bestätigen Gewächshausanbau; sie belegen selbst keine Hydroponik."
+    source: "nk_src_aelf_physalis"
+    quote: "unter Glas"
+  - crop: "Brassica oleracea var. italica"
+    trait: "growing_system_suitable"
+    value: "Microgreens auf Hydroponikmatte oder Kokos in flachen Anzuchtschalen; keine automatische Turmempfehlung."
+    source: "nk_src_usu_microgreens_2025"
+    quote: "hydroponic"
+  - crop: "Helianthus annuus"
+    trait: "growing_system_suitable"
+    value: "Microgreens auf Hydroponikmatte oder Kokos in flachen Anzuchtschalen; keine automatische Turmempfehlung."
+    source: "nk_src_usu_microgreens_2025"
+    quote: "hydroponic"
+  - crop: "Pisum sativum"
+    trait: "growing_system_suitable"
+    value: "Microgreens auf Hydroponikmatte oder Kokos in flachen Anzuchtschalen; keine automatische Turmempfehlung."
+    source: "nk_src_usu_microgreens_2025"
+    quote: "hydroponic"
+  - crop: "Zingiber officinale"
+    trait: "growing_system_suitable"
+    value: "DWC mit substratgefüllten Erntekisten: Kokos, Holzfaser-Perlit oder Blähton."
+    source: "nk_src_lwg_ginger_2025"
+    quote: "Deep-Water"
+  - crop: "Zingiber officinale"
+    trait: "propagation"
+    value: "Vegetativ durch Rhizomteilstücke mit Austriebsaugen."
+    source: "nk_src_lwg_ginger_2025"
+    quote: "Teilstücke"
+  - crop: "Ipomoea aquatica"
+    trait: "growing_system_suitable"
+    value: "Kratky-Tankkultur in der Fallstudie erfolgreich; NFT scheiterte dort an verstopfenden Wurzeln."
+    source: "nk_src_nsw_2011"
+    quote: "impeded the flow"
+  - crop: "Ipomoea aquatica"
+    trait: "frost_sensitivity"
+    value: "empfindlich; Wintertemperaturen und Frost begrenzen den Anbau."
+    source: "nk_src_nsw_2011"
+    quote: "frost"
+gaps:
+  - crop: "Cucurbita pepo"
+    quantities: ["nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Cucumis melo"
+    quantities: ["ec", "ph", "nutrient_NO3_N", "nutrient_NH4_N", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plants_per_slot", "seeds_per_cell", "plant_height", "per_capita_consumption"]
+  - crop: "Pisum sativum"
+    quantities: ["ec", "ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "air_temperature_min_growth", "plant_out_night_min", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "propagation_duration", "transplant_to_harvest", "total_growth_days", "regrowth_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Brassica oleracea var. gongylodes"
+    quantities: ["ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "transplant_to_harvest", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Brassica rapa var. nipposinica"
+    quantities: ["ec", "ph", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "plant_height", "yield_per_plant", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Brassica rapa subsp. narinosa"
+    quantities: ["nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "plant_height", "yield_per_plant", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Cichorium endivia"
+    quantities: ["ec", "ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "transplant_to_harvest", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "per_capita_consumption"]
+  - crop: "Apium graveolens var. dulce"
+    quantities: ["nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Anthriscus cerefolium"
+    quantities: ["ec", "ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Nasturtium officinale"
+    quantities: ["nutrient_NO3_N", "nutrient_NH4_N", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "vpd", "germination_days", "harvest_duration", "total_growth_days", "succession_interval", "productive_years", "plants_per_m2", "plants_per_slot", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Physalis peruviana"
+    quantities: ["ec", "ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Brassica oleracea var. italica"
+    quantities: ["nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "air_temperature_min_growth", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Helianthus annuus"
+    quantities: ["ec", "ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "air_temperature_min_growth", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "transplant_to_harvest", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Zingiber officinale"
+    quantities: ["ec", "ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "vpd", "germination_days", "transplant_to_harvest", "harvest_begin_day", "harvest_duration", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_plant", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+  - crop: "Ipomoea aquatica"
+    quantities: ["ph", "nutrient_N", "nutrient_NO3_N", "nutrient_NH4_N", "nutrient_P", "nutrient_K", "nutrient_Ca", "nutrient_Mg", "nutrient_S", "nutrient_Fe", "nutrient_Mn", "nutrient_Zn", "nutrient_B", "nutrient_Cu", "nutrient_Mo", "dli", "ppfd", "photoperiod", "dark_period", "air_temperature_min_growth", "day_temperature_optimum", "night_temperature_optimum", "plant_out_night_min", "heat_stress_max", "germination_temperature_min", "germination_temperature_optimum", "root_zone_temperature_min", "root_zone_temperature_optimum", "root_zone_temperature_max", "humidity", "vpd", "germination_days", "propagation_duration", "harvest_begin_day", "harvest_duration", "total_growth_days", "regrowth_interval", "succession_interval", "productive_years", "plant_spacing", "plants_per_m2", "plants_per_slot", "seeds_per_cell", "plant_height", "yield_per_area", "piece_weight", "harvest_months_field", "harvest_months_greenhouse", "per_capita_consumption"]
+report: |
+  Die Datei behandelt ausschließlich die ausgewählten zusätzlichen Kulturen. Kompakte Blattkulturen und Microgreens stehen neben anspruchsvolleren Sommer- und Langzeitkulturen; die Auswahl ist keine Empfehlung, alle gleichzeitig im kleinen Gewächshaus anzubauen. Snackgurke wird nicht zusätzlich angelegt, weil Cucumis sativus bereits vorhanden ist. Stangensellerie ist nicht Schnitt- oder Knollensellerie; Endivie ist nicht Chicorée; Sommerportulak und Winterpostelein werden nicht vermischt. Mizuna wird unter var. nipposinica geführt, auch wenn Quellen var. japonica verwenden. Tatsoi wird als eigener Kulturtyp von vorhandenem Pak Choi getrennt. Erbse, Brokkoli und Sonnenblume besitzen ausdrücklich als Microgreens gekennzeichnete Einträge. Hierfür gelten keine pauschalen Turmempfehlungen.
+
+  Die Zahlen behalten ihren Quellenkontext: Versuchsbedingungen sind keine automatisch freizugebenden Sollwerte. Insbesondere Mizuna-Lichtbehandlungen, VPD-Mittelwerte und Brunnenkresse-Protokolle sind entsprechend kommentiert. Reine Heizsollwerte und beobachtete Klimamittel wurden nicht in Temperatur-Optima oder Kardinaltemperaturen umgedeutet. Das Fruchtphasen-Rezept für Melone aus nk_src_rodriguez_melon_2006 ist nach Elementen erfasst; andere Phasen sind nur für Gesamt-N enthalten. Das Brunnenkresse-Jungpflanzenrezept aus nk_src_walters_lopez_2021 enthält ausdrücklich zusätzliches Mg und S aus Magnesiumsulfat. Für andere Stadien bleiben Rezeptlücken bestehen; Gesamt-N wurde nicht in unbelegte NO3-N- und NH4-N-Anteile aufgeteilt. Das Huett-Salatrezept aus nk_src_nsw_2011 wurde nicht als artspezifisch optimiertes Tatsoi- oder Mizunarezept importiert. Die im Seitenbild problematische Düngertabelle von nk_src_lwg_ginger_2025 wurde ausgelassen: auffällig wiederholte Zahlen, ungewöhnliche NH4-Beschriftung und unklare EC-Einheit erlauben keine sichere Übernahme. Saft-pH und Saft-EC der Physalis-Phänologiestudie wurden ebenfalls nicht als Lösungswerte verwendet.
+
+  Umrechnungen sind ausdrücklich kenntlich: °F nach (°F − 32) × 5/9, bei endlosen Dezimalentwicklungen auf sechs Nachkommastellen gerundet; Wochen × 7; Zoll × 0,0254 m; Gramm / 1000. dS/m entspricht numerisch mS/cm. Es wurden keine eigenen Mittelwerte gebildet; Quellenmittelwerte sind als solche bezeichnet. Lichtbehandlungen bleiben einzelne Datensätze statt eines erfundenen Optimumsbereiches. Bei additiven oder geometrischen Rechnungen enthält original die Ausgangsgröße, weitere Komponenten stehen ausdrücklich im Kommentar. pH, Monate und Samen/Zelle sind die notwendigen dimensionslosen bzw. Zähl-Einheiten. Die kurzen wörtlichen quote-Fragmente werden durch where eindeutig verortet. Die tatsächlich geöffnete PROSEA-Online-Fachmonographie besitzt keine Seitenzählung; eine gedruckte Seitenzahl wird nicht behauptet.
+
+  Widersprüche bleiben sichtbar: Kohlrabi-Keimtage unterscheiden sich innerhalb von nk_src_hortipendium_kohlrabi zwischen Tabelle und Fließtext. Erbsenzeiten von MSU und USU werden nicht geglättet. Unterschiedliche Brunnenkresse-ECs gehören zu anderen Stadien, Systemen oder Protokollen. Beim Stangensellerie wurde die eindeutig beschriebene Reihenpflanzung des Fachabschnitts übernommen; seine Zusammenfassung nennt andere Abstände. Der Ingwerbericht enthält widersprüchliche Tageszahlen und Kalenderdaten; seine ausdrücklich genannten Kulturtage bleiben unverändert gekennzeichnet. Seine Erträge beziehen sich auf Nettoproduktionsfläche und einen nicht randomisierten Tastversuch ohne statistische Absicherung. Melonenerträge aus Florida und Heidelberg sind keine einheitliche Saisonprognose. Die kleinen Winter-Endivienköpfe und fehlenden signifikanten Sortenertragsunterschiede erlauben keine gesicherte Sortenrangfolge.
+
+  greenhouse bezeichnet bei deutschen Ertragsversuchen vielfach Bodenkultur, nicht automatisch Hydroponik; substrate bezeichnet erdeloses Medium bzw. Anzucht. DFT/deep-flow wird als dwc normalisiert, Ingwer-DWC nutzt zusätzlich Substratkisten. Saatkörner je Erdpresstopf oder Netztopf sind nicht Pflanzen je endgültigem Pflanzplatz. Deutsche Bodenkultur-Sortensichtungen liefern ausdrücklich eingeschränkte Kandidaten, keine Hydroponikvalidierung; ausländische Sorten werden nicht zu Deutschland-Empfehlungen umetikettiert. Die Gewächshaus-Erntemonate sind nur beobachtete Versuchsfenster, keine allgemeingültigen Saisonkalender. Jahreswechsel und Kalenderwochen wurden nicht zu falschen Monatsintervallen verformt. Die Endivien-Freilandsaison stammt getrennt aus dem BZfE. Ein Berlin-spezifischer Kulturkalender fehlt überwiegend.
+
+  gaps listet sämtliche völlig unbelegten quantitativen Größen je Kultur; Nährlösungs-pH bleibt auch bei vorhandenem Boden-pH eine Lücke. Ein vorhandener Schlüssel belegt nur mindestens einen Kontext, nicht alle Stadien und Systeme. Weitere Lücken sind insbesondere vollständige Stadienrezepte, Kardinal- und Wurzeltemperaturen, Pflanzen je Systemplatz, produktive Jahre, VPD-Optima, Nachtanforderungen und Lichtreaktionen außerhalb der genannten Protokolle. Für Kerbel ist Langtag-Blütenförderung belegt, aber keine Stunden-Schwelle. Artenbezogener deutscher Pro-Kopf-Verbrauch bleibt offen: Amtliche BLE-Downloads wurden gefunden, waren hier jedoch nicht als Tabelleninhalt lesbar; Sammelgruppen werden nicht umgelegt. Pflege- und Entspitzungsintervalle sind überwiegend unbelegt; das Schema besitzt keinen eigenen numerischen Pflegeschlüssel, Bewässerungsintervalle werden nicht als Nachwuchszeit ausgegeben. Alle gelisteten URLs wurden erneut geprüft und alle quote-Fragmente in den geöffneten Quelltexten abgeglichen; geeignete deutsche Tabellen zusätzlich im Seitenbild. Einzelne PDF-Direktaufrufe waren zeitweise blockiert, erneutes Öffnen der bereits gelesenen Dokumentreferenz gelang. Nicht geöffnete Volltexte und bloße Suchtreffer sind keine Zahlenquellen. paywall: false bezieht sich auf den verwendeten lesbaren Umfang, bei Physalis auf den Abstract. not stated bedeutet keine verifizierte Lizenz, keine pauschale Nutzungsfreigabe.

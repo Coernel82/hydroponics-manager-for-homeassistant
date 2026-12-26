@@ -1,0 +1,1046 @@
+[
+ {
+  "source_id": "nk_src_osu_2017",
+  "value_index": 0,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_osu_2017",
+  "value_index": 1,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_osu_2017",
+  "value_index": 2,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_osu_2017",
+  "value_index": 3,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_osu_2017",
+  "value_index": 4,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_osu_2017",
+  "value_index": 5,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_dlr_zucchini",
+  "value_index": 6,
+  "verdict": "verified",
+  "note": "Page 1 text; 0,80x1,00 m gives 1.25 plants/m2 correct."
+ },
+ {
+  "source_id": "nk_src_dlr_zucchini",
+  "value_index": 7,
+  "verdict": "verified",
+  "note": "Page 1 text; 0,80x1,00 m gives 1.25 plants/m2 correct."
+ },
+ {
+  "source_id": "nk_src_dlr_zucchini",
+  "value_index": 8,
+  "verdict": "verified",
+  "note": "Page 1 text; 0,80x1,00 m gives 1.25 plants/m2 correct."
+ },
+ {
+  "source_id": "nk_src_dlr_zucchini",
+  "value_index": 9,
+  "verdict": "verified",
+  "note": "Page 1 text; 0,80x1,00 m gives 1.25 plants/m2 correct."
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 10,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 11,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 12,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 13,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 14,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 15,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 16,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 17,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 18,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 19,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 20,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 21,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 22,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 23,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 24,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 25,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 26,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 27,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 28,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_rodriguez_melon_2006",
+  "value_index": 29,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 30,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 31,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 32,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 33,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 34,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 35,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 36,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 37,
+  "verdict": "verified",
+  "note": "10 weeks is the shortest culture time (Albizu F1), experiment result, from planting KW11 to harvest KW21."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 38,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_lvg_melon_2024",
+  "value_index": 39,
+  "verdict": "verified",
+  "note": "Experiment result (heated greenhouse, rockwool)."
+ },
+ {
+  "source_id": "nk_src_usu_peas",
+  "value_index": 40,
+  "verdict": "verified",
+  "note": "Garden/soil culture (e.g. 80F \"do poorly\")."
+ },
+ {
+  "source_id": "nk_src_usu_peas",
+  "value_index": 41,
+  "verdict": "verified",
+  "note": "Garden/soil culture (e.g. 80F \"do poorly\")."
+ },
+ {
+  "source_id": "nk_src_usu_peas",
+  "value_index": 42,
+  "verdict": "verified",
+  "note": "Garden/soil culture (e.g. 80F \"do poorly\")."
+ },
+ {
+  "source_id": "nk_src_usu_peas",
+  "value_index": 43,
+  "verdict": "verified",
+  "note": "Garden/soil culture (e.g. 80F \"do poorly\")."
+ },
+ {
+  "source_id": "nk_src_usu_peas",
+  "value_index": 44,
+  "verdict": "verified",
+  "note": "Heading in source is \"How to Harvest Peas\", not \"Harvest and Storage\"; value correct. Garden soil culture, not hydroponic."
+ },
+ {
+  "source_id": "nk_src_msu_peas",
+  "value_index": 45,
+  "verdict": "unreachable",
+  "note": "WebFetch returned empty content twice (2 requests)"
+ },
+ {
+  "source_id": "nk_src_msu_peas",
+  "value_index": 46,
+  "verdict": "unreachable",
+  "note": "WebFetch returned empty content twice (2 requests)"
+ },
+ {
+  "source_id": "nk_src_msu_peas",
+  "value_index": 47,
+  "verdict": "unreachable",
+  "note": "WebFetch returned empty content twice (2 requests)"
+ },
+ {
+  "source_id": "nk_src_msu_peas",
+  "value_index": 48,
+  "verdict": "unreachable",
+  "note": "WebFetch returned empty content twice (2 requests)"
+ },
+ {
+  "source_id": "nk_src_fao_2013",
+  "value_index": 49,
+  "verdict": "verified",
+  "note": "\"about 1.3 dS/m for kohlrabi\" suggested EC level in nutrient solutions, Ch.12 p.351 (basis not stated)."
+ },
+ {
+  "source_id": "nk_src_usu_kohlrabi_2020",
+  "value_index": 50,
+  "verdict": "not_checked",
+  "note": "extension.usu.edu 2-request limit reached"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 51,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 52,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 53,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 54,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 55,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 56,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_hortipendium_kohlrabi",
+  "value_index": 57,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 58,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 59,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 60,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 61,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 62,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 63,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 64,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 65,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 66,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 67,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 68,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 69,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 70,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 71,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 72,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_mizuna_light_2021",
+  "value_index": 73,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_nsw_2011",
+  "value_index": 74,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_nsw_2011",
+  "value_index": 75,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 76,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 77,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 78,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 79,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 80,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 81,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 82,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 83,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 84,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_lvg_asia_2014",
+  "value_index": 85,
+  "verdict": "verified",
+  "note": "Experiment result, cold foil house in soil/substrate, not hydroponic; Korn/EPT 5-6 per table."
+ },
+ {
+  "source_id": "nk_src_umass_endive",
+  "value_index": 86,
+  "verdict": "verified",
+  "note": "Field soil culture (pH is soil pH); germination/transplant statements are for lettuce and endive."
+ },
+ {
+  "source_id": "nk_src_umass_endive",
+  "value_index": 87,
+  "verdict": "verified",
+  "note": "Field soil culture (pH is soil pH); germination/transplant statements are for lettuce and endive."
+ },
+ {
+  "source_id": "nk_src_umass_endive",
+  "value_index": 88,
+  "verdict": "verified",
+  "note": "Field soil culture (pH is soil pH); germination/transplant statements are for lettuce and endive."
+ },
+ {
+  "source_id": "nk_src_umass_endive",
+  "value_index": 89,
+  "verdict": "verified",
+  "note": "Field soil culture (pH is soil pH); germination/transplant statements are for lettuce and endive."
+ },
+ {
+  "source_id": "nk_src_bzfe_endive",
+  "value_index": 90,
+  "verdict": "verified",
+  "note": "Sentence is \"Von etwa Mitte Mai bis Ende November stehen heimische Freilandsalate zur Verfuegung\": general field-salad season, not endive-specific; months 5-11 ok."
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 91,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 92,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 93,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 94,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 95,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 96,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 97,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 98,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_lvg_endive_2017",
+  "value_index": 99,
+  "verdict": "not_checked",
+  "note": "lvg host 2-source limit (fewer values)"
+ },
+ {
+  "source_id": "nk_src_usu_celery",
+  "value_index": 100,
+  "verdict": "not_checked",
+  "note": "extension.usu.edu 2-request limit reached"
+ },
+ {
+  "source_id": "nk_src_usu_celery",
+  "value_index": 101,
+  "verdict": "not_checked",
+  "note": "extension.usu.edu 2-request limit reached"
+ },
+ {
+  "source_id": "nk_src_prosea_chervil",
+  "value_index": 102,
+  "verdict": "verified",
+  "note": "Source: \"as short as 6 weeks in a greenhouse\" (minimum, not typical)."
+ },
+ {
+  "source_id": "nk_src_prosea_chervil",
+  "value_index": 103,
+  "verdict": "verified",
+  "note": "2.3 kg/m2 after 42 days in greenhouse hydroponics; single report."
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 104,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 105,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 106,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 107,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 108,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 109,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 110,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 111,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 112,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 113,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 114,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 115,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 116,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 117,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 118,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 119,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 120,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_walters_lopez_2021",
+  "value_index": 121,
+  "verdict": "not_checked",
+  "note": "excluded host"
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 122,
+  "verdict": "verified",
+  "note": "Experiment setting (DFT Hoagland), not recommendation."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 123,
+  "verdict": "verified",
+  "note": "Experiment setting (seedling age at transplant)."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 124,
+  "verdict": "verified",
+  "note": "Experiment setting (DFT Hoagland), not recommendation."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 125,
+  "verdict": "verified",
+  "note": "Experiment setting (DFT Hoagland), not recommendation."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 126,
+  "verdict": "verified",
+  "note": "Setting for germination room; RH 65 +-10 %."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 127,
+  "verdict": "verified",
+  "note": "Setting for germination room; RH 75 +-10 %."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 128,
+  "verdict": "verified",
+  "note": "Reported as average greenhouse RH during study (measured conditions), not a target."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 129,
+  "verdict": "verified",
+  "note": "Germination room setting 180 +-10."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 130,
+  "verdict": "verified",
+  "note": "Experiment setting (DFT Hoagland), not recommendation."
+ },
+ {
+  "source_id": "nk_src_phong_watercress_2019",
+  "value_index": 131,
+  "verdict": "verified",
+  "note": "Experiment setting (DFT Hoagland), not recommendation."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 132,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 133,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 134,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 135,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 136,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 137,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 138,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_kratky_watercress_2015",
+  "value_index": 139,
+  "verdict": "verified",
+  "note": "Kratky non-circulating; ratoon 28/35 d are experiment results at Mealani/Volcano; EC \"mS\" ok as mS/cm."
+ },
+ {
+  "source_id": "nk_src_physalis_phenology_2021",
+  "value_index": 140,
+  "verdict": "unreachable",
+  "note": "redirect loop (>10 redirects), host stopped"
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 141,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 142,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 143,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 144,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 145,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 146,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 147,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 148,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 149,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 150,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 151,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 152,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 153,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 154,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 155,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 156,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 157,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_usu_microgreens_2025",
+  "value_index": 158,
+  "verdict": "verified",
+  "note": "Microgreens general guidelines/Table 1; microgreens not grown crop."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 159,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 160,
+  "verdict": "mismatch",
+  "note": "80 % is only the stated TARGET (Ziel) for growth phase; source says it was far from reached, often <50 %. Not a usable measured/recommended value."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 161,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 162,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 163,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 164,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 165,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 166,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 167,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 168,
+  "verdict": "verified",
+  "note": "Experiment (Tastversuch, not randomised); Table 1 rhizome yields match."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 169,
+  "verdict": "verified",
+  "note": "352 days for Blaehton/Holzfaser-Perlit basins; experiment result."
+ },
+ {
+  "source_id": "nk_src_lwg_ginger_2025",
+  "value_index": 170,
+  "verdict": "verified",
+  "note": "Text p.3 says Kokos harvest 355 days after planting, but the S.7 timeline dates (22.01.2024 to 15.01.2025) give 359 days: internal inconsistency in source. Experiment result."
+ },
+ {
+  "source_id": "nk_src_nsw_2011",
+  "value_index": 171,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_nsw_2011",
+  "value_index": 172,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "nk_src_nsw_2011",
+  "value_index": 173,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ }
+]

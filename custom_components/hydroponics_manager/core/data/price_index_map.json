@@ -1,0 +1,47 @@
+{
+  "_about": "Stage FIN: crop -> item (Gueterart) or group of the German consumer price index (Destatis statistic 61111, base 2020 = 100). Only codes whose wording in the weighting pattern 2020 names the crop are mapped as items; vegetables and fruit without such an item use the group of fresh vegetables or fresh fruit (labelled as a group index); herbs and the rest stay without an index (the price is not carried forward). Codes and texts copied from the source below on 2026-11-05.",
+  "source": {
+    "title": "Verbraucherpreisindex für Deutschland - Wägungsschema für das Basisjahr 2020 (Statistisches Bundesamt, erschienen 22.02.2023)",
+    "url": "https://www.destatis.de/DE/Themen/Wirtschaft/Preise/Verbraucherpreisindex/Methoden/Downloads/waegungsschema-2020.pdf",
+    "checked_on": "2026-11-05",
+    "licence": "dl-de/by-2-0",
+    "attribution": "Statistisches Bundesamt (Destatis), Genesis-Online; Datenlizenz Deutschland - Namensnennung - Version 2.0"
+  },
+  "table": {
+    "statistic": "61111",
+    "candidate": "61111-0006",
+    "verified": false,
+    "title": "Verbraucherpreisindex: Deutschland, Monate, Klassifikation der Verwendungszwecke des Individualkonsums (COICOP 2-/3-/4-/5-/10-Steller/Sonderpositionen)",
+    "note": "The title is the one of a GENESIS export seen in a secondary source (row keys like CC13-77); the table code 61111-0006 is a candidate that no request has confirmed (no token). The user can set another table code in the options."
+  },
+  "groups": {
+    "01171": {"text": "Gemüse (ohne Kartoffeln), frisch oder gekühlt", "crop_group": "vegetable"},
+    "01161": {"text": "Obst, frisch oder gekühlt", "crop_group": "fruit"}
+  },
+  "items": {
+    "0117131100": {"text": "Tomaten", "crops": ["crop:solanum_lycopersicum"]},
+    "0117133100": {"text": "Paprika", "crops": ["crop:capsicum_annuum"]},
+    "0117134100": {"text": "Gurken", "crops": ["crop:cucumis_sativus"]},
+    "0117111100": {"text": "Kopfsalat oder Eisbergsalat", "crops": ["crop:lactuca_sativa"]},
+    "0117119000": {"text": "Feldsalat, Lauch, Sellerie oder Ähnliches", "crops": ["crop:valerianella_locusta", "crop:apium_graveolens_dulce"]},
+    "0117121000": {"text": "Blumenkohl, Wirsing oder anderer Kohl", "crops": ["crop:brassica_oleracea_sabellica", "crop:brassica_oleracea_gongylodes", "crop:brassica_oleracea_italica"]},
+    "0117139000": {"text": "Kürbisse, Auberginen oder Mais", "crops": ["crop:solanum_melongena", "crop:cucurbita_pepo"]},
+    "0117141100": {"text": "Zwiebeln, Knoblauch oder Ähnliches", "crops": ["crop:allium_cepa"]},
+    "0117142100": {"text": "Champignons oder andere Pilze", "crops": []},
+    "0117149200": {"text": "Hülsenfrüchte, Spargel, Radieschen oder Ähnliches", "crops": ["crop:raphanus_sativus", "crop:phaseolus_vulgaris", "crop:pisum_sativum"]},
+    "0116161100": {"text": "Erdbeeren, Himbeeren, Stachelbeeren oder Ähnliches", "crops": ["crop:fragaria_ananassa", "crop:fragaria_vesca"]},
+    "0116170000": {"text": "Kiwis, Melonen oder Ähnliches", "crops": ["crop:cucumis_melo"]}
+  },
+  "open_food_facts": {
+    "_about": "Developer suggestion of the Open Food Facts category per crop; the user can change the tag before asking. Only en:tomatoes was seen in a response (2026-11-05).",
+    "categories": {
+      "crop:solanum_lycopersicum": {"tag": "en:tomatoes", "verified": true},
+      "crop:cucumis_sativus": {"tag": "en:cucumbers", "verified": false},
+      "crop:capsicum_annuum": {"tag": "en:bell-peppers", "verified": false},
+      "crop:lactuca_sativa": {"tag": "en:lettuces", "verified": false},
+      "crop:fragaria_ananassa": {"tag": "en:strawberries", "verified": false},
+      "crop:cucurbita_pepo": {"tag": "en:zucchini", "verified": false},
+      "crop:ocimum_basilicum": {"tag": "en:basil", "verified": false}
+    }
+  }
+}

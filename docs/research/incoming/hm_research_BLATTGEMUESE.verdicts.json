@@ -1,0 +1,1130 @@
+[
+ {
+  "source_id": "bg_src_osu_ec",
+  "value_index": 0,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_osu_ec",
+  "value_index": 1,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_osu_ec",
+  "value_index": 2,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_osu_ec",
+  "value_index": 3,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_osu_ec",
+  "value_index": 4,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_osu_ec",
+  "value_index": 5,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 6,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 7,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 8,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 9,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 10,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 11,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 12,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 13,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 14,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 15,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 16,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 17,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 18,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 19,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 20,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 21,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 22,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 23,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 24,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 25,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 26,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_lwg_hydro",
+  "value_index": 27,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_horti_lettuce",
+  "value_index": 28,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_lettuce",
+  "value_index": 29,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_lettuce",
+  "value_index": 30,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_lettuce",
+  "value_index": 31,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 32,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 33,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 34,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 35,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 36,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 37,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 38,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 39,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 40,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 41,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 42,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 43,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 44,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 45,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 46,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 47,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_cnr_babyleaf",
+  "value_index": 48,
+  "verdict": "unreachable",
+  "note": "HTTP 403, host stopped"
+ },
+ {
+  "source_id": "bg_src_umn_chard",
+  "value_index": 49,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_umn_chard",
+  "value_index": 50,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_umn_chard",
+  "value_index": 51,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_umn_chard",
+  "value_index": 52,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 53,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 54,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 55,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 56,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 57,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 58,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 59,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 60,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 61,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 62,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 63,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 64,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 65,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 66,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 67,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 68,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 69,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 70,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 71,
+  "verdict": "verified",
+  "note": "matches source text \"50-68 F (15-20 C)\"; but 50 F = 10 C, source is internally inconsistent, duplicate of #70"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 72,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 73,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_uga_spinach",
+  "value_index": 74,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_spinach",
+  "value_index": 75,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_spinach",
+  "value_index": 76,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_spinach",
+  "value_index": 77,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_spinach",
+  "value_index": 78,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_ble_consumption",
+  "value_index": 79,
+  "verdict": "unreachable",
+  "note": "HTTP 404"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 80,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 81,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 82,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 83,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 84,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 85,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_light",
+  "value_index": 86,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 87,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 88,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 89,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 90,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 91,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 92,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 93,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 94,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 95,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 96,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 97,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 98,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 99,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 100,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_mustard_micro",
+  "value_index": 101,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_mustard",
+  "value_index": 102,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_mustard",
+  "value_index": 103,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_mustard",
+  "value_index": 104,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_usu_mustard",
+  "value_index": 105,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_kale_design",
+  "value_index": 106,
+  "verdict": "not_checked",
+  "note": "PMC host budget/challenge"
+ },
+ {
+  "source_id": "bg_src_kale_design",
+  "value_index": 107,
+  "verdict": "not_checked",
+  "note": "PMC host budget/challenge"
+ },
+ {
+  "source_id": "bg_src_kale_design",
+  "value_index": 108,
+  "verdict": "not_checked",
+  "note": "PMC host budget/challenge"
+ },
+ {
+  "source_id": "bg_src_kale_design",
+  "value_index": 109,
+  "verdict": "not_checked",
+  "note": "PMC host budget/challenge"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 110,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 111,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 112,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 113,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 114,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 115,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 116,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 117,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 118,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 119,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 120,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 121,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 122,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 123,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 124,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 125,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 126,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_brassica_dosing",
+  "value_index": 127,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_pak_ec",
+  "value_index": 128,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_pak_ec",
+  "value_index": 129,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_pak_ec",
+  "value_index": 130,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_pak_ec",
+  "value_index": 131,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_pak_ec",
+  "value_index": 132,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_lwg_pak",
+  "value_index": 133,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_lwg_pak",
+  "value_index": 134,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 135,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 136,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 137,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 138,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 139,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 140,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 141,
+  "verdict": "verified",
+  "note": "value present, but EC is the result of N-level treatments (1/10/20 mM N), not a recommended target"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 142,
+  "verdict": "verified",
+  "note": "value present, but EC is the result of N-level treatments (1/10/20 mM N), not a recommended target"
+ },
+ {
+  "source_id": "bg_src_wildrocket_plasma",
+  "value_index": 143,
+  "verdict": "verified",
+  "note": "value present, but EC is the result of N-level treatments (1/10/20 mM N), not a recommended target"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 144,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 145,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 146,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 147,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 148,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 149,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_rocket",
+  "value_index": 150,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_wisconsin_eruca",
+  "value_index": 151,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wisconsin_eruca",
+  "value_index": 152,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_wisconsin_eruca",
+  "value_index": 153,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_eruca_floating",
+  "value_index": 154,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_eruca_floating",
+  "value_index": 155,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_eruca_floating",
+  "value_index": 156,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_eruca_floating",
+  "value_index": 157,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_eruca_floating",
+  "value_index": 158,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_horti_cress",
+  "value_index": 159,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cress",
+  "value_index": 160,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cress",
+  "value_index": 161,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cress",
+  "value_index": 162,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_cress_salinity",
+  "value_index": 163,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cress_salinity",
+  "value_index": 164,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cress_salinity",
+  "value_index": 165,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cress_salinity",
+  "value_index": 166,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cress_salinity",
+  "value_index": 167,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cress_salinity",
+  "value_index": 168,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornsalad_salinity",
+  "value_index": 169,
+  "verdict": "unreachable",
+  "note": "PMC reCAPTCHA challenge, host stopped"
+ },
+ {
+  "source_id": "bg_src_cornsalad_salinity",
+  "value_index": 170,
+  "verdict": "unreachable",
+  "note": "PMC reCAPTCHA challenge, host stopped"
+ },
+ {
+  "source_id": "bg_src_cornsalad_salinity",
+  "value_index": 171,
+  "verdict": "unreachable",
+  "note": "PMC reCAPTCHA challenge, host stopped"
+ },
+ {
+  "source_id": "bg_src_cornsalad_salinity",
+  "value_index": 172,
+  "verdict": "unreachable",
+  "note": "PMC reCAPTCHA challenge, host stopped"
+ },
+ {
+  "source_id": "bg_src_cornsalad_salinity",
+  "value_index": 173,
+  "verdict": "unreachable",
+  "note": "PMC reCAPTCHA challenge, host stopped"
+ },
+ {
+  "source_id": "bg_src_horti_cornsalad",
+  "value_index": 174,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cornsalad",
+  "value_index": 175,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cornsalad",
+  "value_index": 176,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cornsalad",
+  "value_index": 177,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cornsalad",
+  "value_index": 178,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_horti_cornsalad",
+  "value_index": 179,
+  "verdict": "not_checked",
+  "note": "excluded host (not contacted)"
+ },
+ {
+  "source_id": "bg_src_sfg_cornsalad",
+  "value_index": 180,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_sfg_cornsalad",
+  "value_index": 181,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_sfg_cornsalad",
+  "value_index": 182,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_sfg_cornsalad",
+  "value_index": 183,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_vce_greens",
+  "value_index": 184,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_vce_greens",
+  "value_index": 185,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_lettuce",
+  "value_index": 186,
+  "verdict": "verified",
+  "note": "ok"
+ },
+ {
+  "source_id": "bg_src_cornell_spinach",
+  "value_index": 187,
+  "verdict": "verified",
+  "note": "ok"
+ }
+]

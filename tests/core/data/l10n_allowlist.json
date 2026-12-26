@@ -1,0 +1,40 @@
+{
+  "_comment": "What the localization audit (tools/l10n_audit.py) lets stand in German texts. Every entry has a reason; an entry that matches nothing in a run fails the test (no stale entries). Spans of data (entity ids and the friendly name before them, URLs, IANA time zones, strings stored in the offline registry, the collector datasets and the envelope catalogue) are removed by the tool itself, not listed here. In the static sources a code token that stands unchanged in the English original of the same text is an identifier shown on purpose (service fields, service names).",
+  "tokens": {
+    "mobile_app_partner": "Example name of a notify service of the companion app, as the user would type it.",
+    "mobile_app_nachbar": "Example name of a notify service of the companion app, as the user would type it.",
+    "mobile_app_meinhandy": "Example name of a notify service of the companion app, as the user would type it.",
+    "update_heat_storage": "Name of the service that links the temperature sensors of a heat storage; the user finds it in Developer tools.",
+    "dim_percent": "Name of the field of a light plan (service set_light_schedule) that a message refers to.",
+    "no3_n": "Key of the nitrate nitrogen in the composition of a fertilizer, as the user has to type it.",
+    "nh4_n": "Key of the ammonium nitrogen in the composition of a fertilizer, as the user has to type it.",
+    "d_t": "Symbol d_t of the formula of EN ISO 13370 (equivalent thickness of the floor)."
+  },
+  "token_patterns": [
+    {
+      "regex": "(?:wall|roof)_\\d+",
+      "reason": "Key of a wall or roof face, shown beside its name ('Wand Südwest (wall_0)'): it is the argument the user passes to set_greenhouse_envelope."
+    }
+  ],
+  "words": {
+    "enabled": "Name of a field in the data of set_automation_settings (a YAML key), written as the user has to type it.",
+    "true": "The JSON/YAML literal in the example of set_automation_settings."
+  },
+  "texts": {},
+  "text_patterns": [
+    {
+      "regex": "Research confidence: (?:high|medium|low)",
+      "reason": "A source-value note of the offline registry (quoted registry prose, English by design). The panel only replaces record ids inside it, so the text is no longer equal to the stored note and the registry strings cannot be matched exactly."
+    }
+  ],
+  "span_patterns": [
+    {
+      "regex": "To-do",
+      "reason": "Name of the Home Assistant to-do platform ('To-do-Liste'); the English 'to' is part of that proper name, not a leftover."
+    },
+    {
+      "regex": "Weather data by Open-Meteo\\.com",
+      "reason": "Attribution that the licence of Open-Meteo (CC BY 4.0) requires in this wording."
+    }
+  ]
+}

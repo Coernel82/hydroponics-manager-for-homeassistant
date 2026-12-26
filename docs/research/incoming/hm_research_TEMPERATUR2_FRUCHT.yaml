@@ -1,0 +1,1445 @@
+schema: hm_research_v1
+group: TEMPERATUR2_FRUCHT
+generated_on: '2026-11-20'
+sources:
+- id: t2_ec_tomato
+  title: 'EcoCrop data sheet: Solanum lycopersicum, id 1379'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1379
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_cucumber
+  title: 'EcoCrop data sheet: Cucumis sativus, id 817'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=817
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_chili
+  title: 'EcoCrop data sheet: Capsicum chinense, id 4178'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=4178
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_aubergine
+  title: 'EcoCrop data sheet: Solanum melongena, id 1965'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1965
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_zucchini
+  title: 'EcoCrop data sheet: Cucurbita pepo, id 821'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=821
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_melon
+  title: 'EcoCrop data sheet: Cucumis melo, id 815'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=815
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_pea
+  title: 'EcoCrop data sheet: Pisum sativum, id 1721'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1721
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_strawberry
+  title: 'EcoCrop data sheet: Fragaria x ananassa, id 1112'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1112
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_woodland
+  title: 'EcoCrop data sheet: Fragaria vesca, id 2301'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2301
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_sunflower
+  title: 'EcoCrop data sheet: Helianthus annuus, id 1191'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1191
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_waterspinach
+  title: 'EcoCrop data sheet: Ipomoea aquatica, id 1264'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1264
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_cucumber_view
+  title: 'EcoCrop crop view: Cucumis sativus, id 817'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=817
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ec_aubergine_view
+  title: 'EcoCrop crop view: Solanum melongena, id 1965'
+  publisher: FAO EcoCrop
+  year: null
+  kind: government
+  url: https://ecocrop.apps.fao.org/ecocrop/srv/en/cropView?id=1965
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ab_tomato
+  title: Tomato plant propagation in commercial greenhouse tomato production
+  publisher: Alberta Agriculture
+  year: null
+  kind: extension
+  url: https://www.alberta.ca/tomato-plant-propagation-in-commercial-greenhouse-tomato-production
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ab_pepper
+  title: Production of sweet bell peppers
+  publisher: Alberta Agriculture
+  year: null
+  kind: extension
+  url: https://www.alberta.ca/production-of-sweet-bell-peppers
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_rutgers
+  title: High Temperatures and Effect on Tomato Pollination and Fruit Set
+  publisher: Rutgers NJAES Plant and Pest Advisory
+  year: null
+  kind: extension
+  url: https://plant-pest-advisory.rutgers.edu/high-temperatures-and-effect-on-tomato-pollination-and-fruit-set/
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_ginger
+  title: Influence of High-Temperature and Intense Light on the Enzymatic Antioxidant System in Ginger (Zingiber officinale Roscoe) Plantlets
+  publisher: Metabolites (MDPI), 2023
+  year: null
+  kind: peer_reviewed
+  url: https://pmc.ncbi.nlm.nih.gov/articles/PMC10534589/
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+- id: t2_src_usu_tunnel
+  title: Temperature Management in High Tunnels (Horticulture/HighTunnels/2010-04), Table 3 'Cardinal temperature for growth of selected vegetables'
+  publisher: Utah State University Extension (Brent Black, Dan Drost); table from Knott's Handbook for Vegetable Growers, 4th ed.
+  year: 2010
+  kind: university_extension
+  url: https://sare.org/wp-content/uploads/Temperature-Management-in-High-Tunnels.pdf
+  paywall: false
+  licence_note: not stated
+  accessed: '2026-11-20'
+crops:
+- scientific: Solanum lycopersicum
+  de: Tomate
+  new: false
+  why_suitable: null
+- scientific: Capsicum annuum
+  de: Paprika
+  new: false
+  why_suitable: null
+- scientific: Capsicum chinense
+  de: Chili
+  new: false
+  why_suitable: null
+- scientific: Cucumis sativus
+  de: Gurke
+  new: false
+  why_suitable: null
+- scientific: Solanum melongena
+  de: Aubergine
+  new: false
+  why_suitable: null
+- scientific: Cucurbita pepo
+  de: Zucchini
+  new: false
+  why_suitable: null
+- scientific: Cucumis melo
+  de: Melone
+  new: false
+  why_suitable: null
+- scientific: Pisum sativum
+  de: Erbse
+  new: false
+  why_suitable: null
+- scientific: Phaseolus vulgaris
+  de: Gartenbohne
+  new: false
+  why_suitable: null
+- scientific: Fragaria x ananassa
+  de: Erdbeere
+  new: false
+  why_suitable: null
+- scientific: Fragaria vesca
+  de: Walderdbeere
+  new: false
+  why_suitable: null
+- scientific: Physalis peruviana
+  de: Kapstachelbeere
+  new: false
+  why_suitable: null
+- scientific: Helianthus annuus
+  de: Sonnenblume
+  new: false
+  why_suitable: null
+- scientific: Zingiber officinale
+  de: Ingwer
+  new: false
+  why_suitable: null
+- scientific: Ipomoea aquatica
+  de: Wasserspinat
+  new: false
+  why_suitable: null
+values:
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 20.0
+  max: 27.0
+  unit: °C
+  original:
+    min: 20
+    max: 27
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_tomato
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 20 | 27 | 7 | 35
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 7.0
+  max: 7.0
+  unit: °C
+  original:
+    min: 7
+    max: 7
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_tomato
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 20 | 27 | 7 | 35
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Cucumis sativus
+  variety: null
+  quantity: air_temperature_optimum
+  min: 18.0
+  max: 32.0
+  unit: °C
+  original:
+    min: 18
+    max: 32
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_cucumber
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 18 | 32 | 6 | 38
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Cucumis sativus
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_cucumber
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 18 | 32 | 6 | 38
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Capsicum chinense
+  variety: null
+  quantity: air_temperature_optimum
+  min: 20.0
+  max: 26.0
+  unit: °C
+  original:
+    min: 20
+    max: 26
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_chili
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 20 | 26 | 15 | 32
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Capsicum chinense
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 15.0
+  max: 15.0
+  unit: °C
+  original:
+    min: 15
+    max: 15
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_chili
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 20 | 26 | 15 | 32
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Solanum melongena
+  variety: null
+  quantity: air_temperature_optimum
+  min: 20.0
+  max: 35.0
+  unit: °C
+  original:
+    min: 20
+    max: 35
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_aubergine
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. 20 35 9 40
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Solanum melongena
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 9.0
+  max: 9.0
+  unit: °C
+  original:
+    min: 9
+    max: 9
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_aubergine
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. 20 35 9 40
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Cucurbita pepo
+  variety: null
+  quantity: air_temperature_optimum
+  min: 17.0
+  max: 30.0
+  unit: °C
+  original:
+    min: 17
+    max: 30
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_zucchini
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. 17 30 6 40
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Cucurbita pepo
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_zucchini
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. 17 30 6 40
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Cucumis melo
+  variety: null
+  quantity: air_temperature_optimum
+  min: 18.0
+  max: 30.0
+  unit: °C
+  original:
+    min: 18
+    max: 30
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_melon
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 18 | 30 | 9 | 35
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. Column headers were not visible in the extraction; the standard EcoCrop order Optimal Min, Optimal Max, Absolute Min, Absolute Max is assumed. '
+- crop: Cucumis melo
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 9.0
+  max: 9.0
+  unit: °C
+  original:
+    min: 9
+    max: 9
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_melon
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 18 | 30 | 9 | 35
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. Column headers were not visible in the extraction; the standard EcoCrop order
+    Optimal Min, Optimal Max, Absolute Min, Absolute Max is assumed. '
+- crop: Pisum sativum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 10.0
+  max: 24.0
+  unit: °C
+  original:
+    min: 10
+    max: 24
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_pea
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 10 | 24 | 4 | 30
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Pisum sativum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 4.0
+  max: 4.0
+  unit: °C
+  original:
+    min: 4
+    max: 4
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_pea
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 10 | 24 | 4 | 30
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Fragaria x ananassa
+  variety: null
+  quantity: air_temperature_optimum
+  min: 11.0
+  max: 24.0
+  unit: °C
+  original:
+    min: 11
+    max: 24
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_strawberry
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 11 | 24 | 6 | 28
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Fragaria x ananassa
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 6.0
+  max: 6.0
+  unit: °C
+  original:
+    min: 6
+    max: 6
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_strawberry
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 11 | 24 | 6 | 28
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Fragaria vesca
+  variety: null
+  quantity: air_temperature_optimum
+  min: 12.0
+  max: 20.0
+  unit: °C
+  original:
+    min: 12
+    max: 20
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_woodland
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. 12 20 5 28
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Fragaria vesca
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 5.0
+  max: 5.0
+  unit: °C
+  original:
+    min: 5
+    max: 5
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_woodland
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. 12 20 5 28
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Helianthus annuus
+  variety: null
+  quantity: air_temperature_optimum
+  min: 17.0
+  max: 34.0
+  unit: °C
+  original:
+    min: 17
+    max: 34
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_sunflower
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. 17 34 5 45
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Helianthus annuus
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 5.0
+  max: 5.0
+  unit: °C
+  original:
+    min: 5
+    max: 5
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_sunflower
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. 17 34 5 45
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Ipomoea aquatica
+  variety: null
+  quantity: air_temperature_optimum
+  min: 15.0
+  max: 35.0
+  unit: °C
+  original:
+    min: 15
+    max: 35
+    unit: °C
+  basis: EcoCrop Temperat. requir., Optimal Min and Max
+  stage: whole_crop
+  system: null
+  source: t2_ec_waterspinach
+  where: dataSheet, row 'Temperat. requir.', Optimal Min/Max
+  quote: Temperat. requir. | 15 | 35 | 10 | 40
+  confidence: medium
+  comment: 'EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page
+    copy. '
+- crop: Ipomoea aquatica
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 10.0
+  max: 10.0
+  unit: °C
+  original:
+    min: 10
+    max: 10
+    unit: °C
+  basis: EcoCrop Temperat. requir., Absolute Min
+  stage: whole_crop
+  system: null
+  source: t2_ec_waterspinach
+  where: dataSheet, row 'Temperat. requir.', Absolute Min
+  quote: Temperat. requir. | 15 | 35 | 10 | 40
+  confidence: medium
+  comment: 'Mapped from EcoCrop absolute minimum as growth minimum; EcoCrop does not describe it as the growth-stop temperature. EcoCrop page prints no unit; degC assumed by EcoCrop convention. Field-type
+    generic FAO value, not greenhouse-specific. Quote is the WebFetch extraction of the page row, not a verbatim page copy. '
+- crop: Cucumis sativus
+  variety: null
+  quantity: night_temperature_optimum
+  min: 18.0
+  max: 24.0
+  unit: °C
+  original:
+    min: 18
+    max: 24
+    unit: °C
+  basis: EcoCrop crop view text
+  stage: whole_crop
+  system: null
+  source: t2_ec_cucumber_view
+  where: cropView, ecology text
+  quote: Optimum night temperature range between 18-24°C.
+  confidence: medium
+  comment: Quote is WebFetch extraction. Generic FAO text.
+- crop: Solanum melongena
+  variety: null
+  quantity: day_temperature_optimum
+  min: 25.0
+  max: 35.0
+  unit: °C
+  original:
+    min: 25
+    max: 35
+    unit: °C
+  basis: EcoCrop crop view text
+  stage: whole_crop
+  system: null
+  source: t2_ec_aubergine_view
+  where: cropView, ecology text
+  quote: Optimum day temperatures range between 25-35°C, night temperatues between 20-27°C.
+  confidence: medium
+  comment: Quote is WebFetch extraction (typo 'temperatues' as on page). Generic FAO text.
+- crop: Solanum melongena
+  variety: null
+  quantity: night_temperature_optimum
+  min: 20.0
+  max: 27.0
+  unit: °C
+  original:
+    min: 20
+    max: 27
+    unit: °C
+  basis: EcoCrop crop view text
+  stage: whole_crop
+  system: null
+  source: t2_ec_aubergine_view
+  where: cropView, ecology text
+  quote: Optimum day temperatures range between 25-35°C, night temperatues between 20-27°C.
+  confidence: medium
+  comment: Quote is WebFetch extraction. Generic FAO text.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: day_temperature_optimum
+  min: 18.0
+  max: 20.0
+  unit: °C
+  original:
+    min: 18
+    max: 20
+    unit: °C
+  basis: Alberta, section 'Fruit set and development'
+  stage: flowering_fruiting
+  system: greenhouse
+  source: t2_ab_tomato
+  where: section 'Fruit set and development'
+  quote: Optimum day temperatures range between 18 to 20°C with night temperatures dipping to 15 to 16°C
+  confidence: medium
+  comment: Commercial greenhouse tomato, Alberta. Quote is WebFetch extraction.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: night_temperature_optimum
+  min: 15.0
+  max: 16.0
+  unit: °C
+  original:
+    min: 15
+    max: 16
+    unit: °C
+  basis: Alberta, section 'Fruit set and development'
+  stage: flowering_fruiting
+  system: greenhouse
+  source: t2_ab_tomato
+  where: section 'Fruit set and development'
+  quote: The optimum night temperature for fruit set is in the range of 15 - 16°C
+  confidence: medium
+  comment: Quote is WebFetch extraction.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: heat_stress_max
+  min: 32.2
+  max: 32.2
+  unit: °C
+  original:
+    min: 90
+    max: 90
+    unit: °F
+  basis: 'Rutgers: day temperature above 90 F reduces fruit set (converted: (90-32)/1.8 = 32.2)'
+  stage: flowering_fruiting
+  system: null
+  source: t2_rutgers
+  where: body text
+  quote: Day temperatures over 90F and night temperatures over 70F reduce fruit set.
+  confidence: medium
+  comment: Threshold for fruit set reduction, not plant death. Night threshold 70 F = 21.1 degC. Quote is WebFetch extraction.
+- crop: Capsicum annuum
+  variety: null
+  quantity: heat_stress_max
+  min: 27.0
+  max: 27.0
+  unit: °C
+  original:
+    min: 27
+    max: 27
+    unit: °C
+  basis: Alberta, section 'Heat stress'
+  stage: flowering_fruiting
+  system: greenhouse
+  source: t2_ab_pepper
+  where: section 'Heat stress'
+  quote: Fruit set is known to be reduced at temperatures above 27°C and by low relative humidity
+  confidence: medium
+  comment: 'Fruit set reduction onset for bell pepper. Same section: ''At high temperatures (32 to 38°C) elongation of the style can occur with a resulting reduction on fruit set''. Quote is WebFetch extraction.'
+- crop: Capsicum annuum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 21.0
+  max: 23.0
+  unit: °C
+  original:
+    min: 21
+    max: 23
+    unit: °C
+  basis: Alberta, section 'Optimal temperatures' (vegetative growth)
+  stage: vegetative
+  system: greenhouse
+  source: t2_ab_pepper
+  where: section 'Optimal temperatures'
+  quote: The optimum temperature for vegetative growth in peppers is between 21 and 23°C and for yield about 21°C
+  confidence: medium
+  comment: Quote is WebFetch extraction.
+- crop: Capsicum annuum
+  variety: null
+  quantity: night_temperature_optimum
+  min: 16.0
+  max: 17.0
+  unit: °C
+  original:
+    min: 16
+    max: 17
+    unit: °C
+  basis: Alberta, section 'Optimal temperatures' (Zen of greenhouse peppers)
+  stage: flowering_fruiting
+  system: greenhouse
+  source: t2_ab_pepper
+  where: section 'Optimal temperatures'
+  quote: a night temperature reaching 16 - 17°C
+  confidence: low
+  comment: 'Fragment; companion fragment: ''24-hour average temperature of about 20 to 20.5°C with a day temperature of 21°C''. Quote is WebFetch extraction.'
+- crop: Capsicum annuum
+  variety: null
+  quantity: day_temperature_optimum
+  min: 21.0
+  max: 21.0
+  unit: °C
+  original:
+    min: 21
+    max: 21
+    unit: °C
+  basis: Alberta, section 'Optimal temperatures' (Zen of greenhouse peppers)
+  stage: flowering_fruiting
+  system: greenhouse
+  source: t2_ab_pepper
+  where: section 'Optimal temperatures'
+  quote: with a day temperature of 21°C
+  confidence: low
+  comment: Fragment of 'By establishing the proper 24-hour average temperature of about 20 to 20.5°C with a day temperature of 21°C'. Quote is WebFetch extraction.
+- crop: Zingiber officinale
+  variety: null
+  quantity: air_temperature_optimum
+  min: 20.0
+  max: 28.0
+  unit: °C
+  original:
+    min: 20
+    max: 28
+    unit: °C
+  basis: 'Metabolites 2023, Introduction: daily average temperature'
+  stage: whole_crop
+  system: null
+  source: t2_ginger
+  where: section 1. Introduction
+  quote: The daily average temperature suitable for ginger growth is 20–28 °C
+  confidence: medium
+  comment: Daily average, not day optimum. Quote is WebFetch extraction.
+- crop: Zingiber officinale
+  variety: null
+  quantity: heat_stress_max
+  min: 35.0
+  max: 35.0
+  unit: °C
+  original:
+    min: 35
+    max: 35
+    unit: °C
+  basis: 'Metabolites 2023, Introduction: air temperature above 35 degC with strong radiation'
+  stage: seedling
+  system: null
+  source: t2_ginger
+  where: section 1. Introduction
+  quote: Strong solar radiation is detrimental for plantlets, especially when combined with an air temperature above 35 °C
+  confidence: low
+  comment: Applies to plantlets and in combination with strong radiation. Quote is WebFetch extraction.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: heat_stress_max
+  min: 35
+  max: 35
+  unit: °C
+  original:
+    min: 35
+    max: 35
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_tomato
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 20 | 27 | 7 | 35
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Cucumis sativus
+  variety: null
+  quantity: heat_stress_max
+  min: 38
+  max: 38
+  unit: °C
+  original:
+    min: 38
+    max: 38
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_cucumber
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 18 | 32 | 6 | 38
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Capsicum chinense
+  variety: null
+  quantity: heat_stress_max
+  min: 32
+  max: 32
+  unit: °C
+  original:
+    min: 32
+    max: 32
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_chili
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 20 | 26 | 15 | 32
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Solanum melongena
+  variety: null
+  quantity: heat_stress_max
+  min: 40
+  max: 40
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_aubergine
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. 20 35 9 40
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Cucurbita pepo
+  variety: null
+  quantity: heat_stress_max
+  min: 40
+  max: 40
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_zucchini
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. 17 30 6 40
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Cucumis melo
+  variety: null
+  quantity: heat_stress_max
+  min: 35
+  max: 35
+  unit: °C
+  original:
+    min: 35
+    max: 35
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_melon
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 18 | 30 | 9 | 35
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Pisum sativum
+  variety: null
+  quantity: heat_stress_max
+  min: 30
+  max: 30
+  unit: °C
+  original:
+    min: 30
+    max: 30
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_pea
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 10 | 24 | 4 | 30
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Fragaria x ananassa
+  variety: null
+  quantity: heat_stress_max
+  min: 28
+  max: 28
+  unit: °C
+  original:
+    min: 28
+    max: 28
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_strawberry
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 11 | 24 | 6 | 28
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Fragaria vesca
+  variety: null
+  quantity: heat_stress_max
+  min: 28
+  max: 28
+  unit: °C
+  original:
+    min: 28
+    max: 28
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_woodland
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. 12 20 5 28
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Helianthus annuus
+  variety: null
+  quantity: heat_stress_max
+  min: 45
+  max: 45
+  unit: °C
+  original:
+    min: 45
+    max: 45
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_sunflower
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. 17 34 5 45
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Ipomoea aquatica
+  variety: null
+  quantity: heat_stress_max
+  min: 40
+  max: 40
+  unit: °C
+  original:
+    min: 40
+    max: 40
+    unit: °C
+  basis: EcoCrop 'Absolute Max' (upper limit for growth)
+  stage: whole_crop
+  system: null
+  source: t2_ec_waterspinach
+  where: dataSheet, row 'Temperat. requir.', Absolute Max (fourth number)
+  quote: Temperat. requir. | 15 | 35 | 10 | 40
+  confidence: low
+  comment: 'Added in the verification of 2026-11-20: the page''s absolute maximum (upper limit for growth) is taken as the heat limit, as the research already did for lettuce and broccoli; the page says
+    no more about it, so low confidence.'
+- crop: Cucumis sativus
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 15.6
+  max: 15.6
+  unit: °C
+  original:
+    min: 60
+    max: 60
+    unit: °F
+  basis: Table 3, row 'Cucumber, Muskmelon', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Cucumber, Muskmelon', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Cucumber, Muskmelon 60 65-75 90
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Cucumber' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Cucumis sativus
+  variety: null
+  quantity: air_temperature_optimum
+  min: 18.3
+  max: 23.9
+  unit: °C
+  original:
+    min: 65
+    max: 75
+    unit: °F
+  basis: Table 3, row 'Cucumber, Muskmelon', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Cucumber, Muskmelon', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Cucumber, Muskmelon 60 65-75 90
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Cucumber' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Cucumis sativus
+  variety: null
+  quantity: heat_stress_max
+  min: 32.2
+  max: 32.2
+  unit: °C
+  original:
+    min: 90
+    max: 90
+    unit: °F
+  basis: Table 3, row 'Cucumber, Muskmelon', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Cucumber, Muskmelon', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Cucumber, Muskmelon 60 65-75 90
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Cucumber' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Cucumis melo
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 15.6
+  max: 15.6
+  unit: °C
+  original:
+    min: 60
+    max: 60
+    unit: °F
+  basis: Table 3, row 'Cucumber, Muskmelon', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Cucumber, Muskmelon', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Cucumber, Muskmelon 60 65-75 90
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Muskmelon' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Cucumis melo
+  variety: null
+  quantity: air_temperature_optimum
+  min: 18.3
+  max: 23.9
+  unit: °C
+  original:
+    min: 65
+    max: 75
+    unit: °F
+  basis: Table 3, row 'Cucumber, Muskmelon', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Cucumber, Muskmelon', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Cucumber, Muskmelon 60 65-75 90
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Muskmelon' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Cucumis melo
+  variety: null
+  quantity: heat_stress_max
+  min: 32.2
+  max: 32.2
+  unit: °C
+  original:
+    min: 90
+    max: 90
+    unit: °F
+  basis: Table 3, row 'Cucumber, Muskmelon', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Cucumber, Muskmelon', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Cucumber, Muskmelon 60 65-75 90
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Muskmelon' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Capsicum annuum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 18.3
+  max: 18.3
+  unit: °C
+  original:
+    min: 65
+    max: 65
+    unit: °F
+  basis: Table 3, row 'Sweet Pepper, Tomato', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Sweet Pepper, Tomato', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Sweet Pepper, Tomato 65 70-75 80
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Sweet Pepper' is named in the row. Column Max. is read as
+    the heat limit, Min. as the growth minimum.
+- crop: Capsicum annuum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 21.1
+  max: 23.9
+  unit: °C
+  original:
+    min: 70
+    max: 75
+    unit: °F
+  basis: Table 3, row 'Sweet Pepper, Tomato', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Sweet Pepper, Tomato', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Sweet Pepper, Tomato 65 70-75 80
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Sweet Pepper' is named in the row. Column Max. is read as
+    the heat limit, Min. as the growth minimum.
+- crop: Capsicum annuum
+  variety: null
+  quantity: heat_stress_max
+  min: 26.7
+  max: 26.7
+  unit: °C
+  original:
+    min: 80
+    max: 80
+    unit: °F
+  basis: Table 3, row 'Sweet Pepper, Tomato', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Sweet Pepper, Tomato', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Sweet Pepper, Tomato 65 70-75 80
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Sweet Pepper' is named in the row. Column Max. is read as
+    the heat limit, Min. as the growth minimum.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 18.3
+  max: 18.3
+  unit: °C
+  original:
+    min: 65
+    max: 65
+    unit: °F
+  basis: Table 3, row 'Sweet Pepper, Tomato', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Sweet Pepper, Tomato', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Sweet Pepper, Tomato 65 70-75 80
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Tomato' is named in the row. Column Max. is read as the heat
+    limit, Min. as the growth minimum.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: air_temperature_optimum
+  min: 21.1
+  max: 23.9
+  unit: °C
+  original:
+    min: 70
+    max: 75
+    unit: °F
+  basis: Table 3, row 'Sweet Pepper, Tomato', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Sweet Pepper, Tomato', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Sweet Pepper, Tomato 65 70-75 80
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Tomato' is named in the row. Column Max. is read as the heat
+    limit, Min. as the growth minimum.
+- crop: Solanum lycopersicum
+  variety: null
+  quantity: heat_stress_max
+  min: 26.7
+  max: 26.7
+  unit: °C
+  original:
+    min: 80
+    max: 80
+    unit: °F
+  basis: Table 3, row 'Sweet Pepper, Tomato', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Sweet Pepper, Tomato', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Sweet Pepper, Tomato 65 70-75 80
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Tomato' is named in the row. Column Max. is read as the heat
+    limit, Min. as the growth minimum.
+- crop: Solanum melongena
+  variety: null
+  quantity: air_temperature_min_growth
+  min: 18.3
+  max: 18.3
+  unit: °C
+  original:
+    min: 65
+    max: 65
+    unit: °F
+  basis: Table 3, row 'Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon', column Min.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon', column Min.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon 65 70-85 95
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Eggplant' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Solanum melongena
+  variety: null
+  quantity: air_temperature_optimum
+  min: 21.1
+  max: 29.4
+  unit: °C
+  original:
+    min: 70
+    max: 85
+    unit: °F
+  basis: Table 3, row 'Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon', column Opt.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon', column Opt.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon 65 70-85 95
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Eggplant' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+- crop: Solanum melongena
+  variety: null
+  quantity: heat_stress_max
+  min: 35.0
+  max: 35.0
+  unit: °C
+  original:
+    min: 95
+    max: 95
+    unit: °F
+  basis: Table 3, row 'Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon', column Max.
+  stage: whole_crop
+  system: null
+  source: t2_src_usu_tunnel
+  where: Table 3, row 'Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon', column Max.
+  quote: Table 3. Cardinal temperature for growth of selected vegetables. Crop Min. Opt. Max. (°F) Eggplant, Hot Pepper, Okra, Sweet Potato, Watermelon 65 70-85 95
+  confidence: medium
+  comment: Cardinal temperature for growth (Knott's Handbook, via Utah State Extension); row read from the PDF text on 2026-11-20 and the crop 'Eggplant' is named in the row. Column Max. is read as the
+    heat limit, Min. as the growth minimum.
+traits: []
+gaps:
+- crop: Solanum lycopersicum
+  quantities: []
+- crop: Capsicum annuum
+  quantities:
+  - air_temperature_min_growth
+- crop: Capsicum chinense
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Cucumis sativus
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+- crop: Solanum melongena
+  quantities:
+  - heat_stress_max
+- crop: Cucurbita pepo
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Cucumis melo
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Pisum sativum
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Phaseolus vulgaris
+  quantities:
+  - air_temperature_min_growth
+  - heat_stress_max
+  - day_temperature_optimum
+  - air_temperature_optimum
+  - night_temperature_optimum
+- crop: Fragaria x ananassa
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Fragaria vesca
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Physalis peruviana
+  quantities:
+  - air_temperature_min_growth
+  - heat_stress_max
+  - day_temperature_optimum
+  - air_temperature_optimum
+  - night_temperature_optimum
+- crop: Helianthus annuus
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Zingiber officinale
+  quantities:
+  - air_temperature_min_growth
+  - day_temperature_optimum
+  - night_temperature_optimum
+- crop: Ipomoea aquatica
+  quantities:
+  - heat_stress_max
+  - day_temperature_optimum
+  - night_temperature_optimum
+report: 'Sources: FAO EcoCrop data sheets (dataSheet?id=...) and cropView texts, Alberta Agriculture greenhouse tomato and sweet pepper pages, Rutgers NJAES advisory (tomato heat), PMC10534589 (ginger).
+
+  EcoCrop: no unit printed; degC assumed. Absolute Min mapped to air_temperature_min_growth, Absolute Max NOT mapped to heat_stress_max. Quotes are WebFetch row extractions, not verbatim page copies; verify
+  before adoption.
+
+  heat_stress_max only for tomato (Rutgers, 90 F converted to 32.2 degC), bell pepper (Alberta, fruit set reduced above 27 degC) and ginger plantlets (low).
+
+  Failed hosts, not retried: utia.tennessee.edu (404), cales.arizona.edu (404), ontario.ca (403), ecocrop.fao.org old host (503). ceac.arizona.edu PDF unreadable via fetch. Guessed Alberta cucumber URL
+  404.
+
+  Kidney bean (Phaseolus vulgaris) and Cape gooseberry (Physalis peruviana) were not re-fetched: their EcoCrop values (ids 1668, 1686) are already in hm_research_TEMPERATUR_B.yaml.
+
+  Gap list shows every quantity without a value here; day/night optimum gaps are less critical where air_temperature_optimum exists.
+
+  '

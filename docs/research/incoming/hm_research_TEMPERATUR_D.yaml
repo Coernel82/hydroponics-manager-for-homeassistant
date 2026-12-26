@@ -1,0 +1,113 @@
+schema: "hm_research_v1"
+group: "TEMPERATUR_D"
+generated_on: "2026-11-20"
+sources:
+  - id: td_src_psu_celery
+    title: "Celery (Apium graveolens) - Plant Village infos"
+    publisher: "Penn State Extension (Plant Village)"
+    year: null
+    kind: extension
+    url: "https://plantvillage.psu.edu/topics/celery/infos"
+    paywall: false
+    licence_note: "not stated"
+    accessed: "2026-11-20"
+crops:
+  - scientific: "Allium cepa"
+    de: "Zwiebel"
+    new: false
+    why_suitable: null
+  - scientific: "Allium fistulosum"
+    de: "Lauchzwiebel"
+    new: false
+    why_suitable: null
+  - scientific: "Raphanus sativus"
+    de: "Radieschen"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. gongylodes"
+    de: "Kohlrabi"
+    new: false
+    why_suitable: null
+  - scientific: "Brassica oleracea var. italica"
+    de: "Brokkoli"
+    new: false
+    why_suitable: null
+  - scientific: "Apium graveolens var. dulce"
+    de: "Sellerie"
+    new: false
+    why_suitable: null
+  - scientific: "Helianthus annuus"
+    de: "Sonnenblume (Microgreen/Sprossen)"
+    new: false
+    why_suitable: null
+values:
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: air_temperature_optimum
+    min: 15.0
+    max: 21.0
+    unit: "°C"
+    original: {min: 15.0, max: 21.0, unit: "°C"}
+    basis: null
+    stage: whole_crop
+    system: null
+    source: td_src_psu_celery
+    where: "optimum for growth"
+    quote: "the optimum for growth being between 15–21°C (59–69.8°F)"
+    confidence: medium
+    comment: "Freiland-/allgemeine Quelle, keine hydroponik-spezifische Angabe. Quelle ist eine Extension-Seite (Wortlaut aus Seitenauszug, nicht Ein-zu-eins geprüft)."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: air_temperature_min_growth
+    min: 5.0
+    max: 5.0
+    unit: "°C"
+    original: {min: 5.0, max: 5.0, unit: "°C"}
+    basis: null
+    stage: whole_crop
+    system: null
+    source: td_src_psu_celery
+    where: "temperature tolerance range, lower bound"
+    quote: "can tolerate temperatures between 5 and 27°C (41–80.6°F)"
+    confidence: low
+    comment: "Toleranzbereich, nicht ausdrücklich als Wachstumsstopp beschrieben. Nur als untere Grenze der Toleranz übernommen."
+  - crop: "Apium graveolens var. dulce"
+    variety: null
+    quantity: heat_stress_max
+    min: 27.0
+    max: 27.0
+    unit: "°C"
+    original: {min: 27.0, max: 27.0, unit: "°C"}
+    basis: null
+    stage: whole_crop
+    system: null
+    source: td_src_psu_celery
+    where: "temperature tolerance range, upper bound"
+    quote: "can tolerate temperatures between 5 and 27°C (41–80.6°F)"
+    confidence: low
+    comment: "Obere Toleranzgrenze, nicht als Schossen-/Stressschwelle beschrieben. Niedrige Sicherheit."
+traits: []
+gaps:
+  - crop: "Allium cepa"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Allium fistulosum"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Raphanus sativus"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica oleracea var. gongylodes"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Brassica oleracea var. italica"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Helianthus annuus"
+    quantities: [air_temperature_min_growth, air_temperature_optimum, heat_stress_max]
+  - crop: "Apium graveolens var. dulce"
+    quantities: [air_temperature_min_growth, heat_stress_max]
+report: |
+  Kurz: Nur eine belegte Quelle (Penn State Extension, Sellerie) mit Werten. Alle anderen Kulturen ohne Beleg.
+  - FAO EcoCrop Onion (cropView?id=551) geöffnet: keine numerischen Temperaturfelder (TMIN/TOPMN/TOPMX/TMAX fehlen), nur qualitativer Satz zur Zwiebelbildung. Daher keine Werte.
+  - Ontario OMAFRA (Kohlrabi) liefert HTTP 403: Host nicht weiter abgefragt (gemäß Regel).
+  - University of Tennessee D59 (Cole crops) als PDF: WebFetch konnte den Text nicht extrahieren (Binär-PDF). Keine Werte übernommen.
+  - Suchtreffer mit Zahlen (u. a. Kohlrabi 18-25 °C, Brokkoli 15-18 °C, Radies, Ephytia-Sellerie 15-21 °C) stammen nur aus Suchausschnitten bzw. nicht geöffneten Seiten und sind deshalb NICHT übernommen.
+  - Sellerie: Die PSU-Angaben sind Toleranzbereich (5-27 °C) und Optimum (15-21 °C) im Freiland-/allgemeinen Kontext, nicht hydroponisch. Die 5 °C und 27 °C sind niedrig eingestuft, weil die Quelle sie als Toleranz, nicht als Wachstumsstopp oder Stressgrenze beschreibt.
+  - Keine Umrechnungen nötig (Quelle nennt °C mit °F in Klammern; °C übernommen).
+  - Offen für nächsten Lauf: Universitäts-/Beratungs-PDFs (z. B. Cornell, Penn State, UK-Extension) für Radieschen, Brokkoli, Kohlrabi, Zwiebel, Lauch, Sonnenblume; LWG/LfL-Unterlagen für deutsche Angaben.

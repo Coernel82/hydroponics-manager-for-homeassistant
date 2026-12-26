@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "presets": [
+    {
+      "id": "preset:collector_generic",
+      "name": "Generic collector",
+      "design": "flat_plate",
+      "reference_area_m2": null,
+      "eta0": null,
+      "a1": null,
+      "a2": null,
+      "iam_longitudinal": null,
+      "iam_transversal": null,
+      "iam_diffuse": null,
+      "iam_biaxial": [],
+      "source": "none"
+    },
+    {
+      "id": "preset:collector_akotec_weiser_power_3000",
+      "name": "AKOTEC Weiser Power 3000 (Solar Keymark 011-7S471 R)",
+      "design": "evacuated_tube",
+      "reference_area_m2": 4.74,
+      "eta0": 0.583,
+      "a1": 1.08,
+      "a2": 0.004,
+      "iam_longitudinal": null,
+      "iam_transversal": null,
+      "iam_diffuse": 0.93,
+      "iam_biaxial": [],
+      "source": "Solar Keymark certificate 011-7S471 R, annex dated 2021-06-24 (ISFH CalTeC), https://akotec.eu/wp-content/uploads/AKOTEC-Solar-Keymark-Datenblatt-Weiser-Power-1000-1500-2000-3000.pdf. Parameters related to the gross area AG = 4.74 m2 (aperture 4.33 m2); eta0, a1, a2 and the diffuse IAM as certified. The two IAM tables (transversal and longitudinal, 10 to 90 deg) are in core/presets/collector_certificates.json under tz_eq_weiser_power_3000_df_reflector; the constant IAM fields stay unset because the model has no one-dimensional table. The document names only 'Weiser Power 3000': the words 'df' and 'with/without reflector' of the research are not in it. Research run TOLERANZ, verified 2026-11-04."
+    },
+    {
+      "id": "preset:collector_akotec_weiser_power_2400",
+      "name": "AKOTEC Weiser Power 2400 (Solar Keymark 011-7S2994 R)",
+      "design": "evacuated_tube",
+      "reference_area_m2": 4.74,
+      "eta0": 0.495,
+      "a1": 0.8,
+      "a2": 0.007,
+      "iam_longitudinal": null,
+      "iam_transversal": null,
+      "iam_diffuse": 0.88,
+      "iam_biaxial": [],
+      "source": "Solar Keymark certificate 011-7S2994 R, annex dated 2021-06-24 (ISFH CalTeC), https://akotec.eu/wp-content/uploads/akotec-solar_keymark_datenblatt_weiser_power_800_1200_1600_2400.pdf. Parameters related to the gross area AG = 4.74 m2 (aperture 3.04 m2); eta0, a1, a2 and the diffuse IAM as certified. The two IAM tables (transversal and longitudinal, 10 to 90 deg) are in core/presets/collector_certificates.json under tz_eq_weiser_power_2400_df_no_reflector; the constant IAM fields stay unset because the model has no one-dimensional table. The document names only 'Weiser Power 2400': the words 'df' and 'with/without reflector' of the research are not in it. Research run TOLERANZ, verified 2026-11-04."
+    }
+  ]
+}
