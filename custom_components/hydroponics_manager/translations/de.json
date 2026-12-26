@@ -84,7 +84,7 @@
           "influxdb_remove": "InfluxDB-Einstellungen entfernen"
         },
         "data_description": {
-          "influxdb_url": "Zum Beispiel http://192.168.1.10:8086",
+          "influxdb_url": "Zum Beispiel 192.168.1.10:8086, mit http oder https davor",
           "influxdb_token": "Ein Token mit Leserecht auf den Bucket. Leer lassen, um das gespeicherte Token zu behalten. Es wird nur in diesem Eintrag gespeichert und nie angezeigt.",
           "influxdb_org": "Name der InfluxDB-Organisation.",
           "influxdb_bucket": "Der Bucket, in den Home Assistant schreibt.",
@@ -132,7 +132,7 @@
       }
     },
     "error": {
-      "invalid_url": "Die URL muss mit http:// oder https:// beginnen.",
+      "invalid_url": "Die URL muss mit http oder https beginnen.",
       "cannot_connect": "InfluxDB ist unter dieser URL nicht erreichbar.",
       "invalid_auth": "InfluxDB hat das Token abgelehnt (nicht berechtigt). Es wird nichts wiederholt; prüfe das Token und speichere erneut.",
       "bucket_not_found": "Der Bucket wurde in dieser Organisation nicht gefunden.",
@@ -466,7 +466,7 @@
       "message": "Das Gewächshaus hat noch keinen Grundriss: Breite und Tiefe angeben."
     },
     "channel_invalid": {
-      "message": "{value} ist kein notify-Dienst (notify.<Dienst>) und keine To-do-Liste (todo.<Entität>)."
+      "message": "{value} ist kein notify-Dienst (notify.DIENST) und keine To-do-Liste (todo.ENTITÄT)."
     },
     "automation_kind_unknown": {
       "message": "{value} ist keine Art automatischer Erinnerung."
@@ -3260,7 +3260,7 @@
     },
     "set_disease_thresholds": {
       "name": "Schwellen Krankheitsrisiko",
-      "description": "Ersetzt die Schwellen-Überschreibungen des Gewächshauses für das Krankheitsrisiko. Schlüssel: '<Regel>.<threshold|hours|severity>' und 'leaf_air_offset_k'. Leer stellt die Standardwerte wieder her.",
+      "description": "Ersetzt die Schwellen-Überschreibungen des Gewächshauses für das Krankheitsrisiko. Schlüssel: 'REGEL.THRESHOLD|HOURS|SEVERITY' und 'leaf_air_offset_k'. Leer stellt die Standardwerte wieder her.",
       "fields": {
         "entry_id": {
           "name": "Gewächshaus",
@@ -3661,7 +3661,7 @@
         },
         "default_channels": {
           "name": "Standardkanäle",
-          "description": "Ziele notify.<Dienst> oder todo.<Entität> für jede Art ohne eigene Kanäle."
+          "description": "Ziele notify.DIENST oder todo.ENTITÄT für jede Art ohne eigene Kanäle."
         },
         "quiet_start": {
           "name": "Ruhezeit ab",
@@ -3697,7 +3697,7 @@
         },
         "target": {
           "name": "Kanal",
-          "description": "notify.<Dienst> oder todo.<Entität>."
+          "description": "notify.DIENST oder todo.ENTITÄT."
         }
       }
     },
@@ -6364,7 +6364,7 @@
         },
         "load_index": {
           "name": "Lastindex",
-          "description": "Index der verschiebbaren Last in deiner EMHASS-Konfiguration (ab 0; der Plan-Sensor ist meist sensor.p_deferrable<Index>). Beim ersten Mal nötig."
+          "description": "Index der verschiebbaren Last in deiner EMHASS-Konfiguration (ab 0; der Plan-Sensor ist meist sensor.p_deferrableINDEX). Beim ersten Mal nötig."
         },
         "follow": {
           "name": "Folgemodus",
@@ -6380,7 +6380,7 @@
         },
         "plan_entity_id": {
           "name": "EMHASS-Plan-Sensor",
-          "description": "Der Sensor, in den EMHASS den Plan dieser Last schreibt (meist sensor.p_deferrable<Index>, eigene IDs gibt es)."
+          "description": "Der Sensor, in den EMHASS den Plan dieser Last schreibt (meist sensor.p_deferrableINDEX, eigene IDs gibt es)."
         },
         "status_entity_id": {
           "name": "EMHASS-Status-Sensor",
@@ -6428,7 +6428,7 @@
         },
         "plan_entity_id": {
           "name": "EMHASS-Plan-Sensor",
-          "description": "Der Sensor, in den EMHASS den Plan dieser Last schreibt (meist sensor.p_deferrable<Index>)."
+          "description": "Der Sensor, in den EMHASS den Plan dieser Last schreibt (meist sensor.p_deferrableINDEX)."
         },
         "status_entity_id": {
           "name": "EMHASS-Status-Sensor",

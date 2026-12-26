@@ -84,7 +84,7 @@
           "influxdb_remove": "Remove the InfluxDB settings"
         },
         "data_description": {
-          "influxdb_url": "For example http://192.168.1.10:8086",
+          "influxdb_url": "For example 192.168.1.10:8086, with http or https in front",
           "influxdb_token": "A token with read access to the bucket. Leave empty to keep the stored token. It is stored only in this entry and never shown.",
           "influxdb_org": "Name of the InfluxDB organization.",
           "influxdb_bucket": "The bucket Home Assistant writes into.",
@@ -132,7 +132,7 @@
       }
     },
     "error": {
-      "invalid_url": "The URL must start with http:// or https://.",
+      "invalid_url": "The URL must start with http or https.",
       "cannot_connect": "InfluxDB is not reachable at this URL.",
       "invalid_auth": "InfluxDB refused the token (not authorized). Nothing is tried again; check the token and save again.",
       "bucket_not_found": "The bucket was not found in this organization.",
@@ -466,7 +466,7 @@
       "message": "The greenhouse has no floor plan yet: give both width and depth."
     },
     "channel_invalid": {
-      "message": "{value} is not a notify service (notify.<service>) or a to-do list (todo.<entity>)."
+      "message": "{value} is not a notify service (notify.SERVICE) or a to-do list (todo.ENTITY)."
     },
     "automation_kind_unknown": {
       "message": "{value} is not a kind of automatic reminder."
@@ -3260,7 +3260,7 @@
     },
     "set_disease_thresholds": {
       "name": "Disease risk thresholds",
-      "description": "Replaces the threshold overrides of the greenhouse for the disease risk. Keys: '<rule>.<threshold|hours|severity>' and 'leaf_air_offset_k'. Empty restores the defaults.",
+      "description": "Replaces the threshold overrides of the greenhouse for the disease risk. Keys: 'RULE.THRESHOLD|HOURS|SEVERITY' and 'leaf_air_offset_k'. Empty restores the defaults.",
       "fields": {
         "entry_id": {
           "name": "Greenhouse",
@@ -3661,7 +3661,7 @@
         },
         "default_channels": {
           "name": "Default channels",
-          "description": "notify.<service> or todo.<entity> targets used by every kind without its own channels."
+          "description": "notify.SERVICE or todo.ENTITY targets used by every kind without its own channels."
         },
         "quiet_start": {
           "name": "Quiet hours from",
@@ -3697,7 +3697,7 @@
         },
         "target": {
           "name": "Channel",
-          "description": "notify.<service> or todo.<entity>."
+          "description": "notify.SERVICE or todo.ENTITY."
         }
       }
     },
@@ -6364,7 +6364,7 @@
         },
         "load_index": {
           "name": "Load index",
-          "description": "Index of the deferrable load in your EMHASS configuration (0-based; the plan sensor is usually sensor.p_deferrable<index>). Needed the first time."
+          "description": "Index of the deferrable load in your EMHASS configuration (0-based; the plan sensor is usually sensor.p_deferrableINDEX). Needed the first time."
         },
         "follow": {
           "name": "Follow mode",
@@ -6380,7 +6380,7 @@
         },
         "plan_entity_id": {
           "name": "EMHASS plan sensor",
-          "description": "The sensor EMHASS publishes the plan of this load to (usually sensor.p_deferrable<index>, custom ids exist)."
+          "description": "The sensor EMHASS publishes the plan of this load to (usually sensor.p_deferrableINDEX, custom ids exist)."
         },
         "status_entity_id": {
           "name": "EMHASS status sensor",
@@ -6428,7 +6428,7 @@
         },
         "plan_entity_id": {
           "name": "EMHASS plan sensor",
-          "description": "The sensor EMHASS publishes the plan of this load to (usually sensor.p_deferrable<index>)."
+          "description": "The sensor EMHASS publishes the plan of this load to (usually sensor.p_deferrableINDEX)."
         },
         "status_entity_id": {
           "name": "EMHASS status sensor",
