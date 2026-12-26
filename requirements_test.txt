@@ -1,2 +1,4 @@
 pytest-homeassistant-custom-component==0.13.375
-habluetooth==7.1.2  # pinned by the bluetooth component of the Home Assistant version the test plugin installs
+# Requirements of Home Assistant components the tests load; versions as pinned by the Home Assistant the plugin installs.
+habluetooth==7.1.2
+home-assistant-frontend==20260930.5
