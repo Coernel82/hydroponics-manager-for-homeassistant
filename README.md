@@ -66,7 +66,7 @@ All screenshots show the built-in demo (example data).
   token in the `Authorization` header (for example Claude Code in VS Code); cloud apps sign in with OAuth and need an
   HTTPS address reachable from the internet. Read: what is due today, self-sufficiency, tanks, the plan and every read action; write, after
   asking (the write tools say so to the AI): everything the user can do in the panel, also switching, control approvals, the
-  maintenance lock and the demo switch (owner decision 2026-12-03); while the demo is on,
+  maintenance lock and the demo switch; while the demo is on,
   every answer is marked as demo data and the AI asks whether the demo is intended. The start page of the panel shows the setup steps.
 - **Demo:** a separate demo greenhouse to try everything; it is never stored and never mixed with real data.
 

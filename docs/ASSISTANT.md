@@ -1,12 +1,12 @@
 # Planting assistant (work package W2)
 
-The owner's wish (BACKLOG, "Anbau-Assistent"): the user says *"Ich mag gerne Erdbeeren, Tomaten, Gurken und
+The idea: the user says *"Ich mag gerne Erdbeeren, Tomaten, Gurken und
 Schnittlauch."* The software answers with a plan and step-by-step instructions, and says per crop and month whether the
 demand is covered. Wishes instead of data entry, a plan instead of forms, steps instead of a calendar.
 
 Stage W2-A (this document, core only): design and pure planner in `core/assistant/`. Later stages: W2-B services,
 to-do list and scheduler; W2-C panel; W2-E navigation; W2-D nutrient solution per circuit, "planted" and final review
-(deploy follows). Developer decisions 92-108 in `docs/BACKLOG.md`.
+(deploy follows).
 
 ## Data flow
 
@@ -197,13 +197,11 @@ and chives (4, tower): everything booked, tomato months covered 100 %.
 
 ## Home Assistant layer (stage W2-B)
 
-Services, to-do list and scheduler: `docs/STATUS.md`, section "Stage W2-B" (service table with inputs and responses),
-developer decision 104 (plan steps replace the phase reminders of the plan's plantings). The W2-B points below are done
-there.
+Services, to-do list and scheduler: see `services.yaml` and `ha/`.
 
 ## Panel (stage W2-C)
 
-View "Planting assistant" (second menu item) and a card on the overview; `docs/STATUS.md`, section "Stage W2-C", and
+View "Planting assistant" (second menu item) and a card on the overview;
 developer decision 105. Three stages: wishes (persons, crops by German name, harvest months greyed outside the sourced
 months, the rule of thumb taken over and labelled, the portion calculator, own choices under "More options"), the
 proposal (what is still missing in containers, own container types without a growing system with a one-click fix,

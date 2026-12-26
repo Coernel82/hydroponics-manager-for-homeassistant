@@ -30,7 +30,7 @@ A unified look that fits hydroponics and stays inside the Home Assistant theme (
 | `--hm-accent-soft` | 14 % accent | highlights, selected rows, status chips (text in `--primary-text-color`) |
 | `--hm-radius` | HA card radius | cards |
 
-Look "light utopia" (owner request 2026-11-02, commit 05ff06f): the panel sets `data-theme` = `ha` (default: the colours of the
+Look "light utopia": the panel sets `data-theme` = `ha` (default: the colours of the
 active Home Assistant theme), `light` or `dark` (the panel's own design) on its host. Settings > Appearance has the checkbox
 "Use the Home Assistant theme" (default on); without the tick the buttons light / dark appear. Kept per browser
 (`hydroponics_manager.use_ha_theme` = `0` for the own design, else the HA theme; `hydroponics_manager.theme` holds the own look
@@ -98,7 +98,7 @@ plus a small picture on the overview. The tables under "Set up the facility" sta
   `onSpot`/`onSlot`. Output: `{ svg, label, notes, counts, viewFrom, lamps, slots, compassKnown }`. Rotation, the open
   container and the chosen slot live in the caller, so a live redraw keeps them.
 - **Projection** (stage W3-D2): the scene option `projection` (Settings > "3D view display", service `scene_options`) is
-  `perspective` (the default, owner decision 2026-11-03) or `isometric`. Four turns of 90 degrees (buttons, arrow keys, swipe).
+  `perspective` (the default) or `isometric`. Four turns of 90 degrees (buttons, arrow keys, swipe).
   The view text names the nearest of eight compass points ("Blick von Südosten"). The first turn looks towards today's
   highest sun.
   - *Isometric*: 2:1 (camera 30 degrees above the ground) on the plan diagonal; the sun on a dome around the greenhouse (below).
@@ -220,7 +220,7 @@ Dashboard cards: see "Dashboard cards and strategy" above (stage DB). The Grundr
 
 ## Declutter (stage UX, W3-G): "no scientific paper, but a tool"
 
-Owner wish (BACKLOG, stage W3-G): sources, evidence, assumptions and long explanations stay stored but leave the foreground. Nothing was
+Stage W3-G: sources, evidence, assumptions and long explanations stay stored but leave the foreground. Nothing was
 removed and no service call or behaviour changed: every text that left the foreground is behind an info button or inside a closed section
 of the same card, and every action is still where it was.
 
