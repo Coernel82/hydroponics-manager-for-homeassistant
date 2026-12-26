@@ -5,6 +5,7 @@
 [![Release](https://img.shields.io/github/v/release/Coernel82/hydroponics-manager-for-homeassistant)](https://github.com/Coernel82/hydroponics-manager-for-homeassistant/releases)
 [![Validate](https://github.com/Coernel82/hydroponics-manager-for-homeassistant/actions/workflows/validate.yml/badge.svg)](https://github.com/Coernel82/hydroponics-manager-for-homeassistant/actions/workflows/validate.yml)
 ![Status: alpha](https://img.shields.io/badge/status-alpha-orange)
+![AI coded with Claude Code](https://img.shields.io/badge/AI--coded-Claude%20Code-8A2BE2)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 Plan and run a hydroponic greenhouse in Home Assistant: the facility and its plant slots, what to grow and when,
