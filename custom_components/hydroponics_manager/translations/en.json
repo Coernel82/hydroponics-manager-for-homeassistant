@@ -2744,7 +2744,7 @@
         },
         "phases": {
           "name": "Phases",
-          "description": "List of phases, for example [{name: Seedling, duration_days: 14, growth_height_m: 0.1}]. Give the key of a stored phase to rename it and keep the phase changes, reminders and recipes that refer to it; without a key a stored phase of the same name keeps its key."
+          "description": "List of phases, for example [(name: Seedling, duration_days: 14, growth_height_m: 0.1)]. Give the key of a stored phase to rename it and keep the phase changes, reminders and recipes that refer to it; without a key a stored phase of the same name keeps its key."
         }
       }
     },
@@ -3901,7 +3901,7 @@
         },
         "fertilizers": {
           "name": "Fertilizers",
-          "description": "List of {fertilizer: id or name, ml: amount}; required for a dosing."
+          "description": "List of (fertilizer: id or name, ml: amount); required for a dosing."
         },
         "ph_after": {
           "name": "pH after",
@@ -4519,7 +4519,7 @@
         },
         "surfaces": {
           "name": "Surfaces",
-          "description": "List of {surface, material, u_value, light_transmission, glazed_areas, clear}. glazed_areas is a list of rectangles {x, y, width, height} in metres inside the face: x along the plan edge from its start vertex plan[i], y up the face (wall: from the floor; roof face: up the slope from the eave). The 3D view draws the face glazed only there."
+          "description": "List of (surface, material, u_value, light_transmission, glazed_areas, clear). glazed_areas is a list of rectangles (x, y, width, height) in metres inside the face: x along the plan edge from its start vertex plan[i], y up the face (wall: from the floor; roof face: up the slope from the eave). The 3D view draws the face glazed only there."
         },
         "infiltration_class": {
           "name": "Infiltration class",
@@ -4561,7 +4561,7 @@
         },
         "layers": {
           "name": "Layers",
-          "description": "List of {name, thickness_mm, conductivity, r_value}, bottom first."
+          "description": "List of (name, thickness_mm, conductivity, r_value), bottom first."
         },
         "heated_layer_index": {
           "name": "Heated layer",

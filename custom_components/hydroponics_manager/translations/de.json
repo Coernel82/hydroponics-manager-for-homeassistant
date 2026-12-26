@@ -2744,7 +2744,7 @@
         },
         "phases": {
           "name": "Phasen",
-          "description": "Liste der Phasen, zum Beispiel [{name: Keimling, duration_days: 14, growth_height_m: 0.1}]. Mit dem Schlüssel einer gespeicherten Phase wird sie umbenannt und Phasenwechsel, Erinnerungen und Rezepte bleiben verbunden; ohne Schlüssel behält eine gespeicherte Phase gleichen Namens ihren Schlüssel."
+          "description": "Liste der Phasen, zum Beispiel [(name: Keimling, duration_days: 14, growth_height_m: 0.1)]. Mit dem Schlüssel einer gespeicherten Phase wird sie umbenannt und Phasenwechsel, Erinnerungen und Rezepte bleiben verbunden; ohne Schlüssel behält eine gespeicherte Phase gleichen Namens ihren Schlüssel."
         }
       }
     },
@@ -3901,7 +3901,7 @@
         },
         "fertilizers": {
           "name": "Dünger",
-          "description": "Liste aus {fertilizer: ID oder Name, ml: Menge}; bei einer Dosierung erforderlich."
+          "description": "Liste aus (fertilizer: ID oder Name, ml: Menge); bei einer Dosierung erforderlich."
         },
         "ph_after": {
           "name": "pH danach",
@@ -4519,7 +4519,7 @@
         },
         "surfaces": {
           "name": "Flächen",
-          "description": "Liste von {surface, material, u_value, light_transmission, glazed_areas, clear}. glazed_areas ist eine Liste von Rechtecken {x, y, width, height} in Metern innerhalb der Fläche: x entlang der Plankante ab ihrem Startpunkt plan[i], y an der Fläche hoch (Wand: vom Boden; Dachfläche: am Hang hoch von der Traufe). Die 3D-Ansicht zeichnet die Fläche nur dort verglast."
+          "description": "Liste von (surface, material, u_value, light_transmission, glazed_areas, clear). glazed_areas ist eine Liste von Rechtecken (x, y, width, height) in Metern innerhalb der Fläche: x entlang der Plankante ab ihrem Startpunkt plan[i], y an der Fläche hoch (Wand: vom Boden; Dachfläche: am Hang hoch von der Traufe). Die 3D-Ansicht zeichnet die Fläche nur dort verglast."
         },
         "infiltration_class": {
           "name": "Undichtigkeitsklasse",
@@ -4561,7 +4561,7 @@
         },
         "layers": {
           "name": "Schichten",
-          "description": "Liste von {name, thickness_mm, conductivity, r_value}, unten zuerst."
+          "description": "Liste von (name, thickness_mm, conductivity, r_value), unten zuerst."
         },
         "heated_layer_index": {
           "name": "Beheizte Schicht",
