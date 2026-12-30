@@ -117,5 +117,5 @@ async def async_load_global(hass: HomeAssistant) -> GlobalData:
     user_repo = await async_load_repository(store, GLOBAL_KINDS)
     presets = await hass.async_add_executor_job(load_presets)
     registry = await hass.async_add_executor_job(load_offline_registry)
-    repository, snapshot = _merge_builtin(user_repo, presets, registry)
+    repository, snapshot = await hass.async_add_executor_job(_merge_builtin, user_repo, presets, registry)
     return GlobalData(store=store, repository=repository, builtin_snapshot=snapshot)

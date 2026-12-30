@@ -36,9 +36,11 @@ from .const import (
     PLATFORMS,
     simulation_mode_on,
 )
+from .core.mixing_rules import load_mixing_rules
 from .core.model.greenhouse import Greenhouse
 from .core.model.heat import HeatSystem
 from .core.planting_plan import revert_auto_started
+from .core.price_index import index_mapping
 from .core.repository import ENTRY_KINDS
 from .core.texts import localized
 from .ha.automation import async_setup_actions, async_setup_scheduler
@@ -73,6 +75,9 @@ async def async_setup(hass: HomeAssistant, config: ConfigType) -> bool:
         LOGGER.error("The global store cannot be read, the integration is not set up (data is left untouched): %s", error)
         return False
     await hass.async_add_executor_job(localized.load)  # the German texts of the background messages (blocking file read)
+    # Cached data files that actions read on the event loop: fill the caches before any action can run.
+    await hass.async_add_executor_job(load_mixing_rules)
+    await hass.async_add_executor_job(index_mapping)
     async_register_services(hass)
     async_setup_actions(hass)  # "done" button of reminder notifications (companion app)
     # Stage MCP: the tools for AI clients (served by Home Assistant's MCP server). Imported here and guarded: an LLM

@@ -17,6 +17,8 @@ from custom_components.hydroponics_manager.const import (
     STORE_KEY_ENTRY_PREFIX,
     STORE_KEY_GLOBAL,
 )
+from custom_components.hydroponics_manager.core import price_index
+from custom_components.hydroponics_manager.core.mixing_rules import load_mixing_rules
 from custom_components.hydroponics_manager.core.model.container import ContainerType
 from custom_components.hydroponics_manager.core.model.crops import Crop
 from custom_components.hydroponics_manager.core.model.greenhouse import Greenhouse
@@ -26,6 +28,16 @@ from homeassistant.components.frontend import DATA_EXTRA_MODULE_URL, DATA_PANELS
 from homeassistant.config_entries import ConfigEntryState
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers import device_registry as dr
+from homeassistant.setup import async_setup_component
+
+
+async def test_setup_reads_cached_data_files(hass: HomeAssistant) -> None:
+    """Setup fills the data file caches in the executor, so no action reads these files on the event loop."""
+    load_mixing_rules.cache_clear()
+    price_index._data.cache_clear()  # noqa: SLF001
+    assert await async_setup_component(hass, DOMAIN, {})
+    assert load_mixing_rules.cache_info().currsize == 1
+    assert price_index._data.cache_info().currsize == 1  # noqa: SLF001
 
 
 async def test_greenhouse_entry_loads(hass: HomeAssistant, greenhouse: MockConfigEntry) -> None:
